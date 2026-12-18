@@ -14,7 +14,7 @@ export interface ReefillImageAsset {
 
 export const PREVIEW_IMAGES = {
   heroHandoff: {
-    src: "/images/preview/hero-handoff.jpg",
+    src: "/images/preview/in-hero-handoff.jpg",
     alt: "An Indian restaurant worker smiling as they hand a sealed brown kraft paper food bag to a delivery partner at the restaurant doorway.",
     width: 1408,
     height: 768,
@@ -22,7 +22,7 @@ export const PREVIEW_IMAGES = {
     category: "Restaurant-to-delivery-partner handoff",
   },
   customersTable: {
-    src: "/images/preview/customers-table.jpg",
+    src: "/images/preview/in-customers-table.jpg",
     alt: "Three Indian friends sharing steamed momos, Hakka noodles, curry, and naan around a sunlit wooden restaurant table.",
     width: 1200,
     height: 900,
@@ -30,7 +30,7 @@ export const PREVIEW_IMAGES = {
     category: "Customers enjoying Indian and Indo-Asian food together",
   },
   kitchenPlating: {
-    src: "/images/preview/kitchen-plating.jpg",
+    src: "/images/preview/in-kitchen-plating.jpg",
     alt: "An Indian chef in a dark apron plating wok-tossed Hakka noodles and chilli paneer into ceramic bowls at a restaurant kitchen pass.",
     width: 1200,
     height: 900,
@@ -38,7 +38,7 @@ export const PREVIEW_IMAGES = {
     category: "Indo-Asian kitchen activity",
   },
   riderStreet: {
-    src: "/images/preview/rider-street.jpg",
+    src: "/images/preview/in-rider-street.jpg",
     alt: "An Indian delivery partner wearing a plain dark helmet and unbranded insulated backpack riding along a tree-lined neighbourhood street.",
     width: 1200,
     height: 900,
@@ -46,7 +46,7 @@ export const PREVIEW_IMAGES = {
     category: "Delivery partner working",
   },
   deliveryDoorstep: {
-    src: "/images/preview/delivery-doorstep.jpg",
+    src: "/images/preview/in-delivery-doorstep.jpg",
     alt: "A delivery partner handing a sealed brown paper food parcel to a smiling Indian customer at an apartment doorway.",
     width: 1200,
     height: 900,
@@ -54,7 +54,7 @@ export const PREVIEW_IMAGES = {
     category: "Food delivery doorstep handoff",
   },
   collectionCounter: {
-    src: "/images/preview/collection-counter.jpg",
+    src: "/images/preview/in-collection-counter.jpg",
     alt: "A smiling Indian customer collecting a sealed brown paper food bag from a cafe team member across a warm wooden counter.",
     width: 1200,
     height: 900,
@@ -62,7 +62,7 @@ export const PREVIEW_IMAGES = {
     category: "Restaurant counter collection",
   },
   restaurantTeam: {
-    src: "/images/preview/restaurant-team.jpg",
+    src: "/images/preview/in-restaurant-team.jpg",
     alt: "An Indian restaurant owner and two aproned kitchen staff standing together beside their open kitchen pass before dinner service.",
     width: 1200,
     height: 900,
@@ -70,7 +70,7 @@ export const PREVIEW_IMAGES = {
     category: "Restaurant owners and staff",
   },
   restaurantInterior: {
-    src: "/images/preview/restaurant-interior.jpg",
+    src: "/images/preview/in-restaurant-interior.jpg",
     alt: "A sunlit contemporary Indian and Indo-Asian neighbourhood restaurant interior with teak tables, cane chairs, terracotta plants, and chefs at the open kitchen pass.",
     width: 1408,
     height: 768,
@@ -78,7 +78,7 @@ export const PREVIEW_IMAGES = {
     category: "Local restaurant interior",
   },
   kitchenCounter: {
-    src: "/images/preview/kitchen-counter.jpg",
+    src: "/images/preview/in-kitchen-counter.jpg",
     alt: "A wooden kitchen counter arranged with twine-tied brown paper parcels, steamed momos, Hakka noodles, chilli sauce, fresh coriander, and warm naan.",
     width: 1200,
     height: 900,
@@ -86,7 +86,7 @@ export const PREVIEW_IMAGES = {
     category: "Indian and Indo-Asian food preparation",
   },
   cafeDoorway: {
-    src: "/images/preview/cafe-doorway.jpg",
+    src: "/images/preview/in-cafe-doorway.jpg",
     alt: "A contemporary Indian neighbourhood restaurant storefront with teak fascia, potted palms, and two locals walking along the pavement.",
     width: 1200,
     height: 900,

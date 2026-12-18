@@ -50,6 +50,7 @@ export function HomeExperience() {
               <EditorialImage
                 image={PREVIEW_IMAGES.kitchenPlating}
                 aspectClass="aspect-[4/3]"
+                objectPosition="object-[center_20%]"
                 sizes="(min-width: 1024px) 270px, 50vw"
               />
             </div>
