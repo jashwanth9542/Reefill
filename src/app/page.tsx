@@ -19,6 +19,7 @@ export default function HomePage() {
       <HomeExperience />
       <HomeServicesOverview />
       <HomePartnershipTeaser />
+      <div className="h-12 bg-white md:h-16" aria-hidden="true" />
     </>
   );
 }
