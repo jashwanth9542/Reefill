@@ -30,7 +30,7 @@ export function PartnerFeature({
   return (
     <article
       id={id}
-      className="grid scroll-mt-8 grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12"
+      className="grid scroll-mt-8 grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-14"
     >
       <div className={`lg:col-span-6 ${reverse ? "lg:order-2" : "lg:order-1"}`}>
         <EditorialImage
@@ -41,7 +41,7 @@ export function PartnerFeature({
       </div>
       <div className={`lg:col-span-6 ${reverse ? "lg:order-1" : "lg:order-2"}`}>
         <SectionHeading eyebrow={eyebrow} heading={heading} as="h2" />
-        <div className="mt-4 max-w-[60ch] space-y-4 text-base leading-[1.6] text-warm-brown sm:text-[17px]">
+        <div className="mt-4 max-w-[60ch] space-y-4 text-base leading-[1.65] text-warm-brown sm:text-[17px]">
           {paragraphs.map((text, idx) => (
             <p key={idx}>{text}</p>
           ))}
@@ -49,11 +49,11 @@ export function PartnerFeature({
 
         <dl className="mt-6 space-y-4 border-t border-hairline pt-6">
           {highlights.map((item) => (
-            <div key={item.title}>
+            <div key={item.title} className="border-l-2 border-gold pl-4">
               <dt className="text-[15px] font-semibold text-deep-brown">
                 {item.title}
               </dt>
-              <dd className="mt-1 text-[15px] leading-[1.55] text-warm-brown">
+              <dd className="mt-1 text-[15px] leading-[1.6] text-warm-brown">
                 {item.detail}
               </dd>
             </div>

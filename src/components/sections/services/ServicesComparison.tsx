@@ -49,7 +49,7 @@ const COMPARISON_OPTIONS = [
 
 export function ServicesComparison() {
   return (
-    <section className="bg-white py-12 md:py-20">
+    <section className="bg-white py-14 md:py-20">
       <Container>
         <SectionHeading
           eyebrow="At a glance"
@@ -57,24 +57,24 @@ export function ServicesComparison() {
           description="Both options connect you to the same local kitchens through the Reefill app, giving you flexibility depending on your day."
         />
 
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-12">
+        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
           {COMPARISON_OPTIONS.map((option) => {
             const Icon = option.icon;
             return (
               <div
                 key={option.title}
-                className="border border-hairline bg-cream-soft p-6 md:p-8"
+                className="rounded-[4px] border border-deep-brown/12 bg-cream-soft p-6 transition-colors duration-150 hover:border-gold sm:p-8"
               >
                 <div className="flex items-center justify-between gap-4 border-b border-hairline pb-5">
                   <div>
-                    <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
                       {option.context}
                     </p>
                     <h3 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
                       {option.title}
                     </h3>
                   </div>
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[2px] border border-deep-brown/15 bg-white text-warm-brown">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </div>
                 </div>

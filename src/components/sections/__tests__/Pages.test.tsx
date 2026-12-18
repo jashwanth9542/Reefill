@@ -14,7 +14,7 @@ vi.mock("next/navigation", () => ({
 }));
 
 describe("Reefill public pages & scope compliance", () => {
-  it("renders Home with one H1, hero CTA to /about, service anchor links, and no ordering controls", () => {
+  it("renders Home with one H1, hero CTA to /about, service links, restaurant grid, ratings, and no ordering controls", () => {
     const { container } = render(<HomePage />);
 
     const h1s = screen.getAllByRole("heading", { level: 1 });
@@ -37,6 +37,11 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getByRole("link", { name: /Partner With Reefill/i }),
     ).toHaveAttribute("href", "/partners");
+
+    expect(screen.getByText(/Industry ratings/i)).toBeInTheDocument();
+    expect(screen.getByText("Capterra")).toBeInTheDocument();
+    expect(screen.getByText("SoftwareSuggest")).toBeInTheDocument();
+    expect(screen.getByText("Google")).toBeInTheDocument();
 
     const text = container.textContent ?? "";
     expect(text).not.toMatch(/checkout|shopping cart|sign up|log in/i);
@@ -97,12 +102,28 @@ describe("Reefill public pages & scope compliance", () => {
     ).toHaveAttribute("href", "/contact?type=delivery");
   });
 
-  it("renders Contact Us with all five enquiry categories and no unverified mailto or fake form", () => {
+  it("renders Contact Us with verified address, clickable phone numbers, and all five enquiry categories", () => {
     const { container } = render(<ContactPage />);
 
     expect(
-      screen.getByRole("heading", { level: 1, name: /Let’s talk/i }),
+      screen.getByRole("heading", { level: 1, name: /Contact Us/i }),
     ).toBeInTheDocument();
+    expect(screen.getByText(/Dhanush Techno Systems/i)).toBeInTheDocument();
+    expect(screen.getByText(/Visakhapatnam - 530022/i)).toBeInTheDocument();
+
+    expect(screen.getByRole("link", { name: "9515080666" })).toHaveAttribute(
+      "href",
+      "tel:9515080666",
+    );
+    expect(screen.getByRole("link", { name: "9701477447" })).toHaveAttribute(
+      "href",
+      "tel:9701477447",
+    );
+    expect(screen.getByRole("link", { name: "9640171819" })).toHaveAttribute(
+      "href",
+      "tel:9640171819",
+    );
+
     expect(screen.getByText("General enquiries")).toBeInTheDocument();
     expect(screen.getByText("Customer assistance")).toBeInTheDocument();
     expect(screen.getByText("Restaurant partnerships")).toBeInTheDocument();
@@ -110,10 +131,9 @@ describe("Reefill public pages & scope compliance", () => {
     expect(screen.getByText("Business collaboration")).toBeInTheDocument();
 
     expect(container.querySelector("form")).toBeNull();
-    expect(container.querySelector('a[href^="mailto:"]')).toBeNull();
   });
 
-  it("renders custom 404 page and Footer without dead links", () => {
+  it("renders custom 404 page and Footer with verified office details", () => {
     render(
       <>
         <NotFound />
@@ -130,6 +150,11 @@ describe("Reefill public pages & scope compliance", () => {
     expect(screen.getByRole("link", { name: "Back to Home" })).toHaveAttribute(
       "href",
       "/",
+    );
+    expect(screen.getByText(/Dhanush Techno Systems/i)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "9515080666" })).toHaveAttribute(
+      "href",
+      "tel:9515080666",
     );
   });
 });

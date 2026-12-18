@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ReefillLogo } from "@/components/ui/ReefillLogo";
 import {
@@ -10,19 +11,14 @@ import { FOOTER_NAV_ITEMS } from "@/lib/navigation";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
-  const hasVerifiedContact = Boolean(
-    VERIFIED_CONTACT.generalEmail ||
-    VERIFIED_CONTACT.phoneNumber ||
-    VERIFIED_CONTACT.officeAddressOrRegion,
-  );
 
   return (
     <footer className="mt-auto bg-deep-brown text-cream">
       <Container className="py-12 md:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
-          <div className="md:col-span-5">
+          <div className="md:col-span-4">
             <ReefillLogo tone="light" />
-            <p className="mt-4 max-w-[38ch] text-[15px] leading-[1.6] text-cream/85">
+            <p className="mt-4 max-w-[36ch] text-[15px] leading-[1.6] text-cream/85">
               Connecting local kitchens, customers, and delivery partners
               through everyday food delivery and collection.
             </p>
@@ -32,7 +28,7 @@ export function Footer() {
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.08em] text-gold">
               Explore
             </h2>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-1">
+            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-1.5 sm:grid-cols-1">
               {FOOTER_NAV_ITEMS.map((item) => (
                 <li key={item.href}>
                   <Link
@@ -46,40 +42,56 @@ export function Footer() {
             </ul>
           </div>
 
-          <div className="md:col-span-3">
+          <div className="md:col-span-4">
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.08em] text-gold">
-              Connect
+              Contact &amp; Office
             </h2>
-            <div className="mt-4 space-y-3 text-[15px] leading-[1.6] text-cream/85">
-              {hasVerifiedContact ? (
-                <>
-                  {VERIFIED_CONTACT.generalEmail && (
-                    <p>
-                      <a
-                        href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
-                        className="underline underline-offset-4 hover:text-gold"
-                      >
-                        {VERIFIED_CONTACT.generalEmail}
-                      </a>
-                    </p>
-                  )}
-                  {VERIFIED_CONTACT.phoneNumber && (
-                    <p>{VERIFIED_CONTACT.phoneNumber}</p>
-                  )}
-                  {VERIFIED_CONTACT.officeAddressOrRegion && (
-                    <p>{VERIFIED_CONTACT.officeAddressOrRegion}</p>
-                  )}
-                </>
-              ) : (
+            <div className="mt-4 space-y-4 text-[15px] leading-[1.6] text-cream/85">
+              {VERIFIED_CONTACT.officeAddress && (
+                <div className="flex items-start gap-2.5">
+                  <MapPin
+                    className="mt-1 h-4 w-4 shrink-0 text-gold"
+                    aria-hidden="true"
+                  />
+                  <address className="not-italic">
+                    {VERIFIED_CONTACT.officeAddress.map((line) => (
+                      <span key={line} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </address>
+                </div>
+              )}
+
+              {VERIFIED_CONTACT.contactNumbers.length > 0 && (
+                <div className="flex items-start gap-2.5">
+                  <Phone
+                    className="mt-1 h-4 w-4 shrink-0 text-gold"
+                    aria-hidden="true"
+                  />
+                  <ul className="flex flex-wrap gap-x-4 gap-y-1">
+                    {VERIFIED_CONTACT.contactNumbers.map((num) => (
+                      <li key={num}>
+                        <a
+                          href={`tel:${num}`}
+                          className="inline-flex min-h-[36px] items-center font-medium text-cream underline decoration-gold/50 underline-offset-4 transition-colors duration-150 hover:text-gold"
+                        >
+                          {num}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {VERIFIED_CONTACT.generalEmail && (
                 <p>
-                  For brand, customer, or partnership enquiries, visit our{" "}
-                  <Link
-                    href="/contact"
-                    className="font-medium text-cream underline decoration-gold/70 underline-offset-4 hover:text-gold"
+                  <a
+                    href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
+                    className="underline underline-offset-4 hover:text-gold"
                   >
-                    Contact Us
-                  </Link>{" "}
-                  page.
+                    {VERIFIED_CONTACT.generalEmail}
+                  </a>
                 </p>
               )}
 

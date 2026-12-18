@@ -6,16 +6,19 @@ import { PREVIEW_IMAGES } from "@/lib/images";
 
 const EDITORIAL_FOCUS_PILLARS = [
   {
+    number: "01",
     title: "Local kitchens first",
     detail:
       "Supporting independent food businesses by connecting them with customers who value freshly prepared local meals.",
   },
   {
+    number: "02",
     title: "Everyday flexibility",
     detail:
       "Giving customers the freedom to choose between doorstep delivery and picking up directly from the counter.",
   },
   {
+    number: "03",
     title: "Human relationships",
     detail:
       "Treating restaurant teams, delivery partners, and customers as connected participants in the same local food community.",
@@ -26,9 +29,9 @@ export function AboutPurpose() {
   const approved = PENDING_CLIENT_COPY.missionAndVision.approvedContent;
 
   return (
-    <section className="bg-cream py-12 md:py-20">
+    <section className="bg-cream py-14 md:py-20">
       <Container>
-        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <EditorialImage
               image={PREVIEW_IMAGES.kitchenCounter}
@@ -75,11 +78,17 @@ export function AboutPurpose() {
                   </div>
                 </div>
               ) : (
-                <dl className="mt-6 divide-y divide-hairline border-y border-hairline">
+                <dl className="mt-6 space-y-4">
                   {EDITORIAL_FOCUS_PILLARS.map((pillar) => (
-                    <div key={pillar.title} className="py-5">
-                      <dt className="font-editorial text-xl font-semibold text-deep-brown">
-                        {pillar.title}
+                    <div
+                      key={pillar.title}
+                      className="rounded-[4px] border border-deep-brown/12 bg-white p-5"
+                    >
+                      <dt className="flex items-baseline gap-3 font-editorial text-xl font-semibold text-deep-brown">
+                        <span className="font-sans text-[13px] font-semibold tracking-[0.06em] text-gold">
+                          {pillar.number}
+                        </span>
+                        <span>{pillar.title}</span>
                       </dt>
                       <dd className="mt-2 text-base leading-[1.6] text-warm-brown">
                         {pillar.detail}

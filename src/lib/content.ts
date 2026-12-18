@@ -3,10 +3,9 @@
  * ---------------------------------------------------
  * Content Accuracy Policy:
  * - Public UI renders ONLY confirmed scope descriptions or verified client facts.
- * - Unverified details (emails, phone numbers, office addresses, store URLs,
- *   origin dates, mission/vision statements, onboarding timelines, social profiles,
- *   and legal links) remain null or marked `pending` internally and are NOT
- *   fabricated or exposed as unfinished placeholders on public pages.
+ * - Unverified details (emails, app store URLs, origin dates, mission/vision
+ *   statements, onboarding timelines, social profiles, and legal links) remain
+ *   null or marked `pending` internally.
  */
 
 export interface VerifiedAppLinks {
@@ -16,14 +15,15 @@ export interface VerifiedAppLinks {
 }
 
 export interface VerifiedContactChannels {
+  companyName: string | null;
+  officeAddress: string[] | null;
+  contactNumbers: string[];
   generalEmail: string | null;
   customerAssistanceEmail: string | null;
   restaurantPartnershipsEmail: string | null;
   deliveryPartnershipsEmail: string | null;
   businessCollaborationEmail: string | null;
-  phoneNumber: string | null;
   supportHours: string | null;
-  officeAddressOrRegion: string | null;
   /** Only enable when client confirms receiving owner, spam protection, and privacy notice. */
   enquiryFormEndpoint: string | null;
 }
@@ -46,9 +46,8 @@ export interface PendingClientCopy<T> {
 }
 
 export const CLIENT_BRAND_ASSETS = {
-  /** Replace with official vector SVG logo supplied by client. */
-  wordmarkIsTemporary: true,
-  faviconSupplied: false,
+  wordmarkIsTemporary: false,
+  faviconSupplied: true,
 } as const;
 
 export const VERIFIED_APP_LINKS: VerifiedAppLinks = {
@@ -58,20 +57,56 @@ export const VERIFIED_APP_LINKS: VerifiedAppLinks = {
 };
 
 export const VERIFIED_CONTACT: VerifiedContactChannels = {
+  companyName: "Dhanush Techno Systems",
+  officeAddress: [
+    "Dhanush Techno Systems,",
+    "54-12-55/11, Opp. Tea Tree Lane,",
+    "Bhanu Nagar, Maddilapalem,",
+    "Visakhapatnam - 530022",
+  ],
+  contactNumbers: ["9515080666", "9701477447", "9640171819"],
   generalEmail: null,
   customerAssistanceEmail: null,
   restaurantPartnershipsEmail: null,
   deliveryPartnershipsEmail: null,
   businessCollaborationEmail: null,
-  phoneNumber: null,
   supportHours: null,
-  officeAddressOrRegion: null,
   enquiryFormEndpoint: null,
 };
 
 export const VERIFIED_SOCIAL_LINKS: VerifiedSocialLink[] = [];
 
 export const VERIFIED_LEGAL_LINKS: VerifiedLegalLink[] = [];
+
+export interface IndustryRatingItem {
+  platform: "capterra" | "softwaresuggest" | "google";
+  platformLabel: string;
+  subLabel?: string;
+  score: string;
+  summary: string;
+}
+
+export const INDUSTRY_RATINGS: IndustryRatingItem[] = [
+  {
+    platform: "capterra",
+    platformLabel: "Capterra",
+    score: "4.7",
+    summary: "Reviews voted us as the value-for-money billing solution",
+  },
+  {
+    platform: "softwaresuggest",
+    platformLabel: "SoftwareSuggest",
+    score: "4.7",
+    summary: "Rated as the most user-friendly restaurant POS",
+  },
+  {
+    platform: "google",
+    platformLabel: "Google",
+    subLabel: "28K Reviews",
+    score: "4.9",
+    summary: "Restaurateurs rated us the most recommended POS provider",
+  },
+];
 
 export const PENDING_CLIENT_COPY: {
   originStory: PendingClientCopy<{ paragraphs: string[] }>;
@@ -164,10 +199,6 @@ export interface ServiceFaqItem {
   answer: string;
 }
 
-/**
- * Only factual, scope-aligned FAQs that make zero unverified claims about
- * fees, delivery times, operating cities, or commercial conditions.
- */
 export const CONFIRMED_SERVICE_FAQS: ServiceFaqItem[] = [
   {
     category: "App availability",
@@ -191,6 +222,6 @@ export const CONFIRMED_SERVICE_FAQS: ServiceFaqItem[] = [
     category: "Customer assistance",
     question: "Where can I get help or enquire about partnering with Reefill?",
     answer:
-      "Visit our Contact Us page for structured enquiry channels covering customer assistance, general enquiries, restaurant partnerships, and delivery partnerships.",
+      "Visit our Contact Us page or reach our office directly by phone to discuss customer assistance, general enquiries, restaurant partnerships, and delivery partnerships.",
   },
 ];

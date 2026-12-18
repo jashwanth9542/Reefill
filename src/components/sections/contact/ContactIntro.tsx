@@ -12,8 +12,8 @@ export function ContactIntro() {
             <SectionHeading
               as="h1"
               eyebrow="Contact Reefill"
-              heading="Let’s talk."
-              description="Whether you are a customer with a question about the mobile app, an independent restaurant exploring delivery and collection, or a prospective delivery partner, our structured enquiry channels are here to guide you."
+              heading="Contact Us."
+              description="We'd love to hear from you. Reach out to us for any enquiries, support, or business discussions."
             />
           </div>
 

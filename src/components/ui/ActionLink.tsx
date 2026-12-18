@@ -14,11 +14,11 @@ interface ActionLinkProps {
 }
 
 const VARIANT_CLASSES: Record<ActionVariant, string> = {
-  gold: "bg-gold text-deep-brown-ink border border-gold hover:bg-gold-hover hover:border-gold-hover font-semibold px-6 py-3 rounded-[3px] shadow-none",
+  gold: "bg-gold text-deep-brown-ink border border-gold hover:bg-gold-hover hover:border-gold-hover font-semibold px-6 py-3 rounded-[4px] shadow-sm",
   brown:
-    "bg-deep-brown text-cream border border-deep-brown hover:bg-warm-brown hover:border-warm-brown font-semibold px-6 py-3 rounded-[3px]",
+    "bg-deep-brown text-cream border border-deep-brown hover:bg-warm-brown hover:border-warm-brown font-semibold px-6 py-3 rounded-[4px] shadow-sm",
   outline:
-    "bg-transparent text-deep-brown border border-deep-brown/35 hover:border-deep-brown hover:bg-deep-brown/5 font-semibold px-6 py-3 rounded-[3px]",
+    "bg-transparent text-deep-brown border border-deep-brown/30 hover:border-deep-brown hover:bg-deep-brown/5 font-semibold px-6 py-3 rounded-[4px]",
   link: "text-deep-brown hover:text-warm-brown underline underline-offset-4 decoration-deep-brown/40 hover:decoration-warm-brown font-semibold px-1 py-2",
 };
 

@@ -6,9 +6,9 @@ import { PREVIEW_IMAGES } from "@/lib/images";
 
 export function HomePartnershipTeaser() {
   return (
-    <section className="bg-deep-brown py-12 text-cream md:py-20 lg:py-24">
+    <section className="bg-deep-brown py-14 text-cream md:py-20 lg:py-24">
       <Container>
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-6">
             <EditorialImage
               image={PREVIEW_IMAGES.restaurantTeam}
@@ -25,8 +25,8 @@ export function HomePartnershipTeaser() {
               description="Behind every order are independent kitchen teams and local delivery partners. Reefill works alongside both restaurant partners and delivery partners to keep neighbourhood food accessible."
             />
 
-            <div className="mt-6 grid grid-cols-1 gap-6 border-t border-cream/20 pt-6 sm:grid-cols-2">
-              <div>
+            <div className="mt-8 grid grid-cols-1 gap-6 border-t border-cream/20 pt-6 sm:grid-cols-2">
+              <div className="border-l-2 border-gold pl-4">
                 <h3 className="font-editorial text-xl font-semibold text-cream">
                   Restaurant partners
                 </h3>
@@ -35,7 +35,7 @@ export function HomePartnershipTeaser() {
                   customers.
                 </p>
               </div>
-              <div>
+              <div className="border-l-2 border-gold pl-4">
                 <h3 className="font-editorial text-xl font-semibold text-cream">
                   Delivery partners
                 </h3>
