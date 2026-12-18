@@ -16,7 +16,7 @@ export function Footer() {
     <footer className="mt-auto border-t-2 border-gold/70 bg-deep-brown-ink text-cream">
       <Container className="py-16 md:py-24">
         {/* Band 1: Brand signature & quick pathways */}
-        <div className="flex flex-col justify-between gap-8 border-b border-cream/15 pb-12 lg:flex-row lg:items-end">
+        <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-[56ch]">
             <ReefillLogo tone="light" />
             <p className="mt-5 font-editorial text-2xl font-medium leading-[1.35] text-cream sm:text-[28px]">
@@ -57,7 +57,7 @@ export function Footer() {
         </div>
 
         {/* Band 2: Spacious 3-3-6 column directory */}
-        <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8 lg:mt-14 lg:gap-12">
+        <div className="mt-16 grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8 lg:mt-20 lg:gap-12">
           <div className="md:col-span-3">
             <h2 className="text-[12px] font-semibold uppercase tracking-[0.1em] text-gold">
               Company
