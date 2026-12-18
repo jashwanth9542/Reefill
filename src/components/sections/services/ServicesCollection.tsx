@@ -10,7 +10,7 @@ export function ServicesCollection() {
           id="collection"
           eyebrow="Service 02 · Counter pickup"
           heading="Food Collection"
-          image={PREVIEW_IMAGES.collectionCounter}
+          image={PREVIEW_IMAGES.servicesCollection}
           reverse
         >
           <p>

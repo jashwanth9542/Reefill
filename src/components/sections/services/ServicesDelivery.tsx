@@ -10,7 +10,8 @@ export function ServicesDelivery() {
           id="delivery"
           eyebrow="Service 01 · Doorstep"
           heading="Food Delivery"
-          image={PREVIEW_IMAGES.deliveryDoorstep}
+          image={PREVIEW_IMAGES.servicesDelivery}
+          imagePosition="object-[72%_center]"
         >
           <p>
             When you would rather stay at home or at work, Reefill Food Delivery

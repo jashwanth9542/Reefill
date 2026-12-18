@@ -1,26 +1,15 @@
+import { Bike, Store } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
-import { EditorialImage } from "@/components/ui/EditorialImage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { PREVIEW_IMAGES } from "@/lib/images";
 
 export function HomePartnershipTeaser() {
   return (
     <section className="border-t border-hairline bg-white py-14 md:py-20 lg:py-24">
       <Container>
-        <div className="overflow-hidden rounded-[6px] border border-gold/30 bg-deep-brown p-6 text-cream shadow-sm sm:p-10 lg:p-12">
+        <div className="rounded-[6px] border border-gold/30 bg-deep-brown p-6 text-cream shadow-sm sm:p-10 lg:p-12">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-6">
-              <div className="rounded-[4px] border border-cream/15 bg-deep-brown-ink/40 p-2">
-                <EditorialImage
-                  image={PREVIEW_IMAGES.restaurantTeam}
-                  aspectClass="aspect-[4/3]"
-                  sizes="(min-width: 1024px) 520px, 100vw"
-                />
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-5">
               <SectionHeading
                 eyebrow="Partnerships"
                 heading="Good food brings people together."
@@ -28,35 +17,7 @@ export function HomePartnershipTeaser() {
                 description="Behind every order are independent kitchen teams and local delivery partners. Reefill works alongside both restaurant partners and delivery partners to keep neighbourhood food accessible."
               />
 
-              <div className="mt-8 grid grid-cols-1 gap-5 border-t border-cream/15 pt-7 sm:grid-cols-2">
-                <div className="rounded-[4px] border border-cream/12 bg-deep-brown-ink/35 p-4">
-                  <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                    01 &middot; Kitchens
-                  </span>
-                  <h3 className="mt-1.5 font-editorial text-xl font-semibold text-cream">
-                    Restaurant partners
-                  </h3>
-                  <p className="mt-2 text-[14.5px] leading-[1.6] text-cream/85">
-                    Local kitchens offering delivery and collection to nearby
-                    customers.
-                  </p>
-                </div>
-
-                <div className="rounded-[4px] border border-cream/12 bg-deep-brown-ink/35 p-4">
-                  <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                    02 &middot; Riders
-                  </span>
-                  <h3 className="mt-1.5 font-editorial text-xl font-semibold text-cream">
-                    Delivery partners
-                  </h3>
-                  <p className="mt-2 text-[14.5px] leading-[1.6] text-cream/85">
-                    People representing the final doorstep handoff across the
-                    community.
-                  </p>
-                </div>
-              </div>
-
-              <div className="mt-8 flex flex-wrap items-center gap-5">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <ActionLink href="/partners" variant="gold">
                   Partner With Reefill
                 </ActionLink>
@@ -64,6 +25,44 @@ export function HomePartnershipTeaser() {
                   Contact Our Team
                 </ActionLink>
               </div>
+            </div>
+
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
+              <article className="flex flex-col justify-between rounded-[4px] border border-cream/15 bg-deep-brown-ink/45 p-6">
+                <div>
+                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-gold/35 bg-deep-brown text-gold">
+                    <Store className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <p className="mt-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
+                    01 &middot; Kitchens
+                  </p>
+                  <h3 className="mt-1.5 font-editorial text-2xl font-semibold text-cream">
+                    Restaurant partners
+                  </h3>
+                  <p className="mt-2.5 text-[15px] leading-[1.6] text-cream/85">
+                    Local kitchens offering delivery and counter collection to
+                    nearby customers through the Reefill network.
+                  </p>
+                </div>
+              </article>
+
+              <article className="flex flex-col justify-between rounded-[4px] border border-cream/15 bg-deep-brown-ink/45 p-6">
+                <div>
+                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-gold/35 bg-deep-brown text-gold">
+                    <Bike className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <p className="mt-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
+                    02 &middot; Riders
+                  </p>
+                  <h3 className="mt-1.5 font-editorial text-2xl font-semibold text-cream">
+                    Delivery partners
+                  </h3>
+                  <p className="mt-2.5 text-[15px] leading-[1.6] text-cream/85">
+                    People representing the final doorstep handoff across local
+                    neighbourhoods with care and reliability.
+                  </p>
+                </div>
+              </article>
             </div>
           </div>
         </div>

@@ -5,6 +5,7 @@ export interface ReefillImageAsset {
   height: number;
   /**
    * Temporary preview photographs generated for the Local Stories prototype.
+   * Each asset is assigned to a single unique placement across the website.
    * Replace with client-owned photography and written model/venue consent
    * before public deployment.
    */
@@ -19,7 +20,7 @@ export const PREVIEW_IMAGES = {
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
-    category: "Restaurant-to-delivery-partner handoff",
+    category: "Home Hero — Restaurant-to-delivery handoff",
   },
   customersTable: {
     src: "/images/preview/mi-customers-table.jpg",
@@ -27,7 +28,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Customers enjoying Indian and Indo-Asian food together",
+    category: "Home Experience — Customers dining",
   },
   kitchenPlating: {
     src: "/images/preview/mi-kitchen-plating.jpg",
@@ -35,7 +36,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Indo-Asian kitchen activity",
+    category: "Home Experience — Indo-Asian kitchen plating",
   },
   riderStreet: {
     src: "/images/preview/mi-rider-street.jpg",
@@ -43,7 +44,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Delivery partner working",
+    category: "Home Experience — Delivery partner in neighbourhood",
   },
   deliveryDoorstep: {
     src: "/images/preview/mi-delivery-doorstep.jpg",
@@ -51,7 +52,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Food delivery doorstep handoff",
+    category: "Home Services — Doorstep delivery handoff",
   },
   collectionCounter: {
     src: "/images/preview/mi-collection-counter.jpg",
@@ -59,15 +60,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Restaurant counter collection",
-  },
-  restaurantTeam: {
-    src: "/images/preview/mi-restaurant-team.jpg",
-    alt: "An Indian restaurant owner and two aproned kitchen staff standing together beside their open kitchen pass in a warm arched dining room.",
-    width: 1200,
-    height: 900,
-    isTemporaryPreview: true,
-    category: "Restaurant owners and staff",
+    category: "Home Services — Counter collection handoff",
   },
   restaurantInterior: {
     src: "/images/preview/mi-restaurant-interior.jpg",
@@ -75,7 +68,7 @@ export const PREVIEW_IMAGES = {
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
-    category: "Modern Indian restaurant interior",
+    category: "About Intro — Modern Indian hotel dining room",
   },
   kitchenCounter: {
     src: "/images/preview/mi-kitchen-counter.jpg",
@@ -83,7 +76,39 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Indian and Indo-Asian food preparation",
+    category: "About Purpose — Indo-Asian and Indian kitchen counter",
+  },
+  servicesDelivery: {
+    src: "/images/preview/mi-services-delivery.jpg",
+    alt: "An Indian restaurant staff member handing a sealed brown kraft paper food bag at the doorway to a smiling Indian delivery rider.",
+    width: 1408,
+    height: 768,
+    isTemporaryPreview: true,
+    category: "Services Delivery — Kitchen-to-rider handoff",
+  },
+  servicesCollection: {
+    src: "/images/preview/mi-services-collection.jpg",
+    alt: "An Indian cafe host handing a folded brown kraft paper food bag across a wooden counter to a smiling Indian customer.",
+    width: 1200,
+    height: 900,
+    isTemporaryPreview: true,
+    category: "Services Collection — Counter handover",
+  },
+  restaurantTeam: {
+    src: "/images/preview/mi-restaurant-team.jpg",
+    alt: "An Indian restaurant owner and two aproned kitchen staff standing together beside their open kitchen pass in a warm arched dining room.",
+    width: 1200,
+    height: 900,
+    isTemporaryPreview: true,
+    category: "Partners Hero — Restaurant owner and culinary team",
+  },
+  partnersRestaurants: {
+    src: "/images/preview/mi-partners-restaurants.jpg",
+    alt: "Two Indian chefs preparing dishes behind a terracotta-tiled open kitchen pass in a bright contemporary Indian restaurant with cane chairs and indoor plants.",
+    width: 1408,
+    height: 768,
+    isTemporaryPreview: true,
+    category: "Partners Restaurants — Modern Indian open kitchen pass",
   },
   cafeDoorway: {
     src: "/images/preview/mi-cafe-doorway.jpg",
@@ -91,6 +116,6 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Everyday Indian neighbourhood context",
+    category: "Contact Intro — Contemporary Indian neighbourhood frontage",
   },
 } as const satisfies Record<string, ReefillImageAsset>;

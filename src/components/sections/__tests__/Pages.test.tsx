@@ -154,4 +154,45 @@ describe("Reefill public pages & scope compliance", () => {
       "tel:9515080666",
     );
   });
+
+  it("uses unique non-repeated preview images across all five pages", () => {
+    const pages = [
+      <AboutPage key="about" />,
+      <ServicesPage key="services" />,
+      <PartnersPage key="partners" />,
+      <ContactPage key="contact" />,
+    ];
+    const seenSrcs = new Set<string>();
+
+    // HomeHero renders mobile + desktop variants of the same hero asset
+    const homeRender = render(<HomePage />);
+    const homeHeroSrcs = new Set<string>();
+    const homeOtherSrcs: string[] = [];
+    homeRender.container.querySelectorAll("img").forEach((img) => {
+      const src = img.getAttribute("src") ?? "";
+      if (!src.includes("/images/preview/")) return;
+      if (src.includes("mi-hero-handoff.jpg")) {
+        homeHeroSrcs.add(src);
+      } else {
+        homeOtherSrcs.push(src);
+      }
+    });
+    homeHeroSrcs.forEach((src) => seenSrcs.add(src));
+    homeOtherSrcs.forEach((src) => {
+      expect(seenSrcs.has(src)).toBe(false);
+      seenSrcs.add(src);
+    });
+
+    for (const page of pages) {
+      const { container } = render(page);
+      container.querySelectorAll("img").forEach((img) => {
+        const src = img.getAttribute("src") ?? "";
+        if (!src.includes("/images/preview/")) return;
+        expect(seenSrcs.has(src)).toBe(false);
+        seenSrcs.add(src);
+      });
+    }
+
+    expect(seenSrcs.size).toBe(13);
+  });
 });
