@@ -17,7 +17,6 @@ export default function PartnersPage() {
       <PartnersHero />
       <PartnersSections />
       <PartnersCta />
-      <div className="h-12 bg-white md:h-16" aria-hidden="true" />
     </>
   );
 }

@@ -1,27 +1,55 @@
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
+import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { CONFIRMED_SERVICE_FAQS } from "@/lib/content";
+import { CONFIRMED_SERVICE_FAQS, VERIFIED_CONTACT } from "@/lib/content";
 
 export function ServicesFaq() {
   return (
-    <section className="border-t border-hairline bg-cream py-14 md:py-20">
+    <section className="border-t border-hairline bg-cream py-16 md:py-24">
       <Container>
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-5">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="flex flex-col justify-between gap-8 lg:col-span-5">
             <SectionHeading
               eyebrow="Questions"
               heading="Frequently asked questions."
-              description="Clear information about how Reefill's delivery and collection services work alongside the mobile app."
+              description="Clear answers on how Reefill's food delivery and food collection services fit into your day."
             />
+
+            <div className="rounded-[4px] border border-deep-brown/12 bg-white p-6">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                Need direct assistance?
+              </p>
+              <h3 className="mt-1.5 font-editorial text-xl font-semibold text-deep-brown">
+                Speak with our support team
+              </h3>
+              <p className="mt-2 text-[14.5px] leading-[1.6] text-warm-brown">
+                Reach out to us for customer assistance, service questions, or
+                partnership enquiries.
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-4">
+                <ActionLink href="/contact" variant="brown">
+                  Contact Us
+                </ActionLink>
+                {VERIFIED_CONTACT.contactNumbers[0] && (
+                  <a
+                    href={`tel:${VERIFIED_CONTACT.contactNumbers[0]}`}
+                    className="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                  >
+                    <Phone className="h-4 w-4" aria-hidden="true" />
+                    <span>{VERIFIED_CONTACT.contactNumbers[0]}</span>
+                  </a>
+                )}
+              </div>
+            </div>
           </div>
 
           <div className="lg:col-span-7">
-            <div className="space-y-3">
+            <div className="space-y-3.5">
               {CONFIRMED_SERVICE_FAQS.map((item) => (
                 <details
                   key={item.question}
-                  className="group rounded-[4px] border border-deep-brown/12 bg-white px-5 py-4 transition-colors duration-150 open:border-gold"
+                  className="group rounded-[4px] border border-deep-brown/12 border-l-2 border-l-transparent bg-white px-6 py-4 transition-colors duration-150 hover:border-gold/60 open:border-gold open:border-l-gold"
                 >
                   <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-left font-editorial text-[20px] font-semibold leading-snug text-deep-brown transition-colors duration-150 hover:text-warm-brown [&::-webkit-details-marker]:hidden">
                     <span>

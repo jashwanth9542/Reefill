@@ -54,7 +54,7 @@ describe("Reefill public pages & scope compliance", () => {
     ).toBeInTheDocument();
     expect(screen.getByText(/Delivery journey/i)).toBeInTheDocument();
     expect(screen.getByText(/Collection journey/i)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Our Services" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: /Our Services/i })).toHaveAttribute(
       "href",
       "/services",
     );
@@ -104,21 +104,20 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getByRole("heading", { level: 1, name: /Contact Us/i }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/Dhanush Techno Systems/i)).toBeInTheDocument();
+    expect(
+      screen.getAllByText(/Dhanush Techno Systems/i).length,
+    ).toBeGreaterThanOrEqual(1);
     expect(screen.getByText(/Visakhapatnam - 530022/i)).toBeInTheDocument();
 
-    expect(screen.getByRole("link", { name: "9515080666" })).toHaveAttribute(
-      "href",
-      "tel:9515080666",
-    );
-    expect(screen.getByRole("link", { name: "9701477447" })).toHaveAttribute(
-      "href",
-      "tel:9701477447",
-    );
-    expect(screen.getByRole("link", { name: "9640171819" })).toHaveAttribute(
-      "href",
-      "tel:9640171819",
-    );
+    expect(
+      screen.getAllByRole("link", { name: "9515080666" })[0],
+    ).toHaveAttribute("href", "tel:9515080666");
+    expect(
+      screen.getAllByRole("link", { name: "9701477447" })[0],
+    ).toHaveAttribute("href", "tel:9701477447");
+    expect(
+      screen.getAllByRole("link", { name: "9640171819" })[0],
+    ).toHaveAttribute("href", "tel:9640171819");
 
     expect(screen.getByText("General enquiries")).toBeInTheDocument();
     expect(screen.getByText("Customer assistance")).toBeInTheDocument();
@@ -147,7 +146,9 @@ describe("Reefill public pages & scope compliance", () => {
       "href",
       "/",
     );
-    expect(screen.getByText(/Dhanush Techno Systems/i)).toBeInTheDocument();
+    expect(
+      screen.getAllByText(/Dhanush Techno Systems/i).length,
+    ).toBeGreaterThanOrEqual(1);
     expect(screen.getByRole("link", { name: "9515080666" })).toHaveAttribute(
       "href",
       "tel:9515080666",

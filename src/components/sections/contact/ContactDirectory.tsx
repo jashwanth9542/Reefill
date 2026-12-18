@@ -15,12 +15,12 @@ export function ContactDirectory() {
   const activeType = searchParams.get("type");
 
   return (
-    <section className="bg-white py-12 md:py-20">
+    <section className="bg-white py-14 md:py-24">
       <Container>
         {/* Direct verified office & phone numbers */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
           {VERIFIED_CONTACT.officeAddress && (
-            <article className="rounded-[4px] border border-deep-brown/12 bg-cream p-6 sm:p-8">
+            <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
               <div className="flex items-start gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
                   <MapPin className="h-5 w-5" aria-hidden="true" />
@@ -45,7 +45,7 @@ export function ContactDirectory() {
           )}
 
           {VERIFIED_CONTACT.contactNumbers.length > 0 && (
-            <article className="rounded-[4px] border border-deep-brown/12 bg-cream p-6 sm:p-8">
+            <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
               <div className="flex items-start gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
                   <Phone className="h-5 w-5" aria-hidden="true" />
@@ -131,6 +131,32 @@ export function ContactDirectory() {
             })}
           </div>
         </div>
+
+        {/* Calm closing reassurance band */}
+        {VERIFIED_CONTACT.contactNumbers.length > 0 && (
+          <div className="mt-12 rounded-[4px] border border-gold/30 bg-deep-brown p-6 text-cream sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-8">
+            <div>
+              <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
+                Direct line
+              </p>
+              <h3 className="mt-1 font-editorial text-2xl font-semibold text-cream">
+                Prefer to call our Visakhapatnam office directly?
+              </h3>
+            </div>
+            <div className="mt-4 flex flex-wrap gap-3 sm:mt-0 sm:shrink-0">
+              {VERIFIED_CONTACT.contactNumbers.map((num) => (
+                <a
+                  key={num}
+                  href={`tel:${num}`}
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-gold/50 bg-deep-brown-ink/60 px-4 py-2 text-[15px] font-semibold tabular-nums text-cream transition-colors duration-150 hover:border-gold hover:bg-gold hover:text-deep-brown-ink"
+                >
+                  <Phone className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>{num}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
 
         {VERIFIED_SOCIAL_LINKS.length > 0 && (
           <div className="mt-12 border-t border-hairline pt-10">
