@@ -13,16 +13,16 @@ This project implements **Design Concept 02: Local Stories** as an informational
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/preview/in-hero-handoff.jpg` | Home Hero | Temporary preview image | Replace with real restaurant-to-rider handoff photography with written consent. |
-| `/images/preview/in-customers-table.jpg` | Home Experience, About People | Temporary preview image | Replace with real customer dining photograph with usage rights. |
-| `/images/preview/in-kitchen-plating.jpg` | Home Experience, Partners Restaurants | Temporary preview image | Replace with real kitchen preparation photograph with venue permission. |
-| `/images/preview/in-rider-street.jpg` | Home Experience, About People, Partners Delivery | Temporary preview image | Replace with real delivery partner photograph with consent. |
-| `/images/preview/in-delivery-doorstep.jpg` | Home Services, Services Delivery | Temporary preview image | Replace with real doorstep handoff photograph. |
-| `/images/preview/in-collection-counter.jpg` | Home Services, Services Collection | Temporary preview image | Replace with real counter collection photograph. |
-| `/images/preview/in-restaurant-team.jpg` | Home Partnerships, About People, Partners Hero | Temporary preview image | Replace with real restaurant staff/owner photograph with consent. |
-| `/images/preview/in-restaurant-interior.jpg` | About Intro | Temporary preview image | Replace with real local restaurant interior photograph. |
-| `/images/preview/in-kitchen-counter.jpg` | About Purpose, Services Intro | Temporary preview image | Replace with real kitchen counter / food parcel photograph. |
-| `/images/preview/in-cafe-doorway.jpg` | About Origin, Contact Intro | Temporary preview image | Replace with real neighbourhood restaurant exterior / team photograph. |
+| `/images/preview/mi-hero-handoff.jpg` | Home Hero | Temporary preview image | Replace with real restaurant-to-rider handoff photography with written consent. |
+| `/images/preview/mi-customers-table.jpg` | Home Experience, About People | Temporary preview image | Replace with real customer dining photograph with usage rights. |
+| `/images/preview/mi-kitchen-plating.jpg` | Home Experience, Partners Restaurants | Temporary preview image | Replace with real kitchen preparation photograph with venue permission. |
+| `/images/preview/mi-rider-street.jpg` | Home Experience, About People, Partners Delivery | Temporary preview image | Replace with real delivery partner photograph with consent. |
+| `/images/preview/mi-delivery-doorstep.jpg` | Home Services, Services Delivery | Temporary preview image | Replace with real doorstep handoff photograph. |
+| `/images/preview/mi-collection-counter.jpg` | Home Services, Services Collection | Temporary preview image | Replace with real counter collection photograph. |
+| `/images/preview/mi-restaurant-team.jpg` | Home Partnerships, About People, Partners Hero | Temporary preview image | Replace with real restaurant staff/owner photograph with consent. |
+| `/images/preview/mi-restaurant-interior.jpg` | About Intro | Temporary preview image | Replace with real local restaurant interior photograph. |
+| `/images/preview/mi-kitchen-counter.jpg` | About Purpose, Services Intro | Temporary preview image | Replace with real kitchen counter / food parcel photograph. |
+| `/images/preview/mi-cafe-doorway.jpg` | About Origin, Contact Intro | Temporary preview image | Replace with real neighbourhood restaurant exterior / team photograph. |
 
 ## 3. Remaining Pending Approvals (`src/lib/content.ts`, `src/lib/seo.ts`)
 
