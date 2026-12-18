@@ -5,7 +5,7 @@ import { CONFIRMED_SERVICE_FAQS } from "@/lib/content";
 
 export function ServicesFaq() {
   return (
-    <section className="bg-white py-14 md:py-20">
+    <section className="border-t border-hairline bg-cream py-14 md:py-20">
       <Container>
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
@@ -21,7 +21,7 @@ export function ServicesFaq() {
               {CONFIRMED_SERVICE_FAQS.map((item) => (
                 <details
                   key={item.question}
-                  className="group rounded-[4px] border border-deep-brown/12 bg-cream-soft px-5 py-4 transition-colors duration-150 open:border-gold open:bg-cream"
+                  className="group rounded-[4px] border border-deep-brown/12 bg-white px-5 py-4 transition-colors duration-150 open:border-gold"
                 >
                   <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-left font-editorial text-[20px] font-semibold leading-snug text-deep-brown transition-colors duration-150 hover:text-warm-brown [&::-webkit-details-marker]:hidden">
                     <span>

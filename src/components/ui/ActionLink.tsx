@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 
-type ActionVariant = "gold" | "brown" | "outline" | "link";
+type ActionVariant = "gold" | "brown" | "outline" | "outline-light" | "link";
 
 interface ActionLinkProps {
   href: string;
@@ -19,6 +19,8 @@ const VARIANT_CLASSES: Record<ActionVariant, string> = {
     "bg-deep-brown text-cream border border-deep-brown hover:bg-warm-brown hover:border-warm-brown font-semibold px-6 py-3 rounded-[4px] shadow-sm",
   outline:
     "bg-transparent text-deep-brown border border-deep-brown/30 hover:border-deep-brown hover:bg-deep-brown/5 font-semibold px-6 py-3 rounded-[4px]",
+  "outline-light":
+    "bg-transparent text-cream border border-cream/45 hover:border-cream hover:bg-cream/10 font-semibold px-6 py-3 rounded-[4px]",
   link: "text-deep-brown hover:text-warm-brown underline underline-offset-4 decoration-deep-brown/40 hover:decoration-warm-brown font-semibold px-1 py-2",
 };
 

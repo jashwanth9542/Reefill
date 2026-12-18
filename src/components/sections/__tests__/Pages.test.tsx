@@ -38,13 +38,9 @@ describe("Reefill public pages & scope compliance", () => {
       screen.getByRole("link", { name: /Partner With Reefill/i }),
     ).toHaveAttribute("href", "/partners");
 
-    expect(screen.getByText(/Industry ratings/i)).toBeInTheDocument();
-    expect(screen.getByText("Capterra")).toBeInTheDocument();
-    expect(screen.getByText("SoftwareSuggest")).toBeInTheDocument();
-    expect(screen.getByText("Google")).toBeInTheDocument();
-
     const text = container.textContent ?? "";
     expect(text).not.toMatch(/checkout|shopping cart|sign up|log in/i);
+    expect(text).not.toMatch(/Industry ratings|Experience Reefill/i);
   });
 
   it("renders About Us with ecosystem flows and next step links", () => {

@@ -78,36 +78,6 @@ export const VERIFIED_SOCIAL_LINKS: VerifiedSocialLink[] = [];
 
 export const VERIFIED_LEGAL_LINKS: VerifiedLegalLink[] = [];
 
-export interface IndustryRatingItem {
-  platform: "capterra" | "softwaresuggest" | "google";
-  platformLabel: string;
-  subLabel?: string;
-  score: string;
-  summary: string;
-}
-
-export const INDUSTRY_RATINGS: IndustryRatingItem[] = [
-  {
-    platform: "capterra",
-    platformLabel: "Capterra",
-    score: "4.7",
-    summary: "Reviews voted us as the value-for-money billing solution",
-  },
-  {
-    platform: "softwaresuggest",
-    platformLabel: "SoftwareSuggest",
-    score: "4.7",
-    summary: "Rated as the most user-friendly restaurant POS",
-  },
-  {
-    platform: "google",
-    platformLabel: "Google",
-    subLabel: "28K Reviews",
-    score: "4.9",
-    summary: "Restaurateurs rated us the most recommended POS provider",
-  },
-];
-
 export const PENDING_CLIENT_COPY: {
   originStory: PendingClientCopy<{ paragraphs: string[] }>;
   missionAndVision: PendingClientCopy<{

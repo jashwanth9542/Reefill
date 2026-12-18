@@ -8,7 +8,6 @@ This project implements **Design Concept 02: Local Stories** as an informational
 | :--- | :--- | :--- |
 | Reefill Emblem & Wordmark (`/images/brand/reefill-*.png`, `src/app/icon.svg`) | Global Header, Global Footer, Browser Favicon | Extracted cleanly from client-supplied brand lockup. Supply original vector SVG master when available. |
 | Office Address & Contact Numbers (`src/lib/content.ts`) | `/contact` & Global Footer | Dhanush Techno Systems, 54-12-55/11, Opp. Tea Tree Lane, Bhanu Nagar, Maddilapalem, Visakhapatnam - 530022; Phones: `9515080666`, `9701477447`, `9640171819`. |
-| Industry Ratings (`HomeIndustryRatings`) | Home (`HomeIndustryRatings`) | Capterra (`4.7`), SoftwareSuggest (`4.7`), Google (`4.9`, `28K Reviews`). Confirm exact Reefill-specific rating copy before public launch. |
 
 ## 2. Temporary Preview Photography Requiring Replacement Before Production
 

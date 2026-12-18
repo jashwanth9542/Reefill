@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function PartnersCta() {
   return (
-    <section className="bg-deep-brown py-12 text-cream md:py-20">
+    <section className="bg-deep-brown py-14 text-cream md:py-20">
       <Container>
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
@@ -17,11 +17,7 @@ export function PartnersCta() {
             <ActionLink href="/contact?type=restaurant" variant="gold">
               Restaurant partnerships
             </ActionLink>
-            <ActionLink
-              href="/contact?type=delivery"
-              variant="outline"
-              className="border-cream/40 text-cream hover:border-cream hover:bg-cream/10"
-            >
+            <ActionLink href="/contact?type=delivery" variant="outline-light">
               Delivery partnerships
             </ActionLink>
           </div>
