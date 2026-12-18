@@ -1,0 +1,44 @@
+import Image from "next/image";
+import type { ReefillImageAsset } from "@/lib/images";
+
+interface EditorialImageProps {
+  image: ReefillImageAsset;
+  sizes: string;
+  aspectClass?: string;
+  objectPosition?: string;
+  priority?: boolean;
+  caption?: string;
+  className?: string;
+}
+
+export function EditorialImage({
+  image,
+  sizes,
+  aspectClass = "aspect-[4/3]",
+  objectPosition = "object-center",
+  priority = false,
+  caption,
+  className = "",
+}: EditorialImageProps) {
+  return (
+    <figure className={className}>
+      <div
+        className={`relative w-full overflow-hidden rounded-[2px] bg-deep-brown/10 ${aspectClass}`}
+      >
+        <Image
+          src={image.src}
+          alt={image.alt}
+          fill
+          sizes={sizes}
+          priority={priority}
+          className={`object-cover ${objectPosition}`}
+        />
+      </div>
+      {caption && (
+        <figcaption className="mt-2.5 text-[13px] leading-snug text-warm-brown">
+          {caption}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
