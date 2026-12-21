@@ -6,17 +6,20 @@ import { CONFIRMED_SERVICE_FAQS, VERIFIED_CONTACT } from "@/lib/content";
 
 export function ServicesFaq() {
   return (
-    <section className="border-t border-hairline bg-cream py-16 md:py-24">
+    <section
+      id="faq"
+      className="scroll-mt-8 border-t border-hairline bg-white py-16 md:py-24"
+    >
       <Container>
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="flex flex-col justify-between gap-8 lg:col-span-5">
             <SectionHeading
-              eyebrow="Questions"
+              eyebrow="Questions & app guide"
               heading="Frequently asked questions."
-              description="Clear answers on how Reefill's food delivery and food collection services fit into your day."
+              description="Clear answers on how Reefill's food delivery and food collection services work alongside the existing mobile application."
             />
 
-            <div className="rounded-[4px] border border-deep-brown/12 bg-white p-6">
+            <div className="rounded-[6px] border border-deep-brown/12 bg-cream p-6 sm:p-7">
               <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
                 Need direct assistance?
               </p>
@@ -49,7 +52,7 @@ export function ServicesFaq() {
               {CONFIRMED_SERVICE_FAQS.map((item) => (
                 <details
                   key={item.question}
-                  className="group rounded-[4px] border border-deep-brown/12 border-l-2 border-l-transparent bg-white px-6 py-4 transition-colors duration-150 hover:border-gold/60 open:border-gold open:border-l-gold"
+                  className="group rounded-[4px] border border-deep-brown/12 border-l-2 border-l-transparent bg-cream-soft px-6 py-4 transition-colors duration-150 hover:border-gold/60 open:border-gold open:border-l-gold open:bg-cream"
                 >
                   <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-left font-editorial text-[20px] font-semibold leading-snug text-deep-brown transition-colors duration-150 hover:text-warm-brown [&::-webkit-details-marker]:hidden">
                     <span>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Container } from "@/components/layout/Container";
 import { ServicesCollection } from "@/components/sections/services/ServicesCollection";
 import { ServicesComparison } from "@/components/sections/services/ServicesComparison";
 import { ServicesDelivery } from "@/components/sections/services/ServicesDelivery";
@@ -17,8 +18,14 @@ export default function ServicesPage() {
   return (
     <>
       <ServicesIntro />
-      <ServicesDelivery />
-      <ServicesCollection />
+      <section className="bg-white py-12 md:py-16 lg:py-20">
+        <Container>
+          <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-2 lg:gap-10">
+            <ServicesDelivery />
+            <ServicesCollection />
+          </div>
+        </Container>
+      </section>
       <ServicesComparison />
       <ServicesFaq />
     </>

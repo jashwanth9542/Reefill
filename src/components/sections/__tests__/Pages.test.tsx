@@ -66,11 +66,23 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getByRole("heading", {
         level: 1,
-        name: /Food that fits your day/i,
+        name: /Food that fits your everyday life/i,
       }),
     ).toBeInTheDocument();
     expect(container.querySelector("#delivery")).toBeInTheDocument();
     expect(container.querySelector("#collection")).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: /Your favourite local food, delivered/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: /Good food, ready when you collect/i,
+      }),
+    ).toBeInTheDocument();
     expect(screen.getByText(/Delivery vs Collection/i)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: /Frequently asked questions/i }),

@@ -18,7 +18,7 @@ const COMPARISON_OPTIONS = [
         value: "Selected inside the Reefill mobile application.",
       },
       {
-        label: "Best suited for",
+        label: "Everyday fit",
         value:
           "Evenings in, shared meals at home, or busy days when stepping out is inconvenient.",
       },
@@ -39,7 +39,7 @@ const COMPARISON_OPTIONS = [
         value: "Selected inside the Reefill mobile application.",
       },
       {
-        label: "Best suited for",
+        label: "Everyday fit",
         value:
           "Neighbourhood walks, commutes, and moments when you are already nearby.",
       },
@@ -47,12 +47,33 @@ const COMPARISON_OPTIONS = [
   },
 ] as const;
 
+const EVERYDAY_SITUATIONS = [
+  {
+    moment: "Evenings at home",
+    detail:
+      "Choose Food Delivery when family or friends are gathered at home and you want dishes brought from nearby kitchens to your door.",
+  },
+  {
+    moment: "Daily commutes & errands",
+    detail:
+      "Choose Food Collection when you are already walking past a local restaurant and prefer to pick up straight from the counter.",
+  },
+  {
+    moment: "One Reefill application",
+    detail:
+      "Both services are accessed through the existing Reefill mobile application; this site introduces how each option fits your routine.",
+  },
+] as const;
+
 export function ServicesComparison() {
   return (
-    <section className="bg-white py-14 md:py-20">
+    <section
+      id="comparison"
+      className="scroll-mt-8 border-t border-hairline bg-cream py-14 md:py-20"
+    >
       <Container>
         <SectionHeading
-          eyebrow="At a glance"
+          eyebrow="Everyday routines"
           heading="Delivery vs Collection"
           description="Both options connect you to the same local kitchens through the Reefill app, giving you flexibility depending on your day."
         />
@@ -63,7 +84,7 @@ export function ServicesComparison() {
             return (
               <div
                 key={option.title}
-                className="rounded-[4px] border border-deep-brown/12 bg-cream-soft p-6 transition-colors duration-150 hover:border-gold sm:p-8"
+                className="rounded-[6px] border border-deep-brown/12 bg-white p-6 transition-colors duration-150 hover:border-gold sm:p-8"
               >
                 <div className="flex items-center justify-between gap-4 border-b border-hairline pb-5">
                   <div>
@@ -74,7 +95,7 @@ export function ServicesComparison() {
                       {option.title}
                     </h3>
                   </div>
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </div>
                 </div>
@@ -94,6 +115,24 @@ export function ServicesComparison() {
               </div>
             );
           })}
+        </div>
+
+        {/* Everyday situations informational row */}
+        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-6">
+          {EVERYDAY_SITUATIONS.map((item) => (
+            <div
+              key={item.moment}
+              className="rounded-[4px] border border-deep-brown/10 bg-cream-soft p-5 sm:p-6"
+            >
+              <div className="mb-3 h-[2px] w-7 bg-gold" aria-hidden="true" />
+              <h3 className="font-editorial text-lg font-semibold text-deep-brown">
+                {item.moment}
+              </h3>
+              <p className="mt-2 text-[14.5px] leading-[1.6] text-warm-brown">
+                {item.detail}
+              </p>
+            </div>
+          ))}
         </div>
       </Container>
     </section>
