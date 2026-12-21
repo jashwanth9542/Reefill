@@ -66,7 +66,7 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getByRole("heading", {
         level: 1,
-        name: /Food that fits your everyday life/i,
+        name: /Food that fits your day/i,
       }),
     ).toBeInTheDocument();
     expect(container.querySelector("#delivery")).toBeInTheDocument();

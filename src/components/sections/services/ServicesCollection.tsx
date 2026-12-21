@@ -9,7 +9,7 @@ export function ServicesCollection() {
   return (
     <article
       id="collection"
-      className="group flex h-full scroll-mt-8 flex-col justify-between overflow-hidden rounded-[6px] border border-deep-brown/15 bg-cream shadow-sm transition-colors duration-200 hover:border-gold"
+      className="flex h-full scroll-mt-8 flex-col justify-between overflow-hidden rounded-[6px] border border-deep-brown/15 bg-cream shadow-sm hover:border-gold"
     >
       {/* Contrasting deep-brown top accent rule */}
       <div>
@@ -74,20 +74,17 @@ export function ServicesCollection() {
             fill
             priority
             sizes="(min-width: 1024px) 500px, 100vw"
-            className="object-cover object-[center_20%] transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:transform-none"
+            className="object-cover object-[center_20%]"
           />
         </div>
 
         <div className="mt-6">
           <Link
             href="#faq"
-            className="group/link inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
+            className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
           >
             <span>Read collection questions</span>
-            <ArrowRight
-              className="h-4 w-4 transition-transform duration-150 group-hover/link:translate-x-0.5 motion-reduce:transform-none"
-              aria-hidden="true"
-            />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
       </div>

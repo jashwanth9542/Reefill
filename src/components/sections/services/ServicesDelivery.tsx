@@ -9,7 +9,7 @@ export function ServicesDelivery() {
   return (
     <article
       id="delivery"
-      className="group flex h-full scroll-mt-8 flex-col overflow-hidden rounded-[6px] border border-deep-brown/15 bg-white shadow-sm transition-colors duration-200 hover:border-gold"
+      className="flex h-full scroll-mt-8 flex-col overflow-hidden rounded-[6px] border border-deep-brown/15 bg-white shadow-sm hover:border-gold"
     >
       {/* Subtle gold architectural accent rule */}
       <div className="h-[3px] w-full bg-gold" aria-hidden="true" />
@@ -22,7 +22,7 @@ export function ServicesDelivery() {
           fill
           priority
           sizes="(min-width: 1024px) 540px, 100vw"
-          className="object-cover object-[72%_center] transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:transform-none"
+          className="object-cover object-[72%_center]"
         />
       </div>
 
@@ -83,13 +83,10 @@ export function ServicesDelivery() {
         <div className="mt-7 pt-2">
           <Link
             href="#comparison"
-            className="group/link inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
+            className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
           >
             <span>Compare delivery &amp; collection</span>
-            <ArrowRight
-              className="h-4 w-4 transition-transform duration-150 group-hover/link:translate-x-0.5 motion-reduce:transform-none"
-              aria-hidden="true"
-            />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
       </div>

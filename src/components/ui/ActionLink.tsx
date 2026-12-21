@@ -33,7 +33,7 @@ export function ActionLink({
   external = false,
 }: ActionLinkProps) {
   const baseClasses =
-    "group inline-flex min-h-[44px] items-center justify-center gap-2 text-[15px] leading-snug transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-3";
+    "inline-flex min-h-[44px] items-center justify-center gap-2 text-[15px] leading-snug focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-3";
 
   const combined = `${baseClasses} ${VARIANT_CLASSES[variant]} ${className}`;
 
@@ -41,10 +41,7 @@ export function ActionLink({
     <>
       <span>{children}</span>
       {showArrow && (
-        <ArrowRight
-          className="h-4 w-4 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5 motion-reduce:transform-none"
-          aria-hidden="true"
-        />
+        <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
       )}
     </>
   );

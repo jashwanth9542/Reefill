@@ -84,7 +84,7 @@ export function ServicesComparison() {
             return (
               <div
                 key={option.title}
-                className="rounded-[6px] border border-deep-brown/12 bg-white p-6 transition-colors duration-150 hover:border-gold sm:p-8"
+                className="rounded-[6px] border border-deep-brown/12 bg-white p-6 hover:border-gold sm:p-8"
               >
                 <div className="flex items-center justify-between gap-4 border-b border-hairline pb-5">
                   <div>
