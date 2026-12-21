@@ -22,7 +22,7 @@ export function ServicesDelivery() {
           fill
           priority
           sizes="(min-width: 1024px) 540px, 100vw"
-          className="object-cover object-[72%_center]"
+          className="object-cover object-center"
         />
       </div>
 

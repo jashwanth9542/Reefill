@@ -183,7 +183,7 @@ describe("Reefill public pages & scope compliance", () => {
     homeRender.container.querySelectorAll("img").forEach((img) => {
       const src = img.getAttribute("src") ?? "";
       if (!src.includes("/images/preview/")) return;
-      if (src.includes("mi-hero-handoff.jpg")) {
+      if (src.includes("real-hero-handoff.jpg")) {
         homeHeroSrcs.add(src);
       } else {
         homeOtherSrcs.push(src);

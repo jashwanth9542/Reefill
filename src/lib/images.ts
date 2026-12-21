@@ -4,8 +4,8 @@ export interface ReefillImageAsset {
   width: number;
   height: number;
   /**
-   * Temporary preview photographs generated for the Local Stories prototype.
-   * Each asset is assigned to a single unique placement across the website.
+   * Temporary candid 35mm documentary preview photographs for the Reefill prototype.
+   * Each asset is unique across all five pages and contains zero text or logos.
    * Replace with client-owned photography and written model/venue consent
    * before public deployment.
    */
@@ -15,95 +15,95 @@ export interface ReefillImageAsset {
 
 export const PREVIEW_IMAGES = {
   heroHandoff: {
-    src: "/images/preview/mi-hero-handoff.jpg",
-    alt: "An Indian restaurant team member smiling as they hand a sealed brown kraft paper food bag to an Indian delivery partner at a fluted teak and brass doorway.",
+    src: "/images/preview/real-hero-handoff.jpg",
+    alt: "An Indian restaurant worker in a dark cotton apron handing a plain brown paper food parcel to an Indian delivery rider at the restaurant doorway.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
     category: "Home Hero — Restaurant-to-delivery handoff",
   },
   customersTable: {
-    src: "/images/preview/mi-customers-table.jpg",
-    alt: "Three Indian friends sharing steamed momos, Hakka noodles, curry, and naan around a sunlit wooden restaurant table.",
+    src: "/images/preview/real-customers-table.jpg",
+    alt: "Three Indian friends laughing and sharing steamed momos, Hakka noodles, curry, and naan around a sunlit restaurant window table.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
     category: "Home Experience — Customers dining",
   },
   kitchenPlating: {
-    src: "/images/preview/mi-kitchen-plating.jpg",
-    alt: "An Indian chef in a dark apron plating wok-tossed Hakka noodles and chilli paneer into ceramic bowls at a restaurant kitchen pass.",
+    src: "/images/preview/real-kitchen-plating.jpg",
+    alt: "An Indian chef focused on plating steaming wok-tossed Hakka noodles and chilli paneer into stoneware bowls on the kitchen pass.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
     category: "Home Experience — Indo-Asian kitchen plating",
   },
   riderStreet: {
-    src: "/images/preview/mi-rider-street.jpg",
-    alt: "An Indian delivery partner wearing a plain dark helmet and unbranded insulated backpack riding along a tree-lined neighbourhood street.",
+    src: "/images/preview/real-rider-street.jpg",
+    alt: "An Indian delivery rider wearing a dark helmet and unbranded insulated backpack riding a scooter along a leafy Indian neighbourhood street.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Experience — Delivery partner in neighbourhood",
+    category: "Home Experience — Delivery partner on neighbourhood street",
   },
   deliveryDoorstep: {
-    src: "/images/preview/mi-delivery-doorstep.jpg",
-    alt: "An Indian delivery partner handing a sealed brown paper food parcel to a smiling Indian customer at an apartment doorway.",
+    src: "/images/preview/real-delivery-doorstep.jpg",
+    alt: "An Indian delivery partner handing a folded brown paper food bag to a smiling Indian customer at an apartment doorway.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
     category: "Home Services — Doorstep delivery handoff",
   },
   collectionCounter: {
-    src: "/images/preview/mi-collection-counter.jpg",
-    alt: "A smiling Indian guest in a cotton kurta collecting a sealed brown paper food bag from an Indian hospitality host across a fluted teak and stone restaurant counter.",
+    src: "/images/preview/real-collection-counter.jpg",
+    alt: "A smiling Indian guest in a cotton kurta collecting a plain brown paper food parcel from an Indian host across a teak and stone counter.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
     category: "Home Services — Counter collection handoff",
   },
   restaurantInterior: {
-    src: "/images/preview/mi-restaurant-interior.jpg",
-    alt: "A sunlit modern Indian boutique hotel and restaurant dining room with fluted teak paneling, arched plaster niches, brass pendant lamps, cane chairs, and chefs at the open pass.",
+    src: "/images/preview/real-restaurant-interior.jpg",
+    alt: "A sunlit modern Indian boutique hotel dining room with plaster arches, brass pendant lamps, cane chairs, potted palms, and chefs at the open pass.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
     category: "About Intro — Modern Indian hotel dining room",
   },
   kitchenCounter: {
-    src: "/images/preview/mi-kitchen-counter.jpg",
-    alt: "A wooden kitchen counter arranged with twine-tied brown paper parcels, steamed momos, Hakka noodles, chilli sauce, fresh coriander, and warm naan.",
+    src: "/images/preview/real-kitchen-counter.jpg",
+    alt: "An Indian restaurant wooden prep counter with twine-tied brown paper parcels, brass tiffin carriers, steamed momos, Hakka noodles, chilli chutney, and naan.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "About Purpose — Indo-Asian and Indian kitchen counter",
+    category: "About Purpose — Indian and Indo-Asian kitchen counter",
   },
   servicesDelivery: {
-    src: "/images/preview/mi-services-delivery.jpg",
-    alt: "An Indian restaurant staff member handing a sealed brown kraft paper food bag at the doorway to a smiling Indian delivery rider.",
-    width: 1408,
-    height: 768,
-    isTemporaryPreview: true,
-    category: "Services Delivery — Kitchen-to-rider handoff",
-  },
-  servicesCollection: {
-    src: "/images/preview/mi-services-collection.jpg",
-    alt: "An Indian cafe host handing a folded brown kraft paper food bag across a wooden counter to a smiling Indian customer.",
+    src: "/images/preview/real-services-delivery.jpg",
+    alt: "An Indian family serving freshly delivered Indo-Asian Hakka noodles, chilli paneer, curry, and naan out of ceramic bowls beside brown takeaway parcels at home.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Services Collection — Counter handover",
+    category: "Services Delivery — Home dining table unpacking",
+  },
+  servicesCollection: {
+    src: "/images/preview/real-services-collection.jpg",
+    alt: "An Indian customer picking up a twine-tied brown kraft food bag beside steaming bamboo dim sum baskets on a modern fluted-teak pickup counter.",
+    width: 1200,
+    height: 900,
+    isTemporaryPreview: true,
+    category: "Services Collection — Pickup lounge counter",
   },
   restaurantTeam: {
-    src: "/images/preview/mi-restaurant-team.jpg",
-    alt: "An Indian restaurant owner and two aproned kitchen staff standing together beside their open kitchen pass in a warm arched dining room.",
+    src: "/images/preview/real-restaurant-team.jpg",
+    alt: "A middle-aged Indian restaurant owner standing beside two aproned kitchen staff members inside a warm modern Indian dining room.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
     category: "Partners Hero — Restaurant owner and culinary team",
   },
   partnersRestaurants: {
-    src: "/images/preview/mi-partners-restaurants.jpg",
+    src: "/images/preview/real-partners-restaurants.jpg",
     alt: "Two Indian chefs preparing dishes behind a terracotta-tiled open kitchen pass in a bright contemporary Indian restaurant with cane chairs and indoor plants.",
     width: 1408,
     height: 768,
@@ -111,11 +111,11 @@ export const PREVIEW_IMAGES = {
     category: "Partners Restaurants — Modern Indian open kitchen pass",
   },
   cafeDoorway: {
-    src: "/images/preview/mi-cafe-doorway.jpg",
-    alt: "A contemporary Indian neighbourhood restaurant storefront with teak fascia, potted palms, and two Indian locals walking past along the pavement.",
+    src: "/images/preview/real-cafe-doorway.jpg",
+    alt: "Two Indian locals conversing naturally outside the teak-framed courtyard entrance of a modern sandstone Indian neighbourhood restaurant with potted palms.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Contact Intro — Contemporary Indian neighbourhood frontage",
+    category: "Contact Intro — Modern Indian restaurant courtyard entrance",
   },
 } as const satisfies Record<string, ReefillImageAsset>;
