@@ -23,7 +23,7 @@ export function ReefillLogo({
     <Link
       href="/"
       aria-label="Reefill — Home"
-      className={`inline-flex min-h-[44px] items-center gap-2.5 transition-opacity duration-150 hover:opacity-85 ${className}`}
+      className={`inline-flex min-h-[44px] items-center gap-2.5 hover:opacity-85 ${className}`}
     >
       <Image
         src={emblemSrc}

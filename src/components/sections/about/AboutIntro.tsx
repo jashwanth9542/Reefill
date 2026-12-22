@@ -23,7 +23,7 @@ export function AboutIntro() {
               href={VERIFIED_APP_LINKS.websiteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[4px] border border-gold bg-gold px-6 py-3 text-[15px] font-semibold tracking-[0.01em] text-deep-brown-ink transition-colors duration-150 hover:border-gold-hover hover:bg-gold-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[4px] border border-gold bg-gold px-6 py-3 text-[15px] font-semibold tracking-[0.01em] text-deep-brown-ink hover:border-gold-hover hover:bg-gold-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               <span>Order Now</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

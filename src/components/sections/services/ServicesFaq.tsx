@@ -62,7 +62,7 @@ export function ServicesFaq() {
                       {item.question}
                     </span>
                     <ChevronDown
-                      className="h-5 w-5 shrink-0 text-warm-brown group-open:rotate-180"
+                      className="h-5 w-5 shrink-0 text-warm-brown"
                       aria-hidden="true"
                     />
                   </summary>

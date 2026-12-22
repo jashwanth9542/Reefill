@@ -21,7 +21,7 @@ export function DesktopNav() {
               <Link
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
-                className={`inline-flex min-h-[44px] items-center whitespace-nowrap border-b-2 px-0.5 text-[15px] transition-colors duration-150 lg:text-[15.5px] ${
+                className={`inline-flex min-h-[44px] items-center whitespace-nowrap border-b-2 px-0.5 text-[15px] lg:text-[15.5px] ${
                   isActive
                     ? "border-gold font-semibold text-deep-brown"
                     : "border-transparent font-medium text-warm-brown hover:border-gold/50 hover:text-deep-brown"

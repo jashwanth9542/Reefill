@@ -252,8 +252,8 @@ describe("Reefill public pages & scope compliance", () => {
     const homeOtherSrcs: string[] = [];
     homeRender.container.querySelectorAll("img").forEach((img) => {
       const src = img.getAttribute("src") ?? "";
-      if (!src.includes("/images/preview/")) return;
-      if (src.includes("min-hero-handoff.jpg")) {
+      if (!src.includes("/images/editorial/")) return;
+      if (src.includes("hero-handoff.jpg")) {
         homeHeroSrcs.add(src);
       } else {
         homeOtherSrcs.push(src);
@@ -269,7 +269,7 @@ describe("Reefill public pages & scope compliance", () => {
       const { container } = render(page);
       container.querySelectorAll("img").forEach((img) => {
         const src = img.getAttribute("src") ?? "";
-        if (!src.includes("/images/preview/")) return;
+        if (!src.includes("/images/editorial/")) return;
         expect(seenSrcs.has(src)).toBe(false);
         seenSrcs.add(src);
       });

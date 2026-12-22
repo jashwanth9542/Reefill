@@ -4,10 +4,10 @@ export interface ReefillImageAsset {
   width: number;
   height: number;
   /**
-   * Minimalist editorial preview photographs for the Reefill prototype.
-   * Each asset is unique across all five pages and contains zero text or logos.
-   * Replace with client-owned photography and written model/venue consent
-   * before public deployment.
+   * Original editorial photography assets organized under /images/editorial/.
+   * Every photograph is unique across the entire website and contains no
+   * fabricated brand logos or text overlays. Replace with client-owned photography
+   * and signed venue/model releases prior to public launch.
    */
   isTemporaryPreview: true;
   category: string;
@@ -15,107 +15,107 @@ export interface ReefillImageAsset {
 
 export const PREVIEW_IMAGES = {
   heroHandoff: {
-    src: "/images/preview/min-hero-handoff.jpg",
-    alt: "An Indian hospitality worker in a charcoal apron handing a crisp unbranded brown paper parcel to a delivery rider at a minimalist plaster and teak doorway.",
+    src: "/images/editorial/hero-handoff.jpg",
+    alt: "An Indian restaurant staff member in a charcoal apron handing a sealed brown paper takeaway bag to a smiling delivery partner beside a scooter on a sunlit veranda.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
-    category: "Home Hero — Minimalist doorway handoff",
+    category: "Home Hero — Restaurant-to-rider veranda handoff",
   },
   customersTable: {
-    src: "/images/preview/min-customers-table.jpg",
-    alt: "Three Indian friends in neutral linen clothing sharing stoneware plates of steamed momos, Hakka noodles, and naan at an uncluttered teak table.",
+    src: "/images/editorial/customers-table.jpg",
+    alt: "Three Indian friends sharing stoneware plates of chicken dum biryani, blistered garlic naan, and Hakka noodles at a sunlit teakwood restaurant table.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
     category: "Home Experience — Customers dining",
   },
   kitchenPlating: {
-    src: "/images/preview/min-kitchen-plating.jpg",
-    alt: "An Indian chef in a plain charcoal apron finishing a handmade ceramic bowl of steaming Hakka noodles and glazed chilli paneer against a pale plaster wall.",
+    src: "/images/editorial/kitchen-plating.jpg",
+    alt: "An Indian chef in an olive-charcoal cotton apron garnishing a ceramic bowl of steaming paneer Hakka noodles at a sunlit kitchen pass.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Experience — Minimalist kitchen plating",
+    category: "Home Experience — Chef kitchen plating",
   },
   riderStreet: {
-    src: "/images/preview/min-rider-street.jpg",
-    alt: "An Indian delivery rider in a matte dark helmet and unbranded black backpack riding a scooter past a sunlit cream limewash wall with bougainvillea.",
+    src: "/images/editorial/rider-street.jpg",
+    alt: "A smiling Indian delivery partner in an olive shirt and matte helmet placing a sealed kraft paper food parcel into his scooter box along a sunlit neighbourhood street.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Experience — Minimalist street delivery",
+    category: "Home Experience — Street delivery partner",
   },
   deliveryDoorstep: {
-    src: "/images/preview/min-delivery-doorstep.jpg",
-    alt: "An Indian delivery partner in charcoal casual wear handing a plain brown paper food parcel to an Indian woman in a sand-coloured kurta at a clean teak doorway.",
+    src: "/images/editorial/delivery-doorstep.jpg",
+    alt: "A courteous delivery rider handing an unbranded brown paper food parcel to a smiling woman in a pastel linen kurta at her timber front door.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Services — Minimalist doorstep handoff",
+    category: "Home Services — Doorstep delivery handoff",
   },
   collectionCounter: {
-    src: "/images/preview/min-collection-counter.jpg",
-    alt: "An Indian server in a dark linen apron handing an unbranded brown paper bag across a fluted teak and pale stone counter to a smiling guest in an off-white kurta.",
+    src: "/images/editorial/collection-counter.jpg",
+    alt: "A restaurant team member in a linen apron passing a twine-tied paper takeaway bag across a stone and fluted timber counter to a smiling guest.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Services — Minimalist counter handover",
+    category: "Home Services — Counter pickup handoff",
   },
   restaurantInterior: {
-    src: "/images/preview/min-restaurant-interior.jpg",
-    alt: "A serene modern Indian dining room with warm limewash arches, woven cane chairs, teak tables, a single olive planter, and two chefs at an uncluttered open pass.",
+    src: "/images/editorial/restaurant-interior.jpg",
+    alt: "A serene sunlit Indian dining room with arched plaster walls, teak tables, woven cane chairs, indoor palms, and an open brass-lit kitchen pass.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
-    category: "About Intro — Minimalist boutique restaurant interior",
+    category: "About Intro — Modern Indian dining room",
   },
   kitchenCounter: {
-    src: "/images/preview/min-kitchen-counter.jpg",
-    alt: "Two twine-tied plain kraft paper parcels beside minimalist stoneware bowls of steamed momos, Hakka noodles, chilli sauce, and folded naan on a clean wooden table.",
+    src: "/images/editorial/kitchen-counter.jpg",
+    alt: "Two twine-tied kraft paper takeaway parcels beside terracotta bowls of steamed veg momos, red chilli sauce, Indo-Asian noodles, and soft naan on a teak counter.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "About Purpose — Minimalist takeaway still life",
+    category: "About Purpose — Food and packaging still life",
   },
   servicesDelivery: {
-    src: "/images/preview/min-services-delivery.jpg",
-    alt: "Two Indian adults in neutral linen attire serving steaming Indo-Asian noodles and paneer curry from minimal ceramic bowls beside a folded brown takeaway bag.",
+    src: "/images/editorial/services-delivery.jpg",
+    alt: "An Indian couple in relaxed cotton clothes serving freshly delivered biryani and paneer stir-fry onto ceramic plates at home beside a folded paper takeaway bag.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Services Delivery — Calm home dining",
+    category: "Services Delivery — Evening home dining",
   },
   servicesCollection: {
-    src: "/images/preview/min-services-collection-v2.jpg",
-    alt: "An Indian customer warmly picking up a brown kraft paper takeaway parcel beside steaming bamboo dim sum baskets on a fluted teak and stone counter.",
+    src: "/images/editorial/services-collection.jpg",
+    alt: "A smiling restaurant server in a crisp shirt and charcoal apron handing a brown paper takeaway parcel across a stone counter to a customer in a soft rose kurta.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Services Collection — Calm counter pickup",
+    category: "Services Collection — Self-Collect counter handoff",
   },
   restaurantTeam: {
-    src: "/images/preview/min-restaurant-team.jpg",
-    alt: "An Indian restaurant owner in an olive linen shirt and two kitchen team members in natural and charcoal aprons beside a clean teak table.",
+    src: "/images/editorial/restaurant-team.jpg",
+    alt: "An Indian restaurant founder in an olive-sand linen shirt standing warmly beside two chefs in black linen aprons at an oak and copper kitchen counter.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Partners Hero — Minimalist team portrait",
+    category: "Partners Hero — Culinary hospitality team",
   },
   partnersRestaurants: {
-    src: "/images/preview/min-partners-restaurants.jpg",
-    alt: "Two Indian chefs in dark aprons quietly plating dishes along a dark stone pass against warm plaster walls and brushed steel.",
+    src: "/images/editorial/partners-restaurants.jpg",
+    alt: "Indian chefs working in the background behind a busy restaurant counter lined with twine-tied parcel packages, steel tiffins, momos, noodles, and naan.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
-    category: "Partners Restaurants — Minimalist open kitchen pass",
+    category: "Partners Restaurants — Active kitchen pass",
   },
   cafeDoorway: {
-    src: "/images/preview/min-cafe-doorway.jpg",
-    alt: "Two Indian people in neutral linen attire conversing outside a smooth sandstone and teak modern Indian restaurant doorway beside a terracotta planter.",
+    src: "/images/editorial/cafe-doorway.jpg",
+    alt: "Two people conversing warmly outside an airy modern Indian sandstone and teak courtyard restaurant entrance lined with terracotta planters.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Contact Intro — Minimalist restaurant doorway",
+    category: "Contact Intro — Restaurant courtyard entrance",
   },
 } as const satisfies Record<string, ReefillImageAsset>;

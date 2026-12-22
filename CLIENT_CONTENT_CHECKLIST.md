@@ -16,19 +16,19 @@ This project implements **Design Concept 02: Local Stories** across a **7-page i
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/preview/min-hero-handoff.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
-| `/images/preview/min-customers-table.jpg` | Home Experience | Provisional concept image | Replace with approved customer dining photograph. |
-| `/images/preview/min-kitchen-plating.jpg` | Home Experience | Provisional concept image | Replace with approved kitchen preparation photograph. |
-| `/images/preview/min-rider-street.jpg` | Home Experience | Provisional concept image | Replace with approved delivery partner photograph. |
-| `/images/preview/min-delivery-doorstep.jpg` | Home Services | Provisional concept image | Replace with approved doorstep handoff photograph. |
-| `/images/preview/min-collection-counter.jpg` | Home Services | Provisional concept image | Replace with approved counter collection photograph. |
-| `/images/preview/min-restaurant-interior.jpg` | About Intro | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant photograph. |
-| `/images/preview/min-kitchen-counter.jpg` | About Purpose | Provisional concept image | Replace with approved kitchen counter photograph. |
-| `/images/preview/min-services-delivery.jpg` | Services Delivery (`#delivery`) | Provisional concept image | Replace with approved delivered home dining photograph. |
-| `/images/preview/min-services-collection-v2.jpg` | Services Collection (`#collection`) | Provisional concept image | Replace with approved counter collection photograph. |
-| `/images/preview/min-restaurant-team.jpg` | Partners Hero | Provisional concept image | Replace with approved restaurant staff/owner photograph. |
-| `/images/preview/min-partners-restaurants.jpg` | Partners Restaurants (`#restaurants`) | Provisional concept image | Replace with approved open kitchen pass / culinary team photograph. |
-| `/images/preview/min-cafe-doorway.jpg` | Contact Intro | Provisional concept image | Replace with approved neighbourhood restaurant exterior photograph. |
+| `/images/editorial/hero-handoff.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
+| `/images/editorial/customers-table.jpg` | Home Experience | Provisional concept image | Replace with approved customer dining photograph. |
+| `/images/editorial/kitchen-plating.jpg` | Home Experience | Provisional concept image | Replace with approved kitchen preparation photograph. |
+| `/images/editorial/rider-street.jpg` | Home Experience | Provisional concept image | Replace with approved delivery partner photograph. |
+| `/images/editorial/delivery-doorstep.jpg` | Home Services | Provisional concept image | Replace with approved doorstep handoff photograph. |
+| `/images/editorial/collection-counter.jpg` | Home Services | Provisional concept image | Replace with approved counter collection photograph. |
+| `/images/editorial/restaurant-interior.jpg` | About Intro | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant photograph. |
+| `/images/editorial/kitchen-counter.jpg` | About Purpose | Provisional concept image | Replace with approved kitchen counter photograph. |
+| `/images/editorial/services-delivery.jpg` | Services Delivery (`#delivery`) | Provisional concept image | Replace with approved delivered home dining photograph. |
+| `/images/editorial/services-collection.jpg` | Services Collection (`#collection`) | Provisional concept image | Replace with approved counter collection photograph. |
+| `/images/editorial/restaurant-team.jpg` | Partners Hero | Provisional concept image | Replace with approved restaurant staff/owner photograph. |
+| `/images/editorial/partners-restaurants.jpg` | Partners Restaurants (`#restaurants`) | Provisional concept image | Replace with approved open kitchen pass / culinary team photograph. |
+| `/images/editorial/cafe-doorway.jpg` | Contact Intro | Provisional concept image | Replace with approved neighbourhood restaurant exterior photograph. |
 
 ## 3. Client Confirmations Required Before Public Launch (Expansion Brief §07)
 

@@ -21,7 +21,7 @@ export function EditorialImage({
   className = "",
 }: EditorialImageProps) {
   return (
-    <figure className={`group ${className}`}>
+    <figure className={className}>
       <div
         className={`relative w-full overflow-hidden rounded-[4px] bg-deep-brown/10 ring-1 ring-deep-brown/10 ${aspectClass}`}
       >
@@ -31,7 +31,7 @@ export function EditorialImage({
           fill
           sizes={sizes}
           priority={priority}
-          className={`object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:transform-none ${objectPosition}`}
+          className={`object-cover ${objectPosition}`}
         />
       </div>
       {caption && (

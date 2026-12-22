@@ -63,7 +63,7 @@ export function ContactDirectory() {
                     <li key={num}>
                       <a
                         href={`tel:${num.replace(/\s+/g, "")}`}
-                        className="inline-flex min-h-[44px] items-center gap-2 text-lg font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
+                        className="inline-flex min-h-[44px] items-center gap-2 text-lg font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
                       >
                         <span>{num}</span>
                       </a>
@@ -131,7 +131,7 @@ export function ContactDirectory() {
               return (
                 <article
                   key={category.id}
-                  className={`flex flex-col justify-between rounded-[4px] border p-6 transition-colors duration-150 ${
+                  className={`flex flex-col justify-between rounded-[4px] border p-6 ${
                     isHighlighted
                       ? "border-gold bg-cream"
                       : "border-deep-brown/12 bg-cream-soft hover:border-gold/70"
@@ -189,7 +189,7 @@ export function ContactDirectory() {
                 <a
                   key={num}
                   href={`tel:${num.replace(/\s+/g, "")}`}
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-gold/50 bg-deep-brown-ink/60 px-4 py-2 text-[15px] font-semibold tabular-nums text-cream transition-colors duration-150 hover:border-gold hover:bg-gold hover:text-deep-brown-ink"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-gold/50 bg-deep-brown-ink/60 px-4 py-2 text-[15px] font-semibold tabular-nums text-cream hover:border-gold hover:bg-gold hover:text-deep-brown-ink"
                 >
                   <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>{num}</span>

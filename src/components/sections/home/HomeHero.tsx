@@ -1,6 +1,6 @@
 import Image from "next/image";
-import { ArrowRight, Bike, ShoppingBag, Store } from "lucide-react";
 import Link from "next/link";
+import { ArrowRight, Bike, ShoppingBag, Store } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { PREVIEW_IMAGES } from "@/lib/images";
@@ -33,80 +33,81 @@ export function HomeHero() {
   const heroImage = PREVIEW_IMAGES.heroHandoff;
 
   return (
-    <section className="relative bg-deep-brown text-cream">
-      {/* Mobile & Tablet art-directed layout: clean crop on top, readable Deep Brown copy panel below */}
+    <section className="bg-deep-brown text-cream">
+      {/* Mobile & Tablet (<1024px): Unobstructed 16:10 hero photograph above compact Deep Brown copy */}
       <div className="lg:hidden">
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-deep-brown min-[600px]:aspect-[16/9]">
+        <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown min-[600px]:aspect-[16/9]">
           <Image
             src={heroImage.src}
             alt={heroImage.alt}
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[70%_center]"
+            className="object-cover object-[center_28%]"
           />
         </div>
-        <Container className="py-10 min-[600px]:py-12">
-          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.1em] text-gold">
+        <Container className="py-7 min-[600px]:py-10">
+          <p className="inline-block border-l-2 border-gold pl-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-gold">
             Food &middot; People &middot; Local Kitchens
           </p>
-          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.13] tracking-[-0.015em] text-cream sm:text-[42px] md:text-[48px]">
+          <h1 className="mt-3 font-editorial text-[34px] font-semibold leading-[1.12] tracking-[-0.015em] text-cream min-[600px]:text-[42px] md:text-[46px]">
             Connecting local food to your{" "}
             <em className="font-normal italic text-gold">everyday</em> life.
           </h1>
-          <p className="mt-4 max-w-[48ch] text-base leading-[1.6] text-cream/90 min-[600px]:text-[17px]">
+          <p className="mt-3 max-w-[48ch] text-[15.5px] leading-[1.58] text-cream/90 min-[600px]:text-[16.5px]">
             Built by M/s. Dhanush Techno Systems for Visakhapatnam and
             Anakapalli — bringing you exact menu prices, honest food delivery,
             and Self-Collect pickup with zero hidden markups.
           </p>
-          <div className="mt-7 flex flex-wrap items-center gap-3.5">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             <ActionLink href="/about" variant="gold">
               Discover Our Story
             </ActionLink>
             <ActionLink href="/services" variant="outline-light">
-              Our Services
+              Explore Services
             </ActionLink>
           </div>
         </Container>
       </div>
 
-      {/* Desktop full-bleed documentary hero */}
-      <div className="relative hidden min-h-[540px] items-center lg:flex xl:min-h-[560px]">
-        <Image
-          src={heroImage.src}
-          alt={heroImage.alt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[72%_center]"
-        />
-        {/* Delicate left-edge readability scrim preserving warm wood and natural daylight */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#1E0B04]/82 via-[#1E0B04]/45 via-42% to-transparent"
-        />
+      {/* Laptop & Desktop (>=1024px): Balanced editorial split with full photographic prominence */}
+      <div className="hidden lg:block">
+        <Container className="py-10 xl:py-12">
+          <div className="grid grid-cols-12 items-center gap-10 xl:gap-12">
+            <div className="col-span-5 py-4">
+              <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.1em] text-gold">
+                Food &middot; People &middot; Local Kitchens
+              </p>
+              <h1 className="mt-4 font-editorial text-[46px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream xl:text-[54px]">
+                Connecting local food to your{" "}
+                <em className="font-normal italic text-gold">everyday</em> life.
+              </h1>
+              <p className="mt-5 max-w-[44ch] text-[16.5px] leading-[1.62] text-cream/90 xl:text-[17.5px]">
+                Built by M/s. Dhanush Techno Systems for Visakhapatnam and
+                Anakapalli — bringing you exact menu prices, honest food
+                delivery, and Self-Collect pickup with zero hidden markups.
+              </p>
+              <div className="mt-7 flex flex-wrap items-center gap-4">
+                <ActionLink href="/about" variant="gold">
+                  Discover Our Story
+                </ActionLink>
+                <ActionLink href="/services" variant="outline-light">
+                  Explore Services
+                </ActionLink>
+              </div>
+            </div>
 
-        <Container className="relative z-10 py-14 lg:py-16">
-          <div className="max-w-[540px]">
-            <p className="inline-block border-l-2 border-gold pl-3.5 text-[13px] font-semibold uppercase tracking-[0.1em] text-gold">
-              Food &middot; People &middot; Local Kitchens
-            </p>
-            <h1 className="mt-4 font-editorial text-[52px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream xl:text-[60px]">
-              Connecting local food to your{" "}
-              <em className="font-normal italic text-gold">everyday</em> life.
-            </h1>
-            <p className="mt-5 max-w-[46ch] text-[17px] leading-[1.6] text-cream/95 xl:text-[18px]">
-              Built by M/s. Dhanush Techno Systems for Visakhapatnam and
-              Anakapalli — bringing you exact menu prices, honest food delivery,
-              and Self-Collect pickup with zero hidden markups.
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <ActionLink href="/about" variant="gold">
-                Discover Our Story
-              </ActionLink>
-              <ActionLink href="/services" variant="outline-light">
-                Explore Services
-              </ActionLink>
+            <div className="col-span-7">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-deep-brown-ink ring-1 ring-gold/25">
+                <Image
+                  src={heroImage.src}
+                  alt={heroImage.alt}
+                  fill
+                  priority
+                  sizes="(min-width: 1280px) 740px, 58vw"
+                  className="object-cover object-[center_28%]"
+                />
+              </div>
             </div>
           </div>
         </Container>
@@ -135,7 +136,7 @@ export function HomeHero() {
                 <li key={pillar.index} className={itemBorder}>
                   <Link
                     href={pillar.href}
-                    className={`flex min-h-[44px] items-start justify-between gap-4 py-5 hover:bg-deep-brown/35 ${linkPadding}`}
+                    className={`flex min-h-[44px] items-start justify-between gap-4 py-4 hover:bg-deep-brown/35 sm:py-5 ${linkPadding}`}
                   >
                     <div className="flex items-start gap-3.5">
                       <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-gold/30 bg-deep-brown text-gold">

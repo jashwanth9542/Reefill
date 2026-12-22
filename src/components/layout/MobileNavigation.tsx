@@ -40,7 +40,7 @@ export function MobileNavigation() {
         aria-controls={menuId}
         aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
         onClick={() => setIsOpen((prev) => !prev)}
-        className="inline-flex h-[44px] w-[44px] items-center justify-center rounded-[3px] border border-deep-brown/20 bg-cream text-deep-brown transition-colors duration-150 hover:border-deep-brown/45 hover:bg-deep-brown/5"
+        className="inline-flex h-[44px] w-[44px] items-center justify-center rounded-[3px] border border-deep-brown/20 bg-cream text-deep-brown hover:border-deep-brown/45 hover:bg-deep-brown/5"
       >
         {isOpen ? (
           <X className="h-5 w-5" aria-hidden="true" />
@@ -70,7 +70,7 @@ export function MobileNavigation() {
                     href={item.href}
                     aria-current={isActive ? "page" : undefined}
                     onClick={() => setIsOpen(false)}
-                    className={`flex min-h-[48px] items-center justify-between py-2 text-base transition-colors duration-150 ${
+                    className={`flex min-h-[48px] items-center justify-between py-2 text-base ${
                       isActive
                         ? "font-semibold text-deep-brown underline decoration-gold decoration-2 underline-offset-4"
                         : "font-medium text-warm-brown hover:text-deep-brown"
