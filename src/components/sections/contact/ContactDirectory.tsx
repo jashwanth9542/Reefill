@@ -51,33 +51,35 @@ export function ContactDirectory() {
           </article>
 
           <article className="flex h-full flex-col justify-between rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-cream p-5 min-[375px]:p-6 sm:p-8">
-            <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
-                <Phone className="h-5 w-5" aria-hidden="true" />
+            <div>
+              <div className="flex items-start gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                  <Phone className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                    Speak with our team
+                  </p>
+                  <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
+                    Contact Numbers
+                  </h2>
+                </div>
               </div>
-              <div className="min-w-0 flex-1">
-                <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                  Speak with our team
-                </p>
-                <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
-                  Contact Numbers
-                </h2>
-                <ul className="mt-3.5 divide-y divide-hairline">
-                  {VERIFIED_CONTACT.contactNumbers.map((num, idx) => (
-                    <li key={num}>
-                      <a
-                        href={`tel:${num.replace(/\s+/g, "")}`}
-                        className="flex min-h-[48px] items-center justify-between gap-3 py-2 text-lg font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
-                      >
-                        <span>{num}</span>
-                        <span className="text-[12px] font-medium uppercase tracking-[0.05em] text-warm-brown no-underline">
-                          Line 0{idx + 1}
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <ul className="mt-4 divide-y divide-hairline sm:pl-15">
+                {VERIFIED_CONTACT.contactNumbers.map((num, idx) => (
+                  <li key={num}>
+                    <a
+                      href={`tel:${num.replace(/\s+/g, "")}`}
+                      className="flex min-h-[48px] items-center justify-between gap-3 py-2 text-[16.5px] font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown min-[375px]:text-lg"
+                    >
+                      <span className="whitespace-nowrap">{num}</span>
+                      <span className="shrink-0 whitespace-nowrap text-[12px] font-medium uppercase tracking-[0.05em] text-warm-brown no-underline">
+                        Line 0{idx + 1}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
             <p className="mt-5 border-t border-hairline pt-4 text-[14.5px] leading-[1.55] text-warm-brown">
               Direct lines for customer assistance, local kitchens, delivery
