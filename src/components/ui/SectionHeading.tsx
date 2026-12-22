@@ -22,10 +22,10 @@ export function SectionHeading({
   const isLight = tone === "light";
   const headingSizeClass =
     Tag === "h1"
-      ? "text-[34px] leading-[1.15] sm:text-[42px] lg:text-[56px] lg:leading-[1.08]"
+      ? "text-[32px] leading-[1.15] min-[600px]:text-[38px] md:text-[42px] lg:text-[48px] xl:text-[56px] xl:leading-[1.08]"
       : Tag === "h2"
-        ? "text-[26px] leading-[1.18] sm:text-[32px] lg:text-[40px] lg:leading-[1.14]"
-        : "text-[20px] leading-[1.25] sm:text-[22px] lg:text-[25px]";
+        ? "text-[26px] leading-[1.18] min-[600px]:text-[30px] md:text-[34px] lg:text-[38px] xl:text-[40px] xl:leading-[1.14]"
+        : "text-[20px] leading-[1.25] md:text-[22px] xl:text-[24px]";
 
   const alignClass = align === "center" ? "text-center mx-auto" : "text-left";
 

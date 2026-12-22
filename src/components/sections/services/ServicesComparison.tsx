@@ -78,7 +78,7 @@ export function ServicesComparison() {
           description="Both options connect you to the same local kitchens through the Reefill app, giving you flexibility depending on your day."
         />
 
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
+        <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 lg:gap-10">
           {COMPARISON_OPTIONS.map((option) => {
             const Icon = option.icon;
             return (
@@ -118,11 +118,11 @@ export function ServicesComparison() {
         </div>
 
         {/* Everyday situations informational row */}
-        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-6">
+        <div className="mt-8 grid grid-cols-1 gap-4 min-[600px]:grid-cols-2 md:grid-cols-3 lg:gap-6">
           {EVERYDAY_SITUATIONS.map((item) => (
             <div
               key={item.moment}
-              className="rounded-[4px] border border-deep-brown/10 bg-cream-soft p-5 sm:p-6"
+              className="rounded-[4px] border border-deep-brown/10 bg-cream-soft p-5 min-[600px]:last:col-span-2 sm:p-6 md:last:col-span-1"
             >
               <div className="mb-3 h-[2px] w-7 bg-gold" aria-hidden="true" />
               <h3 className="font-editorial text-lg font-semibold text-deep-brown">

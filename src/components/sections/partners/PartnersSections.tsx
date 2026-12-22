@@ -45,7 +45,7 @@ export function PartnersSections() {
         <Container>
           <article
             id="delivery-partners"
-            className="grid scroll-mt-8 grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-14"
+            className="grid scroll-mt-8 grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:items-center lg:gap-14"
           >
             <div className="lg:col-span-6">
               <SectionHeading

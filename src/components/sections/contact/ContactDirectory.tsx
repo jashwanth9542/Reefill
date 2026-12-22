@@ -18,7 +18,7 @@ export function ContactDirectory() {
     <section className="bg-white py-14 md:py-24">
       <Container>
         {/* Direct verified office & phone numbers */}
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
+        <div className="grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:gap-8">
           {VERIFIED_CONTACT.officeAddress && (
             <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
               <div className="flex items-start gap-4">
@@ -83,14 +83,20 @@ export function ContactDirectory() {
             description="Select the enquiry area that matches your conversation and reach our team using the verified contact numbers above."
           />
 
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {ENQUIRY_CATEGORIES.map((category) => {
+          <div className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-6">
+            {ENQUIRY_CATEGORIES.map((category, idx) => {
               const isHighlighted = activeType === category.id;
+              const colSpanClass =
+                idx < 3
+                  ? "lg:col-span-2"
+                  : idx === 4
+                    ? "min-[600px]:col-span-2 lg:col-span-3"
+                    : "lg:col-span-3";
 
               return (
                 <article
                   key={category.id}
-                  className={`flex flex-col justify-between rounded-[4px] border p-6 transition-colors duration-150 ${
+                  className={`flex flex-col justify-between rounded-[4px] border p-6 transition-colors duration-150 ${colSpanClass} ${
                     isHighlighted
                       ? "border-gold bg-cream"
                       : "border-deep-brown/12 bg-cream-soft hover:border-gold/70"

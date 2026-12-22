@@ -45,13 +45,13 @@ export function AboutPeople() {
           description="Reefill brings together three distinct groups who make every meal possible."
         />
 
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
+        <div className="mt-12 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 md:grid-cols-3 lg:gap-8">
           {COMMUNITY_GROUPS.map((group) => {
             const Icon = group.icon;
             return (
               <article
                 key={group.index}
-                className="flex flex-col justify-between rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream-soft p-6 sm:p-7"
+                className="flex flex-col justify-between rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream-soft p-6 min-[600px]:last:col-span-2 sm:p-7 md:last:col-span-1"
               >
                 <div>
                   <div className="flex items-center justify-between gap-4">

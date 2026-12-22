@@ -34,9 +34,9 @@ export function HomeHero() {
 
   return (
     <section className="relative bg-deep-brown text-cream">
-      {/* Mobile-first art-directed layout: clean 4:3 crop on top, readable Deep Brown copy panel below */}
-      <div className="md:hidden">
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-deep-brown">
+      {/* Mobile & Tablet art-directed layout: clean crop on top, readable Deep Brown copy panel below */}
+      <div className="lg:hidden">
+        <div className="relative aspect-[4/3] w-full overflow-hidden bg-deep-brown min-[600px]:aspect-[16/9]">
           <Image
             src={heroImage.src}
             alt={heroImage.alt}
@@ -46,15 +46,15 @@ export function HomeHero() {
             className="object-cover object-[70%_center]"
           />
         </div>
-        <Container className="py-10">
+        <Container className="py-10 min-[600px]:py-12">
           <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.1em] text-gold">
             Food &middot; People &middot; Local Kitchens
           </p>
-          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.13] tracking-[-0.015em] text-cream sm:text-[42px]">
+          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.13] tracking-[-0.015em] text-cream sm:text-[42px] md:text-[48px]">
             Connecting local food to your{" "}
             <em className="font-normal italic text-gold">everyday</em> life.
           </h1>
-          <p className="mt-4 max-w-[48ch] text-base leading-[1.6] text-cream/90">
+          <p className="mt-4 max-w-[48ch] text-base leading-[1.6] text-cream/90 min-[600px]:text-[17px]">
             Reefill brings your favourite local kitchens closer — with
             convenient food delivery and collection services.
           </p>
@@ -69,8 +69,8 @@ export function HomeHero() {
         </Container>
       </div>
 
-      {/* Tablet & Desktop full-bleed documentary hero */}
-      <div className="relative hidden min-h-[520px] items-center md:flex lg:min-h-[560px]">
+      {/* Desktop full-bleed documentary hero */}
+      <div className="relative hidden min-h-[540px] items-center lg:flex xl:min-h-[560px]">
         <Image
           src={heroImage.src}
           alt={heroImage.alt}
@@ -90,11 +90,11 @@ export function HomeHero() {
             <p className="inline-block border-l-2 border-gold pl-3.5 text-[13px] font-semibold uppercase tracking-[0.1em] text-gold">
               Food &middot; People &middot; Local Kitchens
             </p>
-            <h1 className="mt-4 font-editorial text-[46px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream lg:text-[60px]">
+            <h1 className="mt-4 font-editorial text-[52px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream xl:text-[60px]">
               Connecting local food to your{" "}
               <em className="font-normal italic text-gold">everyday</em> life.
             </h1>
-            <p className="mt-5 max-w-[44ch] text-[17px] leading-[1.6] text-cream/95 lg:text-[18px]">
+            <p className="mt-5 max-w-[44ch] text-[17px] leading-[1.6] text-cream/95 xl:text-[18px]">
               Reefill brings your favourite local kitchens closer — with
               convenient food delivery and collection services.
             </p>
@@ -113,14 +113,27 @@ export function HomeHero() {
       {/* Anchored 3-pillar editorial strip grounding the opening section */}
       <div className="border-t border-gold/25 bg-deep-brown-ink">
         <Container>
-          <ul className="grid grid-cols-1 divide-y divide-cream/10 md:grid-cols-3 md:divide-x md:divide-y-0">
-            {HERO_PILLARS.map((pillar) => {
+          <ul className="grid grid-cols-1 divide-y divide-cream/10 min-[600px]:grid-cols-2 min-[600px]:divide-y-0 lg:grid-cols-3 lg:divide-x">
+            {HERO_PILLARS.map((pillar, idx) => {
               const Icon = pillar.icon;
+              const itemBorder =
+                idx === 1
+                  ? "min-[600px]:border-l min-[600px]:border-cream/10 lg:border-l-0"
+                  : idx === 2
+                    ? "min-[600px]:col-span-2 min-[600px]:border-t min-[600px]:border-cream/10 lg:col-span-1 lg:border-t-0"
+                    : "";
+              const linkPadding =
+                idx === 0
+                  ? "min-[600px]:pr-5 lg:pl-0 lg:pr-6"
+                  : idx === 1
+                    ? "min-[600px]:pl-5 lg:px-6"
+                    : "min-[600px]:px-0 lg:pl-6 lg:pr-0";
+
               return (
-                <li key={pillar.index}>
+                <li key={pillar.index} className={itemBorder}>
                   <Link
                     href={pillar.href}
-                    className="flex min-h-[44px] items-start justify-between gap-4 py-5 md:px-6 md:first:pl-0 md:last:pr-0 hover:bg-deep-brown/35"
+                    className={`flex min-h-[44px] items-start justify-between gap-4 py-5 hover:bg-deep-brown/35 ${linkPadding}`}
                   >
                     <div className="flex items-start gap-3.5">
                       <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-gold/30 bg-deep-brown text-gold">

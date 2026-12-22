@@ -41,12 +41,12 @@ export function AboutNextSteps() {
             description="Continue through the Reefill network — from our daily services to restaurant partnerships and direct enquiries."
           />
 
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 md:grid-cols-3">
             {NEXT_PATHWAYS.map((pathway) => (
               <Link
                 key={pathway.href}
                 href={pathway.href}
-                className="group flex flex-col justify-between rounded-[4px] border border-deep-brown/12 bg-white p-6 transition-colors duration-150 hover:border-gold sm:p-7"
+                className="group flex flex-col justify-between rounded-[4px] border border-deep-brown/12 bg-white p-6 transition-colors duration-150 hover:border-gold min-[600px]:last:col-span-2 sm:p-7 md:last:col-span-1"
               >
                 <div>
                   <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
@@ -60,12 +60,9 @@ export function AboutNextSteps() {
                   </p>
                 </div>
 
-                <div className="mt-6 flex items-center gap-2 border-t border-hairline pt-4 text-[14.5px] font-semibold text-deep-brown transition-colors duration-150 group-hover:text-warm-brown">
+                <div className="mt-6 flex min-h-[44px] items-center gap-2 border-t border-hairline pt-4 text-[14.5px] font-semibold text-deep-brown transition-colors duration-150 group-hover:text-warm-brown">
                   <span>{pathway.cta}</span>
-                  <ArrowRight
-                    className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5 motion-reduce:transform-none"
-                    aria-hidden="true"
-                  />
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </div>
               </Link>
             ))}

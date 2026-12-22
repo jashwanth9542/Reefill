@@ -40,11 +40,11 @@ export function HomeServicesOverview() {
           </ActionLink>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
+        <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 lg:gap-10">
           {HOME_SERVICES.map((service) => (
             <article
               key={service.title}
-              className="group flex flex-col justify-between rounded-[4px] border border-deep-brown/12 bg-cream-soft p-5 transition-colors duration-150 hover:border-gold sm:p-7"
+              className="flex flex-col justify-between rounded-[4px] border border-deep-brown/12 bg-cream-soft p-5 sm:p-7"
             >
               <div>
                 <EditorialImage

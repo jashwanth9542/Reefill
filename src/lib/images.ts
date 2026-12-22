@@ -87,8 +87,8 @@ export const PREVIEW_IMAGES = {
     category: "Services Delivery — Calm home dining",
   },
   servicesCollection: {
-    src: "/images/preview/min-services-collection.jpg",
-    alt: "An Indian customer in sand linen wear picking up a twine-tied brown paper parcel beside a bamboo dim sum basket on a pale stone and fluted teak counter.",
+    src: "/images/preview/min-services-collection-v2.jpg",
+    alt: "An Indian customer warmly picking up a brown kraft paper takeaway parcel beside steaming bamboo dim sum baskets on a fluted teak and stone counter.",
     width: 1200,
     height: 900,
     isTemporaryPreview: true,

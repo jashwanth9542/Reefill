@@ -22,7 +22,7 @@ This project implements **Design Concept 02: Local Stories** as an informational
 | `/images/preview/min-restaurant-interior.jpg` | About Intro | Temporary preview image | Replace with real local restaurant interior photograph. |
 | `/images/preview/min-kitchen-counter.jpg` | About Purpose | Temporary preview image | Replace with real kitchen counter / food parcel photograph. |
 | `/images/preview/min-services-delivery.jpg` | Services Delivery (`#delivery`) | Temporary preview image | Replace with real delivered home dining photograph. |
-| `/images/preview/min-services-collection.jpg` | Services Collection (`#collection`) | Temporary preview image | Replace with real counter collection photograph. |
+| `/images/preview/min-services-collection-v2.jpg` | Services Collection (`#collection`) | Temporary preview image | Replace with real counter collection photograph. |
 | `/images/preview/min-restaurant-team.jpg` | Partners Hero | Temporary preview image | Replace with real restaurant staff/owner photograph with consent. |
 | `/images/preview/min-partners-restaurants.jpg` | Partners Restaurants (`#restaurants`) | Temporary preview image | Replace with real open kitchen pass / culinary team photograph. |
 | `/images/preview/min-cafe-doorway.jpg` | Contact Intro | Temporary preview image | Replace with real neighbourhood restaurant exterior / team photograph. |

@@ -43,7 +43,7 @@ export function HomeExperience() {
               <EditorialImage
                 image={PREVIEW_IMAGES.customersTable}
                 aspectClass="aspect-[16/10]"
-                sizes="(min-width: 1024px) 560px, 100vw"
+                sizes="(min-width: 1280px) 560px, (min-width: 1024px) 440px, 100vw"
               />
             </div>
             <div>
@@ -51,14 +51,14 @@ export function HomeExperience() {
                 image={PREVIEW_IMAGES.kitchenPlating}
                 aspectClass="aspect-[4/3]"
                 objectPosition="object-[center_20%]"
-                sizes="(min-width: 1024px) 270px, 50vw"
+                sizes="(min-width: 1280px) 270px, (min-width: 1024px) 210px, 50vw"
               />
             </div>
             <div>
               <EditorialImage
                 image={PREVIEW_IMAGES.riderStreet}
                 aspectClass="aspect-[4/3]"
-                sizes="(min-width: 1024px) 270px, 50vw"
+                sizes="(min-width: 1280px) 270px, (min-width: 1024px) 210px, 50vw"
               />
             </div>
           </div>
@@ -97,11 +97,11 @@ export function HomeExperience() {
                           </h3>
                           <Link
                             href={item.href}
-                            className="group inline-flex min-h-[36px] items-center gap-1.5 text-[14px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
+                            className="inline-flex min-h-[44px] items-center gap-1.5 text-[14px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
                           >
                             <span>{item.cta}</span>
                             <ArrowRight
-                              className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5 motion-reduce:transform-none"
+                              className="h-3.5 w-3.5"
                               aria-hidden="true"
                             />
                           </Link>
