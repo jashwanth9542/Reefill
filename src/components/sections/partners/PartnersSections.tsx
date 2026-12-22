@@ -10,7 +10,7 @@ export function PartnersSections() {
   return (
     <>
       {/* 01: Restaurant Partnerships */}
-      <section className="bg-white py-12 md:py-20">
+      <section className="bg-white py-16 md:py-20">
         <Container>
           <PartnerFeature
             id="restaurants"
@@ -40,11 +40,11 @@ export function PartnersSections() {
       </section>
 
       {/* 02: Delivery Partnerships */}
-      <section className="bg-cream py-12 md:py-20">
+      <section className="bg-cream py-16 md:py-20">
         <Container>
           <article
             id="delivery-partners"
-            className="grid scroll-mt-8 grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:items-center lg:gap-14"
+            className="grid scroll-mt-8 grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:items-center lg:gap-14"
           >
             <div className="lg:col-span-6">
               <SectionHeading

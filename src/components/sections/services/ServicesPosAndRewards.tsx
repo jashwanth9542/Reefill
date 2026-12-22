@@ -28,7 +28,7 @@ export function ServicesPosAndRewards() {
       {/* 03: Restaurant POS Offering */}
       <section
         id="restaurant-pos"
-        className="scroll-mt-8 border-t border-hairline bg-cream-soft py-14 md:py-20"
+        className="scroll-mt-8 border-t border-hairline bg-cream-soft py-16 md:py-20"
       >
         <Container>
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
@@ -59,11 +59,11 @@ export function ServicesPosAndRewards() {
               </div>
             </div>
 
-            <dl className="grid grid-cols-1 gap-4 lg:col-span-7">
+            <dl className="grid grid-cols-1 gap-6 min-[600px]:gap-4 lg:col-span-7">
               {POS_CAPABILITIES.map((cap, idx) => (
                 <div
                   key={cap.title}
-                  className="rounded-[4px] border border-deep-brown/12 border-l-2 border-l-gold bg-white p-5 sm:p-6"
+                  className="border-t border-hairline pt-5 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:border-l-2 min-[600px]:border-l-gold min-[600px]:bg-white min-[600px]:p-6 first:border-t-0 first:pt-0 min-[600px]:first:border-t min-[600px]:first:pt-6"
                 >
                   <dt className="flex items-baseline gap-3 font-editorial text-xl font-semibold text-deep-brown">
                     <span className="font-sans text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
@@ -71,7 +71,7 @@ export function ServicesPosAndRewards() {
                     </span>
                     <span>{cap.title}</span>
                   </dt>
-                  <dd className="mt-2 text-[15px] leading-[1.6] text-warm-brown">
+                  <dd className="mt-2 text-base leading-[1.65] text-warm-brown">
                     {cap.detail}
                   </dd>
                 </div>
@@ -84,35 +84,34 @@ export function ServicesPosAndRewards() {
       {/* Informational Customer Rewards band */}
       <section
         id="rewards"
-        className="scroll-mt-8 border-t border-hairline bg-white py-14 md:py-20"
+        className="scroll-mt-8 border-t border-hairline bg-white py-16 md:py-20"
       >
         <Container>
           <div className="flex items-center gap-2 text-warm-brown">
             <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
-            <span className="text-[12.5px] font-semibold uppercase tracking-[0.08em]">
+            <span className="text-[13px] font-semibold uppercase tracking-[0.06em]">
               Customer Rewards · App &amp; Web Benefits
             </span>
           </div>
-          <h2 className="mt-2 font-editorial text-[26px] font-semibold leading-[1.16] text-deep-brown sm:text-[32px]">
+          <h2 className="mt-2.5 font-editorial text-[26px] font-semibold leading-[1.2] text-deep-brown min-[375px]:text-[28px] sm:text-[32px]">
             Rewards that come back to you.
           </h2>
-          <p className="mt-3 max-w-[60ch] text-base leading-[1.6] text-warm-brown">
+          <p className="mt-3 max-w-[60ch] text-base leading-[1.65] text-warm-brown">
             Available inside the Reefill application and www.reefill.in
             alongside exact dine-in menu pricing. Offer terms, eligibility, and
             active windows apply inside the Reefill app.
           </p>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 md:grid-cols-3">
+          <div className="mt-9 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 md:grid-cols-3">
             {APPROVED_REWARDS.map((reward) => (
               <article
                 key={reward.title}
-                className="rounded-[4px] border border-deep-brown/12 bg-cream p-6 min-[600px]:last:col-span-2 md:last:col-span-1"
+                className="border-t-2 border-t-gold pt-5 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 min-[600px]:last:col-span-2 md:last:col-span-1"
               >
-                <div className="mb-3 h-[2px] w-7 bg-gold" aria-hidden="true" />
                 <h3 className="font-editorial text-xl font-semibold text-deep-brown">
                   {reward.title}
                 </h3>
-                <p className="mt-2 text-[15px] leading-[1.6] text-warm-brown">
+                <p className="mt-2 text-base leading-[1.65] text-warm-brown">
                   {reward.description}
                 </p>
               </article>

@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function ServicesIntro() {
   return (
-    <section className="bg-cream py-12 md:py-16 lg:py-20">
+    <section className="bg-cream py-14 min-[375px]:py-16 lg:py-20">
       <Container>
         <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-6">
@@ -36,50 +36,62 @@ export function ServicesIntro() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 min-[600px]:grid-cols-3 lg:col-span-6">
+          <div className="grid grid-cols-1 divide-y divide-hairline border-y border-hairline min-[600px]:grid-cols-3 min-[600px]:gap-4 min-[600px]:divide-y-0 min-[600px]:border-y-0 lg:col-span-6">
             <a
               href="#delivery"
-              className="rounded-[4px] border border-deep-brown/12 bg-white p-5 hover:border-gold"
+              className="flex items-center justify-between gap-4 py-4 min-[600px]:block min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:p-5 hover:border-gold"
             >
-              <div className="flex h-9 w-9 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
-                <Bike className="h-4 w-4" aria-hidden="true" />
+              <div className="flex items-center gap-3.5 min-[600px]:block">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown min-[600px]:bg-cream">
+                  <Bike className="h-4 w-4" aria-hidden="true" />
+                </div>
+                <div className="min-[600px]:mt-3">
+                  <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                    01 &middot; Doorstep
+                  </p>
+                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
+                    Food Delivery
+                  </p>
+                </div>
               </div>
-              <p className="mt-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
-                01 &middot; Doorstep
-              </p>
-              <p className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
-                Food Delivery
-              </p>
             </a>
 
             <a
               href="#collection"
-              className="rounded-[4px] border border-deep-brown/12 bg-white p-5 hover:border-gold"
+              className="flex items-center justify-between gap-4 py-4 min-[600px]:block min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:p-5 hover:border-gold"
             >
-              <div className="flex h-9 w-9 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
-                <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+              <div className="flex items-center gap-3.5 min-[600px]:block">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown min-[600px]:bg-cream">
+                  <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+                </div>
+                <div className="min-[600px]:mt-3">
+                  <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                    02 &middot; Counter
+                  </p>
+                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
+                    Self-Collect
+                  </p>
+                </div>
               </div>
-              <p className="mt-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
-                02 &middot; Counter
-              </p>
-              <p className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
-                Self-Collect
-              </p>
             </a>
 
             <a
               href="#restaurant-pos"
-              className="rounded-[4px] border border-deep-brown/12 bg-white p-5 hover:border-gold"
+              className="flex items-center justify-between gap-4 py-4 min-[600px]:block min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:p-5 hover:border-gold"
             >
-              <div className="flex h-9 w-9 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
-                <Cpu className="h-4 w-4" aria-hidden="true" />
+              <div className="flex items-center gap-3.5 min-[600px]:block">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown min-[600px]:bg-cream">
+                  <Cpu className="h-4 w-4" aria-hidden="true" />
+                </div>
+                <div className="min-[600px]:mt-3">
+                  <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                    03 &middot; Kitchens
+                  </p>
+                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
+                    Restaurant POS
+                  </p>
+                </div>
               </div>
-              <p className="mt-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
-                03 &middot; Kitchens
-              </p>
-              <p className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
-                Restaurant POS
-              </p>
             </a>
           </div>
         </div>

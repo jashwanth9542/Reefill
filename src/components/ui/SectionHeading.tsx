@@ -24,8 +24,8 @@ export function SectionHeading({
     Tag === "h1"
       ? "text-[34px] leading-[1.14] min-[375px]:text-[36px] min-[600px]:text-[40px] md:text-[44px] lg:text-[48px] xl:text-[56px] xl:leading-[1.08]"
       : Tag === "h2"
-        ? "text-[26px] leading-[1.18] min-[375px]:text-[28px] min-[600px]:text-[32px] md:text-[34px] lg:text-[38px] xl:text-[40px] xl:leading-[1.14]"
-        : "text-[20px] leading-[1.25] min-[375px]:text-[21px] md:text-[22px] xl:text-[24px]";
+        ? "text-[26px] leading-[1.2] min-[375px]:text-[28px] min-[600px]:text-[32px] md:text-[34px] lg:text-[38px] xl:text-[40px] xl:leading-[1.14]"
+        : "text-[20px] leading-[1.28] min-[375px]:text-[21px] md:text-[22px] xl:text-[24px]";
 
   const alignClass = align === "center" ? "text-center mx-auto" : "text-left";
 
@@ -33,7 +33,7 @@ export function SectionHeading({
     <div className={`max-w-[65ch] ${alignClass} ${className}`}>
       {eyebrow && (
         <p
-          className={`mb-2.5 text-[12.5px] font-semibold uppercase tracking-[0.06em] sm:text-[13px] ${
+          className={`mb-3 text-[13px] font-semibold uppercase tracking-[0.06em] ${
             isLight ? "text-gold" : "text-warm-brown"
           }`}
         >
@@ -49,7 +49,7 @@ export function SectionHeading({
       </Tag>
       {description && (
         <p
-          className={`mt-4 text-base leading-[1.65] sm:text-[17px] ${
+          className={`mt-4 text-base leading-[1.68] sm:text-[17px] ${
             isLight ? "text-cream/90" : "text-warm-brown"
           }`}
         >

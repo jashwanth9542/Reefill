@@ -34,7 +34,7 @@ export function HomeHero() {
 
   return (
     <section className="bg-deep-brown text-cream">
-      {/* Mobile & Tablet (<1024px): Unobstructed 16:10 hero photograph above compact Deep Brown copy */}
+      {/* Mobile & Tablet (<1024px): Unobstructed 16:10 hero photograph above spacious Deep Brown copy */}
       <div className="lg:hidden">
         <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown min-[600px]:aspect-[16/9]">
           <Image
@@ -43,23 +43,23 @@ export function HomeHero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[78%_20%]"
+            className="object-cover object-[74%_20%]"
           />
         </div>
-        <Container className="py-8 min-[600px]:py-10">
-          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
+        <Container className="py-9 min-[600px]:py-12">
+          <p className="inline-block border-l-2 border-gold pl-3 text-[13px] font-semibold uppercase tracking-[0.06em] text-gold">
             Food &middot; People &middot; Local Kitchens
           </p>
-          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.14] tracking-[-0.015em] text-cream min-[375px]:text-[36px] min-[600px]:text-[42px] md:text-[46px]">
+          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.15] tracking-[-0.015em] text-cream min-[375px]:text-[36px] min-[600px]:text-[42px] md:text-[46px]">
             Connecting local food to your{" "}
             <em className="font-normal italic text-gold">everyday</em> life.
           </h1>
-          <p className="mt-4 max-w-[48ch] text-base leading-[1.65] text-cream/90 min-[600px]:text-[17px]">
+          <p className="mt-4 max-w-[48ch] text-base leading-[1.68] text-cream/90 min-[600px]:text-[17px]">
             Built by M/s. Dhanush Techno Systems for Visakhapatnam and
             Anakapalli — bringing you exact menu prices, honest food delivery,
             and Self-Collect pickup with zero hidden markups.
           </p>
-          <div className="mt-6 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+          <div className="mt-7 grid grid-cols-1 gap-3.5 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center">
             <ActionLink
               href="/about"
               variant="gold"
@@ -113,7 +113,7 @@ export function HomeHero() {
                   fill
                   priority
                   sizes="(min-width: 1280px) 740px, 58vw"
-                  className="object-cover object-[68%_20%]"
+                  className="object-cover object-[70%_20%]"
                 />
               </div>
             </div>
@@ -144,17 +144,17 @@ export function HomeHero() {
                 <li key={pillar.index} className={itemBorder}>
                   <Link
                     href={pillar.href}
-                    className={`flex min-h-[44px] items-start justify-between gap-4 py-4 hover:bg-deep-brown/35 sm:py-5 ${linkPadding}`}
+                    className={`flex min-h-[44px] items-start justify-between gap-4 py-6 hover:bg-deep-brown/35 lg:py-5 ${linkPadding}`}
                   >
                     <div className="flex items-start gap-3.5">
                       <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-gold/30 bg-deep-brown text-gold">
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </span>
                       <div>
-                        <p className="text-[11.5px] font-semibold uppercase tracking-[0.08em] text-gold">
+                        <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold sm:text-[12px]">
                           {pillar.index} &middot; {pillar.label}
                         </p>
-                        <p className="mt-1 text-[14px] leading-[1.45] text-cream/85">
+                        <p className="mt-1.5 text-[15.5px] leading-[1.55] text-cream/90 lg:mt-1 lg:text-[14px] lg:leading-[1.45]">
                           {pillar.detail}
                         </p>
                       </div>

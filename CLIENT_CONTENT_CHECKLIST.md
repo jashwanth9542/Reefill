@@ -16,7 +16,7 @@ This project implements **Design Concept 02: Local Stories** across a **7-page i
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/editorial/hero-doorway-v2.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
+| `/images/editorial/hero-handover-v3.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
 | `/images/editorial/customers-table.jpg` | Home Experience | Provisional concept image | Replace with approved customer dining photograph. |
 | `/images/editorial/kitchen-plating.jpg` | Home Experience | Provisional concept image | Replace with approved kitchen preparation photograph. |
 | `/images/editorial/rider-street.jpg` | Home Experience | Provisional concept image | Replace with approved delivery partner photograph. |

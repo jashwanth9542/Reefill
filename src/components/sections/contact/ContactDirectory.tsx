@@ -16,29 +16,29 @@ export function ContactDirectory() {
   const activeType = searchParams.get("type");
 
   return (
-    <section className="bg-white py-14 md:py-24">
+    <section className="bg-white py-16 md:py-24">
       <Container>
         {/* Verified headquarters, phones, and digital channels */}
-        <div className="grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
+        <div className="grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 lg:grid-cols-3 lg:gap-8">
+          <article className="border-t-2 border-t-gold pt-6 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-8">
             <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown min-[600px]:bg-white">
                 <MapPin className="h-5 w-5" aria-hidden="true" />
               </div>
-              <div>
-                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+              <div className="min-w-0">
+                <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                   Headquarters
                 </p>
                 <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
                   Address
                 </h2>
-                <address className="mt-4 space-y-1 text-base not-italic leading-[1.65] text-warm-brown">
+                <address className="mt-3.5 space-y-1 text-base not-italic leading-[1.68] text-warm-brown">
                   {VERIFIED_CONTACT.officeAddress.map((line) => (
                     <span key={line} className="block">
                       {line}
                     </span>
                   ))}
-                  <span className="mt-2 block text-[14px] font-semibold text-deep-brown">
+                  <span className="mt-2.5 block text-[15px] font-semibold text-deep-brown">
                     {VERIFIED_CONTACT.serviceRegion}
                   </span>
                 </address>
@@ -46,19 +46,19 @@ export function ContactDirectory() {
             </div>
           </article>
 
-          <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
+          <article className="border-t-2 border-t-gold pt-6 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-8">
             <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown min-[600px]:bg-white">
                 <Phone className="h-5 w-5" aria-hidden="true" />
               </div>
               <div className="min-w-0 flex-1">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                   Speak with our team
                 </p>
                 <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
                   Contact Numbers
                 </h2>
-                <ul className="mt-4 space-y-1">
+                <ul className="mt-3.5 space-y-1">
                   {VERIFIED_CONTACT.contactNumbers.map((num) => (
                     <li key={num}>
                       <a
@@ -74,26 +74,28 @@ export function ContactDirectory() {
             </div>
           </article>
 
-          <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 min-[600px]:col-span-2 sm:p-8 lg:col-span-1">
+          <article className="border-t-2 border-t-gold pt-6 min-[600px]:col-span-2 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-8 lg:col-span-1">
             <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown min-[600px]:bg-white">
                 <Globe className="h-5 w-5" aria-hidden="true" />
               </div>
               <div className="min-w-0 flex-1">
-                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                   Digital &amp; Expansion Desk
                 </p>
                 <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
                   Email &amp; Platforms
                 </h2>
-                <ul className="mt-4 space-y-1">
+                <ul className="mt-3.5 space-y-1">
                   <li>
                     <a
                       href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
-                      className="inline-flex min-h-[44px] items-center gap-2 text-[16px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
                     >
                       <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                      <span>{VERIFIED_CONTACT.generalEmail}</span>
+                      <span className="break-all">
+                        {VERIFIED_CONTACT.generalEmail}
+                      </span>
                     </a>
                   </li>
                   <li>
@@ -101,14 +103,14 @@ export function ContactDirectory() {
                       href={VERIFIED_CONTACT.websiteUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center gap-2 text-[16px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
                     >
                       <Globe className="h-4 w-4 shrink-0" aria-hidden="true" />
                       <span>{VERIFIED_CONTACT.websiteLabel}</span>
                     </a>
                   </li>
                 </ul>
-                <p className="mt-2 text-[14px] leading-[1.55] text-warm-brown">
+                <p className="mt-2.5 text-[15px] leading-[1.6] text-warm-brown">
                   Available on: {VERIFIED_APP_LINKS.platformsLabel}
                 </p>
               </div>
@@ -116,30 +118,30 @@ export function ContactDirectory() {
           </article>
         </div>
 
-        {/* Structured enquiry categories (6 cards: 2x3 on tablet, 3x2 on desktop) */}
-        <div className="mt-14 border-t border-hairline pt-12 md:mt-16 md:pt-14">
+        {/* Structured enquiry categories */}
+        <div className="mt-16 border-t border-hairline pt-14 md:mt-16 md:pt-14">
           <SectionHeading
             eyebrow="Enquiry channels"
             heading="How we can help."
             description="Select the enquiry track that matches your conversation and reach our team directly by email at info@reefill.in or by phone."
           />
 
-          <div className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 lg:grid-cols-3">
             {ENQUIRY_CATEGORIES.map((category) => {
               const isHighlighted = activeType === category.id;
 
               return (
                 <article
                   key={category.id}
-                  className={`flex flex-col justify-between rounded-[4px] border p-6 ${
+                  className={`flex flex-col justify-between border-t pt-6 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:p-6 first:border-t-0 first:pt-0 min-[600px]:first:border-t min-[600px]:first:pt-6 ${
                     isHighlighted
-                      ? "border-gold bg-cream"
-                      : "border-deep-brown/12 bg-cream-soft hover:border-gold/70"
+                      ? "border-gold bg-cream p-5 min-[600px]:bg-cream"
+                      : "border-hairline min-[600px]:border-deep-brown/12 min-[600px]:bg-cream-soft min-[600px]:hover:border-gold/70"
                   }`}
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                      <span className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                         {category.audienceLabel}
                       </span>
                       {isHighlighted && (
@@ -151,16 +153,16 @@ export function ContactDirectory() {
                     <h3 className="mt-2 font-editorial text-[22px] font-semibold leading-snug text-deep-brown">
                       {category.title}
                     </h3>
-                    <p className="mt-2.5 text-[15px] leading-[1.6] text-warm-brown">
+                    <p className="mt-2.5 text-base leading-[1.65] text-warm-brown sm:text-[15px]">
                       {category.description}
                     </p>
                   </div>
 
                   {category.verifiedEmail && (
-                    <div className="mt-6 border-t border-hairline pt-4">
+                    <div className="mt-5 pt-2 min-[600px]:mt-6 min-[600px]:border-t min-[600px]:border-hairline min-[600px]:pt-4">
                       <a
                         href={`mailto:${category.verifiedEmail}`}
-                        className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                        className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown sm:text-[15px]"
                       >
                         <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                         <span>{category.verifiedEmail}</span>

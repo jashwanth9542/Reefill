@@ -61,9 +61,9 @@ const EXPERIENCE_LINKS = [
 
 export function HomeExperience() {
   return (
-    <section className="bg-cream py-12 min-[375px]:py-14 md:py-20 lg:py-24">
+    <section className="bg-cream py-16 md:py-20 lg:py-24">
       <Container>
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
           {/* Documentary triptych: full-width stack on phones, 2-col sub-grid >=480px */}
           <div className="grid grid-cols-1 gap-4 min-[480px]:grid-cols-2 lg:col-span-6">
             <div className="min-[480px]:col-span-2">
@@ -106,13 +106,13 @@ export function HomeExperience() {
               description="Built by M/s. Dhanush Techno Systems, Reefill is Vizag’s own merchant-first food ordering, delivery, self-collect, and restaurant POS platform."
             />
 
-            <ul className="mt-7 divide-y divide-hairline border-y border-hairline">
+            <ul className="mt-8 divide-y divide-hairline border-y border-hairline">
               {WHY_REEFILL_POINTS.map((item) => {
                 const Icon = item.icon;
                 return (
                   <li
                     key={item.title}
-                    className="flex items-start gap-4 py-4.5"
+                    className="flex items-start gap-4 py-6 lg:py-4.5"
                   >
                     <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
                       <Icon className="h-4 w-4" aria-hidden="true" />
@@ -121,7 +121,7 @@ export function HomeExperience() {
                       <h3 className="font-editorial text-[20px] font-semibold leading-snug text-deep-brown">
                         {item.title}
                       </h3>
-                      <p className="mt-1.5 text-[15.5px] leading-[1.6] text-warm-brown">
+                      <p className="mt-1.5 text-base leading-[1.65] text-warm-brown lg:text-[15px]">
                         {item.description}
                       </p>
                     </div>

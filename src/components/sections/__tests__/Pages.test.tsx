@@ -253,7 +253,7 @@ describe("Reefill public pages & scope compliance", () => {
     homeRender.container.querySelectorAll("img").forEach((img) => {
       const src = img.getAttribute("src") ?? "";
       if (!src.includes("/images/editorial/")) return;
-      if (src.includes("hero-doorway-v2.jpg")) {
+      if (src.includes("hero-handover-v3.jpg")) {
         homeHeroSrcs.add(src);
       } else {
         homeOtherSrcs.push(src);

@@ -71,7 +71,7 @@ export function ServicesComparison() {
   return (
     <section
       id="comparison"
-      className="scroll-mt-8 border-t border-hairline bg-cream py-14 md:py-20"
+      className="scroll-mt-8 border-t border-hairline bg-cream py-16 md:py-20"
     >
       <Container>
         <SectionHeading
@@ -90,7 +90,7 @@ export function ServicesComparison() {
               >
                 <div className="flex items-center justify-between gap-4 border-b border-hairline pb-5">
                   <div>
-                    <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                    <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                       {option.context}
                     </p>
                     <h3 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
@@ -105,10 +105,10 @@ export function ServicesComparison() {
                 <dl className="mt-6 space-y-5">
                   {option.points.map((point) => (
                     <div key={point.label}>
-                      <dt className="text-[14px] font-semibold text-deep-brown">
+                      <dt className="text-[14.5px] font-semibold text-deep-brown">
                         {point.label}
                       </dt>
-                      <dd className="mt-1 text-[15px] leading-[1.6] text-warm-brown">
+                      <dd className="mt-1 text-base leading-[1.6] text-warm-brown sm:text-[15px]">
                         {point.value}
                       </dd>
                     </div>
@@ -120,17 +120,16 @@ export function ServicesComparison() {
         </div>
 
         {/* Everyday situations informational row */}
-        <div className="mt-8 grid grid-cols-1 gap-4 min-[600px]:grid-cols-2 md:grid-cols-3 lg:gap-6">
+        <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 md:grid-cols-3 lg:gap-6">
           {EVERYDAY_SITUATIONS.map((item) => (
             <div
               key={item.moment}
-              className="rounded-[4px] border border-deep-brown/10 bg-cream-soft p-5 min-[600px]:last:col-span-2 sm:p-6 md:last:col-span-1"
+              className="border-t-2 border-t-gold pt-5 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/10 min-[600px]:bg-cream-soft min-[600px]:p-6 min-[600px]:last:col-span-2 md:last:col-span-1"
             >
-              <div className="mb-3 h-[2px] w-7 bg-gold" aria-hidden="true" />
-              <h3 className="font-editorial text-lg font-semibold text-deep-brown">
+              <h3 className="font-editorial text-xl font-semibold text-deep-brown sm:text-lg">
                 {item.moment}
               </h3>
-              <p className="mt-2 text-[14.5px] leading-[1.6] text-warm-brown">
+              <p className="mt-2 text-base leading-[1.65] text-warm-brown sm:text-[14.5px]">
                 {item.detail}
               </p>
             </div>
