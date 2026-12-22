@@ -1,14 +1,39 @@
-import { Bike, Cpu, ShoppingBag } from "lucide-react";
+import { ArrowDownRight, Bike, Cpu, ShoppingBag } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
+const SERVICE_TRACKS = [
+  {
+    href: "#delivery",
+    index: "01 · Doorstep",
+    title: "Food Delivery",
+    detail: "Exact restaurant menu prices brought from local kitchens.",
+    icon: Bike,
+  },
+  {
+    href: "#collection",
+    index: "02 · Counter",
+    title: "Self-Collect",
+    detail: "Order ahead and collect fresh at the counter with extra savings.",
+    icon: ShoppingBag,
+  },
+  {
+    href: "#restaurant-pos",
+    index: "03 · Kitchens",
+    title: "Restaurant POS",
+    detail:
+      "Integrated order intake and billing software for hospitality teams.",
+    icon: Cpu,
+  },
+] as const;
+
 export function ServicesIntro() {
   return (
-    <section className="bg-cream py-14 min-[375px]:py-16 lg:py-20">
+    <section className="bg-cream py-12 min-[375px]:py-16 lg:py-20">
       <Container>
-        <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-6">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-7">
             <SectionHeading
               as="h1"
               eyebrow="Our services · Visakhapatnam & Anakapalli"
@@ -36,63 +61,42 @@ export function ServicesIntro() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 divide-y divide-hairline border-y border-hairline min-[600px]:grid-cols-3 min-[600px]:gap-4 min-[600px]:divide-y-0 min-[600px]:border-y-0 lg:col-span-6">
-            <a
-              href="#delivery"
-              className="flex items-center justify-between gap-4 py-4 min-[600px]:block min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:p-5 hover:border-gold"
-            >
-              <div className="flex items-center gap-3.5 min-[600px]:block">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown min-[600px]:bg-cream">
-                  <Bike className="h-4 w-4" aria-hidden="true" />
-                </div>
-                <div className="min-[600px]:mt-3">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                    01 &middot; Doorstep
-                  </p>
-                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
-                    Food Delivery
-                  </p>
-                </div>
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white shadow-sm">
+              <div className="divide-y divide-hairline">
+                {SERVICE_TRACKS.map((track) => {
+                  const Icon = track.icon;
+                  return (
+                    <a
+                      key={track.href}
+                      href={track.href}
+                      className="flex min-h-[68px] items-center justify-between gap-4 px-5 py-4 hover:bg-cream-soft sm:px-6"
+                    >
+                      <div className="flex items-start gap-3.5">
+                        <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
+                          <Icon className="h-4 w-4" aria-hidden="true" />
+                        </div>
+                        <div className="min-w-0">
+                          <p className="text-[11.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                            {track.index}
+                          </p>
+                          <p className="mt-0.5 font-editorial text-lg font-semibold leading-snug text-deep-brown">
+                            {track.title}
+                          </p>
+                          <p className="mt-0.5 text-[14px] leading-[1.5] text-warm-brown">
+                            {track.detail}
+                          </p>
+                        </div>
+                      </div>
+                      <ArrowDownRight
+                        className="h-4 w-4 shrink-0 text-gold"
+                        aria-hidden="true"
+                      />
+                    </a>
+                  );
+                })}
               </div>
-            </a>
-
-            <a
-              href="#collection"
-              className="flex items-center justify-between gap-4 py-4 min-[600px]:block min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:p-5 hover:border-gold"
-            >
-              <div className="flex items-center gap-3.5 min-[600px]:block">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown min-[600px]:bg-cream">
-                  <ShoppingBag className="h-4 w-4" aria-hidden="true" />
-                </div>
-                <div className="min-[600px]:mt-3">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                    02 &middot; Counter
-                  </p>
-                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
-                    Self-Collect
-                  </p>
-                </div>
-              </div>
-            </a>
-
-            <a
-              href="#restaurant-pos"
-              className="flex items-center justify-between gap-4 py-4 min-[600px]:block min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:p-5 hover:border-gold"
-            >
-              <div className="flex items-center gap-3.5 min-[600px]:block">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown min-[600px]:bg-cream">
-                  <Cpu className="h-4 w-4" aria-hidden="true" />
-                </div>
-                <div className="min-[600px]:mt-3">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                    03 &middot; Kitchens
-                  </p>
-                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
-                    Restaurant POS
-                  </p>
-                </div>
-              </div>
-            </a>
+            </div>
           </div>
         </div>
       </Container>

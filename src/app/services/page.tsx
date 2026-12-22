@@ -19,9 +19,9 @@ export default function ServicesPage() {
   return (
     <>
       <ServicesIntro />
-      <section className="bg-white py-16 md:py-20">
+      <section className="bg-white py-12 min-[375px]:py-16 lg:py-20">
         <Container>
-          <div className="grid grid-cols-1 items-stretch gap-14 lg:grid-cols-2 lg:gap-10">
+          <div className="grid grid-cols-1 items-stretch gap-8 md:gap-10 lg:grid-cols-2 lg:gap-10">
             <ServicesDelivery />
             <ServicesCollection />
           </div>

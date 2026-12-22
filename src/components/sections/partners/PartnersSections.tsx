@@ -1,4 +1,4 @@
-import { Bike, Compass } from "lucide-react";
+import { Bike, Compass, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { PartnerFeature } from "@/components/ui/PartnerFeature";
@@ -76,25 +76,40 @@ export function PartnersSections() {
             </div>
 
             <div className="space-y-4 lg:col-span-6">
-              <div className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-white p-6 sm:p-8">
-                <div className="flex h-10 w-10 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
-                  <Bike className="h-5 w-5" aria-hidden="true" />
+              <div className="overflow-hidden rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white shadow-xs">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-hairline bg-cream-soft px-6 py-4">
+                  <div className="flex items-center gap-2.5 text-deep-brown">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
+                      <Bike className="h-4 w-4" aria-hidden="true" />
+                    </div>
+                    <span className="font-editorial text-lg font-semibold">
+                      Rider Network Focus
+                    </span>
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-warm-brown">
+                    <MapPin
+                      className="h-3.5 w-3.5 text-gold"
+                      aria-hidden="true"
+                    />
+                    <span>Visakhapatnam &amp; Anakapalli</span>
+                  </span>
                 </div>
-                <dl className="mt-5 space-y-5">
-                  <div className="border-l-2 border-gold pl-4">
-                    <dt className="text-[15px] font-semibold text-deep-brown">
+
+                <dl className="divide-y divide-hairline px-6 py-2">
+                  <div className="py-5">
+                    <dt className="border-l-2 border-gold pl-3.5 text-[15.5px] font-semibold text-deep-brown">
                       Connected to local kitchens
                     </dt>
-                    <dd className="mt-1 text-[15px] leading-[1.6] text-warm-brown">
+                    <dd className="mt-1.5 pl-4 text-[15px] leading-[1.6] text-warm-brown">
                       Pick up prepared dishes straight from local hospitality
                       partners and deliver within nearby neighbourhoods.
                     </dd>
                   </div>
-                  <div className="border-l-2 border-gold pl-4">
-                    <dt className="text-[15px] font-semibold text-deep-brown">
+                  <div className="py-5">
+                    <dt className="border-l-2 border-gold pl-3.5 text-[15.5px] font-semibold text-deep-brown">
                       Direct onboarding conversations
                     </dt>
-                    <dd className="mt-1 text-[15px] leading-[1.6] text-warm-brown">
+                    <dd className="mt-1.5 pl-4 text-[15px] leading-[1.6] text-warm-brown">
                       Connect with our local team or District Level Partners to
                       discuss current rider opportunities and coordination.
                     </dd>
@@ -112,7 +127,7 @@ export function PartnersSections() {
         className="scroll-mt-8 border-t border-hairline bg-white py-14 md:py-20"
       >
         <Container>
-          <div className="rounded-[6px] border border-deep-brown/15 border-t-2 border-t-gold bg-cream-soft p-6 sm:p-10">
+          <div className="rounded-[6px] border border-deep-brown/15 border-t-[3px] border-t-gold bg-cream-soft p-5 min-[375px]:p-6 sm:p-10 lg:p-12">
             <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
               <div className="lg:col-span-7">
                 <p className="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
@@ -146,15 +161,18 @@ export function PartnersSections() {
               </div>
 
               <div className="grid grid-cols-1 gap-4 min-[600px]:grid-cols-2 lg:col-span-5">
-                {APPROVED_DLP_PROGRAM.highlights.map((item) => (
+                {APPROVED_DLP_PROGRAM.highlights.map((item, idx) => (
                   <div
                     key={item.title}
-                    className="rounded-[4px] border border-deep-brown/12 bg-white p-4"
+                    className="rounded-[6px] border border-deep-brown/12 bg-white p-4 sm:p-5"
                   >
-                    <h3 className="font-editorial text-lg font-semibold text-deep-brown">
+                    <p className="text-[11.5px] font-semibold uppercase tracking-[0.07em] text-gold">
+                      0{idx + 1}
+                    </p>
+                    <h3 className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
                       {item.title}
                     </h3>
-                    <p className="mt-1.5 text-[13.5px] leading-[1.55] text-warm-brown">
+                    <p className="mt-1.5 text-[14px] leading-[1.55] text-warm-brown">
                       {item.description}
                     </p>
                   </div>
@@ -162,15 +180,18 @@ export function PartnersSections() {
               </div>
             </div>
 
-            <p className="mt-6 border-t border-hairline pt-4 text-[13.5px] text-warm-brown">
-              Reefill Expansion Desk ({VERIFIED_CONTACT.companyName}):{" "}
+            <div className="mt-7 flex flex-col gap-3 border-t border-hairline pt-5 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-[14px] text-warm-brown">
+                Reefill Expansion Desk ({VERIFIED_CONTACT.companyName})
+              </p>
               <a
                 href={`tel:${(VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666").replace(/\s+/g, "")}`}
-                className="font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4"
+                className="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
               >
-                {VERIFIED_CONTACT.contactNumbers[0]}
+                <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                <span>{VERIFIED_CONTACT.contactNumbers[0]}</span>
               </a>
-            </p>
+            </div>
           </div>
         </Container>
       </section>

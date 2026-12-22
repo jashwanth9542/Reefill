@@ -1,8 +1,30 @@
+import { ArrowDownRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { EditorialImage } from "@/components/ui/EditorialImage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PREVIEW_IMAGES } from "@/lib/images";
+
+const PARTNER_OVERVIEW_TRACKS = [
+  {
+    href: "#restaurants",
+    index: "01 · Kitchens",
+    title: "Restaurant Partners",
+    detail: "0% commission campaign & integrated POS",
+  },
+  {
+    href: "#delivery-partners",
+    index: "02 · Riders",
+    title: "Delivery Partners",
+    detail: "Local neighbourhood rider coordination",
+  },
+  {
+    href: "#district-partner",
+    index: "03 · Districts",
+    title: "District Level Partner",
+    detail: "Lead city & town expansion with Reefill",
+  },
+] as const;
 
 export function PartnersHero() {
   return (
@@ -44,6 +66,35 @@ export function PartnersHero() {
               sizes="(min-width: 1024px) 540px, 100vw"
               priority
             />
+          </div>
+        </div>
+
+        {/* 3-track partnership index strip */}
+        <div className="mt-10 overflow-hidden rounded-[6px] border border-deep-brown/12 bg-white shadow-xs lg:mt-12">
+          <div className="grid grid-cols-1 divide-y divide-hairline md:grid-cols-3 md:divide-x md:divide-y-0">
+            {PARTNER_OVERVIEW_TRACKS.map((track) => (
+              <a
+                key={track.href}
+                href={track.href}
+                className="flex min-h-[64px] items-center justify-between gap-4 px-5 py-4 hover:bg-cream-soft sm:px-6"
+              >
+                <div>
+                  <p className="text-[11.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                    {track.index}
+                  </p>
+                  <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">
+                    {track.title}
+                  </p>
+                  <p className="mt-0.5 text-[14px] text-warm-brown">
+                    {track.detail}
+                  </p>
+                </div>
+                <ArrowDownRight
+                  className="h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+              </a>
+            ))}
           </div>
         </div>
       </Container>

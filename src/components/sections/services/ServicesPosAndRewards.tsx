@@ -59,11 +59,11 @@ export function ServicesPosAndRewards() {
               </div>
             </div>
 
-            <dl className="grid grid-cols-1 gap-6 min-[600px]:gap-4 lg:col-span-7">
+            <dl className="grid grid-cols-1 gap-4 lg:col-span-7">
               {POS_CAPABILITIES.map((cap, idx) => (
                 <div
                   key={cap.title}
-                  className="border-t border-hairline pt-5 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:border-l-2 min-[600px]:border-l-gold min-[600px]:bg-white min-[600px]:p-6 first:border-t-0 first:pt-0 min-[600px]:first:border-t min-[600px]:first:pt-6"
+                  className="rounded-[6px] border border-deep-brown/12 border-l-[3px] border-l-gold bg-white p-5 shadow-xs min-[375px]:p-6"
                 >
                   <dt className="flex items-baseline gap-3 font-editorial text-xl font-semibold text-deep-brown">
                     <span className="font-sans text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
@@ -71,7 +71,7 @@ export function ServicesPosAndRewards() {
                     </span>
                     <span>{cap.title}</span>
                   </dt>
-                  <dd className="mt-2 text-base leading-[1.65] text-warm-brown">
+                  <dd className="mt-2 text-base leading-[1.65] text-warm-brown sm:text-[15.5px]">
                     {cap.detail}
                   </dd>
                 </div>
@@ -84,36 +84,45 @@ export function ServicesPosAndRewards() {
       {/* Informational Customer Rewards band */}
       <section
         id="rewards"
-        className="scroll-mt-8 border-t border-hairline bg-white py-16 md:py-20"
+        className="scroll-mt-8 border-t border-gold/25 bg-deep-brown py-14 text-cream min-[375px]:py-16 md:py-20"
       >
         <Container>
-          <div className="flex items-center gap-2 text-warm-brown">
-            <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
-            <span className="text-[13px] font-semibold uppercase tracking-[0.06em]">
-              Customer Rewards · App Benefits
-            </span>
+          <div className="flex flex-col justify-between gap-4 border-b border-cream/15 pb-7 lg:flex-row lg:items-end">
+            <div>
+              <div className="flex items-center gap-2 text-gold">
+                <Gift className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="text-[12.5px] font-semibold uppercase tracking-[0.08em]">
+                  Customer Rewards · App Benefits
+                </span>
+              </div>
+              <h2 className="mt-2.5 font-editorial text-[26px] font-semibold leading-[1.18] text-cream min-[375px]:text-[28px] sm:text-[34px]">
+                Rewards that come back to you.
+              </h2>
+            </div>
+            <p className="max-w-[52ch] text-[15px] leading-[1.6] text-cream/85">
+              Available inside the Reefill application alongside exact dine-in
+              menu pricing. Offer terms, eligibility, and active windows apply
+              inside the Reefill app.
+            </p>
           </div>
-          <h2 className="mt-2.5 font-editorial text-[26px] font-semibold leading-[1.2] text-deep-brown min-[375px]:text-[28px] sm:text-[32px]">
-            Rewards that come back to you.
-          </h2>
-          <p className="mt-3 max-w-[60ch] text-base leading-[1.65] text-warm-brown">
-            Available inside the Reefill application alongside exact dine-in
-            menu pricing. Offer terms, eligibility, and active windows apply
-            inside the Reefill app.
-          </p>
 
-          <div className="mt-9 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 md:grid-cols-3">
-            {APPROVED_REWARDS.map((reward) => (
+          <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3 md:gap-6">
+            {APPROVED_REWARDS.map((reward, idx) => (
               <article
                 key={reward.title}
-                className="border-t-2 border-t-gold pt-5 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 min-[600px]:last:col-span-2 md:last:col-span-1"
+                className="flex flex-col justify-between rounded-[6px] border border-cream/15 border-t-[3px] border-t-gold bg-deep-brown-ink/45 p-5 min-[375px]:p-6"
               >
-                <h3 className="font-editorial text-xl font-semibold text-deep-brown">
-                  {reward.title}
-                </h3>
-                <p className="mt-2 text-base leading-[1.65] text-warm-brown">
-                  {reward.description}
-                </p>
+                <div>
+                  <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
+                    0{idx + 1} &middot; Member Benefit
+                  </span>
+                  <h3 className="mt-2 font-editorial text-xl font-semibold text-cream">
+                    {reward.title}
+                  </h3>
+                  <p className="mt-2.5 text-[15.5px] leading-[1.65] text-cream/85">
+                    {reward.description}
+                  </p>
+                </div>
               </article>
             ))}
           </div>

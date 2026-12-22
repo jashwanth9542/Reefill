@@ -11,8 +11,8 @@ export function ServicesFaq() {
       className="scroll-mt-8 border-t border-hairline bg-white py-16 md:py-24"
     >
       <Container>
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="flex flex-col justify-between gap-8 lg:col-span-5">
+        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="flex flex-col justify-between gap-7 lg:sticky lg:top-24 lg:col-span-5">
             <SectionHeading
               eyebrow="Questions & app guide"
               heading="Frequently asked questions."
@@ -56,9 +56,9 @@ export function ServicesFaq() {
               {CONFIRMED_SERVICE_FAQS.map((item) => (
                 <details
                   key={item.question}
-                  className="group rounded-[4px] border border-deep-brown/12 border-l-2 border-l-transparent bg-cream-soft px-6 py-4 hover:border-gold/60 open:border-gold open:border-l-gold open:bg-cream"
+                  className="group rounded-[6px] border border-deep-brown/12 border-l-[3px] border-l-transparent bg-cream-soft px-5 py-4 hover:border-gold/60 open:border-gold open:border-l-gold open:bg-cream sm:px-6"
                 >
-                  <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-left font-editorial text-[20px] font-semibold leading-snug text-deep-brown hover:text-warm-brown [&::-webkit-details-marker]:hidden">
+                  <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-left font-editorial text-[18px] font-semibold leading-snug text-deep-brown hover:text-warm-brown min-[375px]:text-[19px] sm:text-[20px] [&::-webkit-details-marker]:hidden">
                     <span>
                       <span className="mb-1 block font-sans text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
                         {item.category}

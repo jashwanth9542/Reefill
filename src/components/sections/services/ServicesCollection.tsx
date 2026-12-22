@@ -9,17 +9,14 @@ export function ServicesCollection() {
   return (
     <article
       id="collection"
-      className="flex h-full scroll-mt-8 flex-col justify-between overflow-hidden rounded-[6px] bg-cream p-5 min-[375px]:p-6 sm:border sm:border-deep-brown/15 sm:p-0 sm:shadow-sm sm:hover:border-gold"
+      className="flex h-full scroll-mt-8 flex-col justify-between overflow-hidden rounded-[6px] border border-deep-brown/15 bg-cream shadow-sm hover:border-gold"
     >
       {/* Contrasting deep-brown top accent rule */}
       <div>
-        <div
-          className="-mx-5 -mt-5 mb-5 h-[3px] bg-deep-brown min-[375px]:-mx-6 min-[375px]:-mt-6 min-[375px]:mb-6 sm:mx-0 sm:mt-0 sm:mb-0 sm:w-full"
-          aria-hidden="true"
-        />
+        <div className="h-[3px] w-full bg-deep-brown" aria-hidden="true" />
 
         {/* Typography-first editorial header & overview */}
-        <div className="pb-6 sm:p-9 sm:pb-6">
+        <div className="p-5 pb-6 min-[375px]:p-6 min-[375px]:pb-6 sm:p-9 sm:pb-6">
           <div className="flex items-center justify-between gap-4">
             <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
               02 &middot; Food Collection
@@ -71,7 +68,7 @@ export function ServicesCollection() {
       </div>
 
       {/* Distinct inset framed photograph & bottom anchor link */}
-      <div className="pt-1 sm:px-8 sm:pb-9 sm:pt-0">
+      <div className="px-5 pb-5 min-[375px]:px-6 min-[375px]:pb-6 sm:px-9 sm:pb-9">
         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[4px] bg-deep-brown/10 ring-1 ring-deep-brown/15">
           <Image
             src={image.src}
@@ -83,7 +80,7 @@ export function ServicesCollection() {
           />
         </div>
 
-        <div className="mt-6">
+        <div className="mt-6 border-t border-hairline pt-5">
           <Link
             href="#faq"
             className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"

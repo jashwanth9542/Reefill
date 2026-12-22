@@ -80,13 +80,15 @@ export function ServicesComparison() {
           description="Both options connect you to the same local kitchens through the Reefill app, giving you flexibility depending on your day."
         />
 
-        <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 lg:gap-10">
-          {COMPARISON_OPTIONS.map((option) => {
+        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-10">
+          {COMPARISON_OPTIONS.map((option, idx) => {
             const Icon = option.icon;
             return (
               <div
                 key={option.title}
-                className="rounded-[6px] border border-deep-brown/12 bg-white p-6 hover:border-gold sm:p-8"
+                className={`rounded-[6px] border border-deep-brown/12 border-t-[3px] bg-white p-5 shadow-xs hover:border-gold min-[375px]:p-6 sm:p-8 ${
+                  idx === 0 ? "border-t-gold" : "border-t-deep-brown"
+                }`}
               >
                 <div className="flex items-center justify-between gap-4 border-b border-hairline pb-5">
                   <div>
@@ -102,9 +104,12 @@ export function ServicesComparison() {
                   </div>
                 </div>
 
-                <dl className="mt-6 space-y-5">
+                <dl className="mt-5 divide-y divide-hairline">
                   {option.points.map((point) => (
-                    <div key={point.label}>
+                    <div
+                      key={point.label}
+                      className="py-4 first:pt-0 last:pb-0"
+                    >
                       <dt className="text-[14.5px] font-semibold text-deep-brown">
                         {point.label}
                       </dt>
@@ -119,21 +124,23 @@ export function ServicesComparison() {
           })}
         </div>
 
-        {/* Everyday situations informational row */}
-        <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 md:grid-cols-3 lg:gap-6">
-          {EVERYDAY_SITUATIONS.map((item) => (
-            <div
-              key={item.moment}
-              className="border-t-2 border-t-gold pt-5 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/10 min-[600px]:bg-cream-soft min-[600px]:p-6 min-[600px]:last:col-span-2 md:last:col-span-1"
-            >
-              <h3 className="font-editorial text-xl font-semibold text-deep-brown sm:text-lg">
-                {item.moment}
-              </h3>
-              <p className="mt-2 text-base leading-[1.65] text-warm-brown sm:text-[14.5px]">
-                {item.detail}
-              </p>
-            </div>
-          ))}
+        {/* Everyday situations horizontal informational strip */}
+        <div className="mt-8 overflow-hidden rounded-[6px] border border-deep-brown/12 bg-white shadow-xs md:mt-10">
+          <div className="grid grid-cols-1 divide-y divide-hairline md:grid-cols-3 md:divide-x md:divide-y-0">
+            {EVERYDAY_SITUATIONS.map((item, idx) => (
+              <div key={item.moment} className="p-5 min-[375px]:p-6 lg:p-7">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.07em] text-gold">
+                  0{idx + 1} &middot; Everyday Benefit
+                </p>
+                <h3 className="mt-1.5 font-editorial text-xl font-semibold text-deep-brown sm:text-lg">
+                  {item.moment}
+                </h3>
+                <p className="mt-2 text-base leading-[1.62] text-warm-brown sm:text-[14.5px]">
+                  {item.detail}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </Container>
     </section>

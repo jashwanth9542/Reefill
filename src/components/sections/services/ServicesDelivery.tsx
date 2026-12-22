@@ -9,13 +9,13 @@ export function ServicesDelivery() {
   return (
     <article
       id="delivery"
-      className="flex h-full scroll-mt-8 flex-col overflow-hidden sm:rounded-[6px] sm:border sm:border-deep-brown/15 sm:bg-white sm:shadow-sm sm:hover:border-gold"
+      className="flex h-full scroll-mt-8 flex-col overflow-hidden rounded-[6px] border border-deep-brown/15 bg-white shadow-sm hover:border-gold"
     >
       {/* Subtle gold architectural accent rule */}
       <div className="h-[3px] w-full bg-gold" aria-hidden="true" />
 
       {/* Full-bleed top editorial photograph */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-deep-brown/10 sm:rounded-none">
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown/10">
         <Image
           src={image.src}
           alt={image.alt}
@@ -27,7 +27,7 @@ export function ServicesDelivery() {
       </div>
 
       {/* Editorial content panel below photo */}
-      <div className="flex flex-1 flex-col justify-between pt-6 sm:p-9">
+      <div className="flex flex-1 flex-col justify-between p-5 min-[375px]:p-6 sm:p-9">
         <div>
           <div className="flex items-center justify-between gap-4">
             <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
@@ -78,7 +78,7 @@ export function ServicesDelivery() {
           </ul>
         </div>
 
-        <div className="mt-7 pt-2">
+        <div className="mt-7 border-t border-hairline pt-5">
           <Link
             href="#comparison"
             className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
