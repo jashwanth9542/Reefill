@@ -9,39 +9,41 @@ const COMPARISON_OPTIONS = [
     icon: Bike,
     points: [
       {
-        label: "How it reaches you",
+        label: "Menu pricing",
         value:
-          "A Reefill delivery partner collects the prepared meal from the restaurant and brings it to your door.",
+          "Exact menu prices — you pay what is printed on the restaurant’s menu card with zero hidden markups.",
       },
       {
-        label: "Where you arrange it",
-        value: "Selected inside the Reefill mobile application.",
+        label: "How you access it",
+        value:
+          "Order directly on Google Play Store (Android), iOS, or www.reefill.in across Visakhapatnam & Anakapalli.",
       },
       {
-        label: "Everyday fit",
+        label: "Everyday rewards",
         value:
-          "Evenings in, shared meals at home, or busy days when stepping out is inconvenient.",
+          "Includes 50% OFF your first order, the 6th-order free average loyalty reward, and Refer & Earn wallet credits.",
       },
     ],
   },
   {
-    title: "Food Collection",
-    context: "On your way",
+    title: "Food Collection (Self-Collect)",
+    context: "Skip the wait · Counter pickup",
     icon: ShoppingBag,
     points: [
       {
-        label: "How it reaches you",
+        label: "Menu pricing",
         value:
-          "You collect your prepared food parcel directly from the participating restaurant counter.",
+          "Exact printed restaurant menu prices with additional Self-Collect savings when picking up in person.",
       },
       {
-        label: "Where you arrange it",
-        value: "Selected inside the Reefill mobile application.",
+        label: "How you access it",
+        value:
+          "Place your order ahead via Android, iOS, or www.reefill.in and collect straight from the counter.",
       },
       {
-        label: "Everyday fit",
+        label: "All-in-one restaurant tech",
         value:
-          "Neighbourhood walks, commutes, and moments when you are already nearby.",
+          "Backed by Reefill’s integrated Point of Sale (POS) management so kitchens prepare and hand off smoothly.",
       },
     ],
   },
@@ -49,19 +51,19 @@ const COMPARISON_OPTIONS = [
 
 const EVERYDAY_SITUATIONS = [
   {
-    moment: "Evenings at home",
+    moment: "50% OFF Your First Order",
     detail:
-      "Choose Food Delivery when family or friends are gathered at home and you want dishes brought from nearby kitchens to your door.",
+      "Welcome to a smarter way to eat across Visakhapatnam and Anakapalli with honest menu pricing from day one.",
   },
   {
-    moment: "Daily commutes & errands",
+    moment: "6th-Order Loyalty Reward",
     detail:
-      "Choose Food Collection when you are already walking past a local restaurant and prefer to pick up straight from the counter.",
+      "Order 5 times on Reefill and receive the average amount of those 5 orders free on your 6th order.",
   },
   {
-    moment: "One Reefill application",
+    moment: "Refer & Earn + Wallet Credits",
     detail:
-      "Both services are accessed through the existing Reefill mobile application; this site introduces how each option fits your routine.",
+      "Share Vizag’s own food app with friends and family to unlock extra wallet credits on every meal.",
   },
 ] as const;
 

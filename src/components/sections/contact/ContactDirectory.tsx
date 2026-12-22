@@ -1,11 +1,12 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Globe, Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
   ENQUIRY_CATEGORIES,
+  VERIFIED_APP_LINKS,
   VERIFIED_CONTACT,
   VERIFIED_SOCIAL_LINKS,
 } from "@/lib/content";
@@ -17,86 +18,120 @@ export function ContactDirectory() {
   return (
     <section className="bg-white py-14 md:py-24">
       <Container>
-        {/* Direct verified office & phone numbers */}
-        <div className="grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:gap-8">
-          {VERIFIED_CONTACT.officeAddress && (
-            <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
-              <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
-                  <MapPin className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <div>
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
-                    Office location
-                  </p>
-                  <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
-                    Address
-                  </h2>
-                  <address className="mt-4 space-y-1 text-base not-italic leading-[1.65] text-warm-brown sm:text-[17px]">
-                    {VERIFIED_CONTACT.officeAddress.map((line) => (
-                      <span key={line} className="block">
-                        {line}
-                      </span>
-                    ))}
-                  </address>
-                </div>
+        {/* Verified headquarters, phones, and digital channels */}
+        <div className="grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+          <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
+            <div className="flex items-start gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                <MapPin className="h-5 w-5" aria-hidden="true" />
               </div>
-            </article>
-          )}
+              <div>
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                  Headquarters
+                </p>
+                <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
+                  Address
+                </h2>
+                <address className="mt-4 space-y-1 text-base not-italic leading-[1.65] text-warm-brown">
+                  {VERIFIED_CONTACT.officeAddress.map((line) => (
+                    <span key={line} className="block">
+                      {line}
+                    </span>
+                  ))}
+                  <span className="mt-2 block text-[14px] font-semibold text-deep-brown">
+                    {VERIFIED_CONTACT.serviceRegion}
+                  </span>
+                </address>
+              </div>
+            </div>
+          </article>
 
-          {VERIFIED_CONTACT.contactNumbers.length > 0 && (
-            <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
-              <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
-                  <Phone className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
-                    Speak with our team
-                  </p>
-                  <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
-                    Contact Numbers
-                  </h2>
-                  <ul className="mt-4 space-y-2">
-                    {VERIFIED_CONTACT.contactNumbers.map((num) => (
-                      <li key={num}>
-                        <a
-                          href={`tel:${num}`}
-                          className="inline-flex min-h-[44px] items-center gap-2 text-lg font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
-                        >
-                          <span>{num}</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+          <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 sm:p-8">
+            <div className="flex items-start gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                <Phone className="h-5 w-5" aria-hidden="true" />
               </div>
-            </article>
-          )}
+              <div className="min-w-0 flex-1">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                  Speak with our team
+                </p>
+                <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
+                  Contact Numbers
+                </h2>
+                <ul className="mt-4 space-y-1">
+                  {VERIFIED_CONTACT.contactNumbers.map((num) => (
+                    <li key={num}>
+                      <a
+                        href={`tel:${num.replace(/\s+/g, "")}`}
+                        className="inline-flex min-h-[44px] items-center gap-2 text-lg font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 transition-colors duration-150 hover:text-warm-brown"
+                      >
+                        <span>{num}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream p-6 min-[600px]:col-span-2 sm:p-8 lg:col-span-1">
+            <div className="flex items-start gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                <Globe className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                  Digital &amp; Expansion Desk
+                </p>
+                <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
+                  Email &amp; Platforms
+                </h2>
+                <ul className="mt-4 space-y-1">
+                  <li>
+                    <a
+                      href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
+                      className="inline-flex min-h-[44px] items-center gap-2 text-[16px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                    >
+                      <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>{VERIFIED_CONTACT.generalEmail}</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={VERIFIED_CONTACT.websiteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] items-center gap-2 text-[16px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                    >
+                      <Globe className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>{VERIFIED_CONTACT.websiteLabel}</span>
+                    </a>
+                  </li>
+                </ul>
+                <p className="mt-2 text-[14px] leading-[1.55] text-warm-brown">
+                  Available on: {VERIFIED_APP_LINKS.platformsLabel}
+                </p>
+              </div>
+            </div>
+          </article>
         </div>
 
-        {/* Structured enquiry categories */}
+        {/* Structured enquiry categories (6 cards: 2x3 on tablet, 3x2 on desktop) */}
         <div className="mt-14 border-t border-hairline pt-12 md:mt-16 md:pt-14">
           <SectionHeading
             eyebrow="Enquiry channels"
             heading="How we can help."
-            description="Select the enquiry area that matches your conversation and reach our team using the verified contact numbers above."
+            description="Select the enquiry track that matches your conversation and reach our team directly by email at info@reefill.in or by phone."
           />
 
-          <div className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-6">
-            {ENQUIRY_CATEGORIES.map((category, idx) => {
+          <div className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-3">
+            {ENQUIRY_CATEGORIES.map((category) => {
               const isHighlighted = activeType === category.id;
-              const colSpanClass =
-                idx < 3
-                  ? "lg:col-span-2"
-                  : idx === 4
-                    ? "min-[600px]:col-span-2 lg:col-span-3"
-                    : "lg:col-span-3";
 
               return (
                 <article
                   key={category.id}
-                  className={`flex flex-col justify-between rounded-[4px] border p-6 transition-colors duration-150 ${colSpanClass} ${
+                  className={`flex flex-col justify-between rounded-[4px] border p-6 transition-colors duration-150 ${
                     isHighlighted
                       ? "border-gold bg-cream"
                       : "border-deep-brown/12 bg-cream-soft hover:border-gold/70"
@@ -143,7 +178,7 @@ export function ContactDirectory() {
           <div className="mt-12 rounded-[4px] border border-gold/30 bg-deep-brown p-6 text-cream sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-8">
             <div>
               <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                Direct line
+                Direct line · Expansion Desk &amp; Support
               </p>
               <h3 className="mt-1 font-editorial text-2xl font-semibold text-cream">
                 Prefer to call our Visakhapatnam office directly?
@@ -153,7 +188,7 @@ export function ContactDirectory() {
               {VERIFIED_CONTACT.contactNumbers.map((num) => (
                 <a
                   key={num}
-                  href={`tel:${num}`}
+                  href={`tel:${num.replace(/\s+/g, "")}`}
                   className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-gold/50 bg-deep-brown-ink/60 px-4 py-2 text-[15px] font-semibold tabular-nums text-cream transition-colors duration-150 hover:border-gold hover:bg-gold hover:text-deep-brown-ink"
                 >
                   <Phone className="h-3.5 w-3.5" aria-hidden="true" />

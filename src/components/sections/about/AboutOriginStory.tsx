@@ -1,40 +1,155 @@
+import { Gift, Globe, Mail, MapPin, Phone, Smartphone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { PENDING_CLIENT_COPY } from "@/lib/content";
+import {
+  APPROVED_DIFFERENTIATORS,
+  APPROVED_REWARDS,
+  PENDING_CLIENT_COPY,
+  VERIFIED_APP_LINKS,
+  VERIFIED_CONTACT,
+} from "@/lib/content";
 
 export function AboutOriginStory() {
   const approved = PENDING_CLIENT_COPY.originStory.approvedContent;
+  const primaryPhone = VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666";
 
   return (
     <section className="bg-white py-14 md:py-20">
       <Container>
+        {/* Who We Are */}
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
-            <SectionHeading eyebrow="Our story" heading="How Reefill began." />
+            <SectionHeading
+              eyebrow="Who We Are"
+              heading="Born in Visakhapatnam."
+            />
           </div>
 
           <div className="lg:col-span-7">
-            <div className="max-w-[60ch] space-y-5 border-l-2 border-gold pl-6 text-base leading-[1.7] text-warm-brown sm:text-[17px]">
-              {approved ? (
-                approved.paragraphs.map((paragraph, idx) => (
-                  <p key={idx}>{paragraph}</p>
-                ))
-              ) : (
-                <>
-                  <p>
-                    Every meal ordered from a neighbourhood restaurant relies on
-                    a chain of real people: the kitchen team preparing the
-                    dishes, the person packing the bag at the pass, and the
-                    customer or rider receiving it.
-                  </p>
-                  <p>
-                    Reefill was created as a mobile application and local food
-                    network designed around those everyday connections — giving
-                    customers a clear choice between delivery to their door and
-                    collection from the restaurant counter.
-                  </p>
-                </>
-              )}
+            <div className="max-w-[62ch] space-y-5 border-l-2 border-gold pl-6 text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+              {approved?.paragraphs.map((paragraph, idx) => (
+                <p key={idx}>{paragraph}</p>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* How We're Different */}
+        <div className="mt-14 border-t border-hairline pt-12 md:mt-16 md:pt-14">
+          <SectionHeading
+            eyebrow="How We’re Different"
+            heading="Honest pricing for diners. Fair technology for kitchens."
+          />
+
+          <div className="mt-8 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:gap-8">
+            {APPROVED_DIFFERENTIATORS.map((item, idx) => (
+              <article
+                key={item.title}
+                className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream-soft p-6 sm:p-7"
+              >
+                <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                  0{idx + 1}
+                </span>
+                <h3 className="mt-2 font-editorial text-xl font-semibold text-deep-brown sm:text-2xl">
+                  {item.title}
+                </h3>
+                <p className="mt-2.5 text-[15px] leading-[1.65] text-warm-brown">
+                  {item.description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {/* Rewards That Come Back to You */}
+        <div className="mt-14 border-t border-hairline pt-12 md:mt-16 md:pt-14">
+          <div className="flex items-center gap-2.5 text-warm-brown">
+            <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
+            <span className="text-[12.5px] font-semibold uppercase tracking-[0.08em]">
+              Rewards That Come Back to You
+            </span>
+          </div>
+          <h2 className="mt-2 font-editorial text-[26px] font-semibold leading-[1.16] text-deep-brown sm:text-[32px]">
+            Everyday rewards that actually add up.
+          </h2>
+
+          <div className="mt-8 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 md:grid-cols-3">
+            {APPROVED_REWARDS.map((reward) => (
+              <article
+                key={reward.title}
+                className="rounded-[4px] border border-deep-brown/12 bg-cream p-6 min-[600px]:last:col-span-2 md:last:col-span-1"
+              >
+                <div className="mb-3 h-[2px] w-7 bg-gold" aria-hidden="true" />
+                <h3 className="font-editorial text-xl font-semibold text-deep-brown">
+                  {reward.title}
+                </h3>
+                <p className="mt-2 text-[15px] leading-[1.6] text-warm-brown">
+                  {reward.description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {/* Contact & Headquarters summary block */}
+        <div className="mt-14 rounded-[6px] border border-deep-brown/15 bg-cream-soft p-6 sm:p-8">
+          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12 lg:gap-8">
+            <div className="lg:col-span-5">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                Contact &amp; Headquarters
+              </p>
+              <h3 className="mt-1.5 font-editorial text-2xl font-semibold text-deep-brown">
+                Reefill ({VERIFIED_CONTACT.companyName})
+              </h3>
+              <p className="mt-2 flex items-start gap-2 text-[15px] leading-[1.6] text-warm-brown">
+                <MapPin
+                  className="mt-1 h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+                <span>{VERIFIED_CONTACT.serviceRegion}</span>
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-4 min-[600px]:grid-cols-2 lg:col-span-7">
+              <a
+                href={VERIFIED_CONTACT.websiteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex min-h-[44px] items-center gap-3 rounded-[4px] border border-deep-brown/12 bg-white px-4 py-3 text-[15px] font-semibold text-deep-brown hover:border-gold"
+              >
+                <Globe
+                  className="h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+                <span>{VERIFIED_CONTACT.websiteLabel}</span>
+              </a>
+              <a
+                href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
+                className="flex min-h-[44px] items-center gap-3 rounded-[4px] border border-deep-brown/12 bg-white px-4 py-3 text-[15px] font-semibold text-deep-brown hover:border-gold"
+              >
+                <Mail
+                  className="h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+                <span>{VERIFIED_CONTACT.generalEmail}</span>
+              </a>
+              <a
+                href={`tel:${primaryPhone.replace(/\s+/g, "")}`}
+                className="flex min-h-[44px] items-center gap-3 rounded-[4px] border border-deep-brown/12 bg-white px-4 py-3 text-[15px] font-semibold tabular-nums text-deep-brown hover:border-gold"
+              >
+                <Phone
+                  className="h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+                <span>{primaryPhone}</span>
+              </a>
+              <div className="flex min-h-[44px] items-center gap-3 rounded-[4px] border border-deep-brown/12 bg-white px-4 py-3 text-[14.5px] font-medium text-warm-brown">
+                <Smartphone
+                  className="h-4 w-4 shrink-0 text-gold"
+                  aria-hidden="true"
+                />
+                <span>Available on: {VERIFIED_APP_LINKS.platformsLabel}</span>
+              </div>
             </div>
           </div>
         </div>

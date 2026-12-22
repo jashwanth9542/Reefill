@@ -12,16 +12,19 @@ export function PartnersHero() {
           <div className="lg:col-span-6">
             <SectionHeading
               as="h1"
-              eyebrow="Partner with us"
+              eyebrow="Partner with us · M/s. Dhanush Techno Systems"
               heading="Good food brings people together."
-              description="Reefill works alongside independent restaurants and local delivery partners. Explore how each partnership fits within the Reefill network and start a conversation with our team."
+              description="Reefill partners with independent kitchens through low-to-zero commissions and integrated POS tech, coordinates local delivery riders across Visakhapatnam and Anakapalli, and empowers District Level Partners to expand fair food tech into new districts."
             />
-            <div className="mt-7 flex flex-wrap gap-4">
+            <div className="mt-7 flex flex-wrap items-center gap-3.5">
               <ActionLink href="#restaurants" variant="gold">
                 For Restaurant Partners
               </ActionLink>
               <ActionLink href="#delivery-partners" variant="outline">
                 For Delivery Partners
+              </ActionLink>
+              <ActionLink href="#district-partner" variant="link">
+                District Level Partner
               </ActionLink>
             </div>
           </div>

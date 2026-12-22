@@ -11,10 +11,10 @@ export function HomePartnershipTeaser() {
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
               <SectionHeading
-                eyebrow="Partnerships"
+                eyebrow="Partnerships & Expansion"
                 heading="Good food brings people together."
                 tone="light"
-                description="Behind every order are independent kitchen teams and local delivery partners. Reefill works alongside both restaurant partners and delivery partners to keep neighbourhood food accessible."
+                description="Built by M/s. Dhanush Techno Systems to protect local margins — uniting restaurants, local delivery riders, and District Level Partners around low-to-zero commission growth."
               />
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -34,14 +34,15 @@ export function HomePartnershipTeaser() {
                     <Store className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <p className="mt-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                    01 &middot; Kitchens
+                    01 &middot; Kitchens &amp; POS
                   </p>
                   <h3 className="mt-1.5 font-editorial text-2xl font-semibold text-cream">
                     Restaurant partners
                   </h3>
                   <p className="mt-2.5 text-[15px] leading-[1.6] text-cream/85">
-                    Local kitchens offering delivery and counter collection to
-                    nearby customers through the Reefill network.
+                    Low-to-zero commission partnerships (including our 0%
+                    commission campaign) plus integrated Point of Sale (POS)
+                    technology so hoteliers keep what they earn.
                   </p>
                 </div>
               </article>
@@ -52,14 +53,15 @@ export function HomePartnershipTeaser() {
                     <Bike className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <p className="mt-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                    02 &middot; Riders
+                    02 &middot; Riders &amp; Districts
                   </p>
                   <h3 className="mt-1.5 font-editorial text-2xl font-semibold text-cream">
-                    Delivery partners
+                    Delivery &amp; District Partners
                   </h3>
                   <p className="mt-2.5 text-[15px] leading-[1.6] text-cream/85">
-                    People representing the final doorstep handoff across local
-                    neighbourhoods with care and reliability.
+                    Join our Visakhapatnam &amp; Anakapalli delivery rider
+                    network or launch Reefill across your district as a District
+                    Level Partner (DLP).
                   </p>
                 </div>
               </article>

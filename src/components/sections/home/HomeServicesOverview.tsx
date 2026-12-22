@@ -6,19 +6,19 @@ import { PREVIEW_IMAGES } from "@/lib/images";
 
 const HOME_SERVICES = [
   {
-    eyebrow: "Doorstep delivery",
+    eyebrow: "Doorstep delivery · Honest menu prices",
     title: "Food Delivery",
     description:
-      "Enjoy dishes from local restaurants brought directly to your doorstep. Reefill coordinates the handoff from kitchen to delivery partner so meals arrive with care.",
+      "Pay the restaurant’s printed dine-in menu price with zero hidden markups. Reefill coordinates direct doorstep delivery from participating Visakhapatnam & Anakapalli kitchens.",
     image: PREVIEW_IMAGES.deliveryDoorstep,
     ctaLabel: "Explore Food Delivery",
     href: "/services#delivery",
   },
   {
-    eyebrow: "Counter pickup",
+    eyebrow: "Self-Collect pickup · Counter ready",
     title: "Food Collection",
     description:
-      "Prefer to pick up on your own schedule? Arrange your food through the Reefill app and collect it straight from the restaurant counter.",
+      "Skip the wait and save even more on your way home. Place your order via Android, iOS, or www.reefill.in and pick it up fresh straight from the counter.",
     image: PREVIEW_IMAGES.collectionCounter,
     ctaLabel: "Explore Food Collection",
     href: "/services#collection",
@@ -32,8 +32,8 @@ export function HomeServicesOverview() {
         <div className="flex flex-col justify-between gap-6 border-b border-hairline pb-8 md:flex-row md:items-end">
           <SectionHeading
             eyebrow="Our services"
-            heading="Delivery and collection, built around everyday routines."
-            description="Both options connect you directly with participating local kitchens through the Reefill mobile application."
+            heading="Delivery and Self-Collect, built around honest pricing."
+            description="Access local kitchens at exact menu prices on Google Play Store (Android), iOS, and www.reefill.in."
           />
           <ActionLink href="/services" variant="link" className="shrink-0">
             Compare services

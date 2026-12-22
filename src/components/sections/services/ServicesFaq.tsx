@@ -36,7 +36,7 @@ export function ServicesFaq() {
                 </ActionLink>
                 {VERIFIED_CONTACT.contactNumbers[0] && (
                   <a
-                    href={`tel:${VERIFIED_CONTACT.contactNumbers[0]}`}
+                    href={`tel:${VERIFIED_CONTACT.contactNumbers[0].replace(/\s+/g, "")}`}
                     className="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
                   >
                     <Phone className="h-4 w-4" aria-hidden="true" />

@@ -44,9 +44,10 @@ export function ServicesDelivery() {
           </h2>
 
           <p className="mt-4 max-w-[52ch] text-base leading-[1.65] text-warm-brown">
-            When you would rather stay at home or at work, Reefill Food Delivery
-            connects participating local restaurants with delivery partners who
-            bring freshly prepared meals directly to your door.
+            Pay what is printed on the restaurant’s menu card — never inflated
+            online pricing. Reefill connects Visakhapatnam and Anakapalli
+            kitchens with local delivery partners who bring freshly prepared
+            meals directly to your door.
           </p>
 
           <ul className="mt-6 space-y-2.5 border-t border-hairline pt-5 text-[15px] leading-[1.55] text-deep-brown">
@@ -55,8 +56,16 @@ export function ServicesDelivery() {
                 className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
                 aria-hidden="true"
               />
+              <span>Exact dine-in menu prices with zero surprise markups</span>
+            </li>
+            <li className="flex items-start gap-2.5">
+              <span
+                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
+                aria-hidden="true"
+              />
               <span>
-                Arranged directly through the existing Reefill mobile app
+                Available on Google Play Store (Android), iOS &amp;
+                www.reefill.in
               </span>
             </li>
             <li className="flex items-start gap-2.5">
@@ -65,16 +74,8 @@ export function ServicesDelivery() {
                 aria-hidden="true"
               />
               <span>
-                Prepared and packed by participating local kitchen teams
-              </span>
-            </li>
-            <li className="flex items-start gap-2.5">
-              <span
-                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
-                aria-hidden="true"
-              />
-              <span>
-                Coordinated doorway handoff from restaurant pass to rider
+                Eligible for 50% OFF your first order &amp; 6th-Order Loyalty
+                Reward
               </span>
             </li>
           </ul>

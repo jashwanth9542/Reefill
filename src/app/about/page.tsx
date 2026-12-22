@@ -8,9 +8,9 @@ import { AboutPurpose } from "@/components/sections/about/AboutPurpose";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Us",
+  title: "About Us & Our Mission",
   description:
-    "Learn about Reefill, our purpose, and the customers, restaurant partners, and delivery partners connected through local food.",
+    "Vizag’s own food ordering platform by M/s. Dhanush Techno Systems. Explore our story, mission, exact menu pricing, loyalty rewards, and Visakhapatnam & Anakapalli food ecosystem.",
   path: "/about",
 });
 

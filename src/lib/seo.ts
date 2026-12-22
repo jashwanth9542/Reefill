@@ -7,9 +7,9 @@ import type { Metadata } from "next";
  */
 export const SITE_CONFIG = {
   brandName: "Reefill",
-  defaultTitle: "Reefill — Local Food Delivery & Collection",
+  defaultTitle: "Reefill — Vizag’s Own Food Delivery & Self-Collect Platform",
   defaultDescription:
-    "Reefill connects people with local kitchens through food delivery, food collection, and independent restaurant and delivery partnerships.",
+    "Built by M/s. Dhanush Techno Systems, Reefill connects Visakhapatnam and Anakapalli directly to local restaurants at exact menu prices with zero hidden markups, Self-Collect pickup, and merchant-first partnerships.",
   /** Set to the verified production origin (e.g. "https://reefill.com") once confirmed by the client. */
   canonicalOrigin: null as string | null,
   /** Keep false on staging/previews until client approval and asset verification are complete. */

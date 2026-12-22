@@ -7,25 +7,25 @@ import { PREVIEW_IMAGES } from "@/lib/images";
 
 const EXPERIENCE_HIGHLIGHTS = [
   {
-    title: "Food Delivery",
+    title: "Food Delivery — Exact Menu Prices",
     description:
-      "Meals prepared by participating local kitchens and delivered to your door by Reefill delivery partners.",
+      "You pay what is printed on the restaurant’s menu card — never inflated online pricing — with doorstep delivery across Visakhapatnam & Anakapalli.",
     href: "/services#delivery",
     cta: "Delivery details",
     icon: Bike,
   },
   {
-    title: "Food Collection",
+    title: "Food Collection & Rewards",
     description:
-      "Arrange your meal in the Reefill app and pick it up directly from the restaurant counter on your way.",
+      "Skip the wait with Reefill Self-Collect pickup, plus 50% OFF your first order, our 6th-order loyalty reward, and Refer & Earn wallet credits.",
     href: "/services#collection",
     cta: "Collection details",
     icon: ShoppingBag,
   },
   {
-    title: "Business Partnerships",
+    title: "Merchant-First Partnerships",
     description:
-      "A dedicated relationship for independent restaurants and delivery partners working alongside Reefill.",
+      "Low-to-zero commission partnerships (including our 0% commission campaign), integrated restaurant POS tech, delivery riders, and District Level Partners.",
     href: "/partners",
     cta: "Partner with us",
     icon: Store,
@@ -75,7 +75,7 @@ export function HomeExperience() {
                   </em>
                 </>
               }
-              description="Reefill connects people who care about good local food with the kitchens preparing it and the delivery partners bringing it across the neighbourhood."
+              description="Reefill is Vizag’s homegrown hyperlocal food ordering, delivery, self-collect, and restaurant POS platform — connecting Visakhapatnam and Anakapalli without inflated markups or steep aggregator commissions."
             />
 
             <ul className="mt-8 space-y-4">

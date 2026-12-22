@@ -11,9 +11,9 @@ export function ContactIntro() {
           <div className="lg:col-span-6">
             <SectionHeading
               as="h1"
-              eyebrow="Contact Reefill"
+              eyebrow="Contact Reefill · M/s. Dhanush Techno Systems"
               heading="Contact Us."
-              description="We'd love to hear from you. Reach out to us for any enquiries, support, or business discussions."
+              description="Serving Visakhapatnam & Anakapalli, Andhra Pradesh, India. Reach our headquarters or Expansion Desk for customer assistance, restaurant & POS onboarding, delivery riders, and District Level Partner enquiries."
             />
           </div>
 

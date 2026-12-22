@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { ArrowUpRight, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Globe, Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ReefillLogo } from "@/components/ui/ReefillLogo";
 import {
+  VERIFIED_APP_LINKS,
   VERIFIED_CONTACT,
   VERIFIED_LEGAL_LINKS,
   VERIFIED_SOCIAL_LINKS,
@@ -26,8 +27,9 @@ export function Footer() {
               </em>
             </p>
             {VERIFIED_CONTACT.companyName && (
-              <p className="mt-3 text-[13.5px] tracking-[0.02em] text-cream/70">
-                Operated by {VERIFIED_CONTACT.companyName}
+              <p className="mt-3 text-[13.5px] tracking-[0.02em] text-cream/75">
+                Operated by {VERIFIED_CONTACT.companyName} &middot;{" "}
+                {VERIFIED_CONTACT.serviceRegion}
               </p>
             )}
           </div>
@@ -136,7 +138,7 @@ export function Footer() {
                         {VERIFIED_CONTACT.contactNumbers.map((num) => (
                           <li key={num}>
                             <a
-                              href={`tel:${num}`}
+                              href={`tel:${num.replace(/\s+/g, "")}`}
                               className="inline-flex min-h-[44px] items-center text-[15px] font-semibold tabular-nums text-cream underline decoration-gold/55 underline-offset-4 hover:text-gold"
                             >
                               {num}
@@ -149,30 +151,46 @@ export function Footer() {
                 )}
               </div>
 
-              {(VERIFIED_CONTACT.generalEmail ||
-                VERIFIED_SOCIAL_LINKS.length > 0) && (
-                <div className="mt-5 flex flex-wrap items-center gap-6 border-t border-cream/10 pt-4">
-                  {VERIFIED_CONTACT.generalEmail && (
-                    <a
-                      href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
-                      className="inline-flex min-h-[44px] items-center text-[14.5px] text-cream underline decoration-gold/60 underline-offset-4 hover:text-gold"
-                    >
-                      {VERIFIED_CONTACT.generalEmail}
-                    </a>
-                  )}
-                  {VERIFIED_SOCIAL_LINKS.map((social) => (
-                    <a
-                      key={social.platform}
-                      href={social.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center text-[14px] text-cream/90 underline underline-offset-4 hover:text-gold"
-                    >
-                      {social.label}
-                    </a>
-                  ))}
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-cream/10 pt-4">
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
+                  <a
+                    href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
+                    className="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] text-cream underline decoration-gold/60 underline-offset-4 hover:text-gold"
+                  >
+                    <Mail
+                      className="h-3.5 w-3.5 shrink-0 text-gold"
+                      aria-hidden="true"
+                    />
+                    <span>{VERIFIED_CONTACT.generalEmail}</span>
+                  </a>
+                  <a
+                    href={VERIFIED_CONTACT.websiteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-[14.5px] text-cream underline decoration-gold/60 underline-offset-4 hover:text-gold"
+                  >
+                    <Globe
+                      className="h-3.5 w-3.5 shrink-0 text-gold"
+                      aria-hidden="true"
+                    />
+                    <span>{VERIFIED_CONTACT.websiteLabel}</span>
+                  </a>
                 </div>
-              )}
+                <p className="text-[13px] text-cream/70">
+                  Available on: {VERIFIED_APP_LINKS.platformsLabel}
+                </p>
+                {VERIFIED_SOCIAL_LINKS.map((social) => (
+                  <a
+                    key={social.platform}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] items-center text-[14px] text-cream/90 underline underline-offset-4 hover:text-gold"
+                  >
+                    {social.label}
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         </div>

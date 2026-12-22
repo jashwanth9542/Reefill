@@ -32,9 +32,9 @@ export function ServicesCollection() {
           </h2>
 
           <p className="mt-4 max-w-[52ch] text-base leading-[1.65] text-warm-brown">
-            When you are already out in the neighbourhood or passing a favourite
-            kitchen on your way home, Reefill Food Collection lets you arrange
-            your meal in the app and pick it up straight from the counter.
+            Skip the wait and save even more with Reefill Self-Collect pickup.
+            Order directly through Reefill while you are out in Visakhapatnam or
+            Anakapalli and pick up your meal fresh at the counter.
           </p>
 
           <ul className="mt-6 space-y-2.5 border-t border-hairline pt-5 text-[15px] leading-[1.55] text-deep-brown">
@@ -43,7 +43,7 @@ export function ServicesCollection() {
                 className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-deep-brown"
                 aria-hidden="true"
               />
-              <span>Arranged ahead inside the Reefill mobile application</span>
+              <span>Exact menu prices with Self-Collect savings</span>
             </li>
             <li className="flex items-start gap-2.5">
               <span
@@ -59,7 +59,9 @@ export function ServicesCollection() {
                 className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-deep-brown"
                 aria-hidden="true"
               />
-              <span>Suited to everyday errands, commutes, and local walks</span>
+              <span>
+                Earn Refer &amp; Earn wallet credits and 6th-order loyalty value
+              </span>
             </li>
           </ul>
         </div>

@@ -9,8 +9,8 @@ const COMMUNITY_GROUPS = [
     heading: "People enjoying good local food.",
     icon: Users,
     paragraphs: [
-      "Whether ordering dinner at home after a long day or picking up a meal on the way back from work, customers use Reefill to stay connected to independent kitchens nearby.",
-      "Every interaction starts with real food made to be shared, enjoyed at home, or collected fresh from the pass.",
+      "Whether ordering late-night biryani at home or picking up lunch on the way back, customers across Visakhapatnam and Anakapalli pay exact dine-in menu prices with zero markups.",
+      "Rewards like 50% OFF the first order, our 6th-order free average loyalty reward, and Refer & Earn wallet credits make every local order transparent and rewarding.",
     ],
   },
   {
@@ -19,8 +19,8 @@ const COMMUNITY_GROUPS = [
     heading: "Independent kitchens and hospitality teams.",
     icon: Store,
     paragraphs: [
-      "Behind each parcel are chefs, cooks, and front-of-house staff who care deeply about their ingredients, preparation, and service.",
-      "Reefill works alongside restaurant partners so they can offer both delivery and collection options through the Reefill app.",
+      "Behind each parcel are local hotels, restaurants, cafes, and cloud kitchens who deserve fair margins instead of steep commissions.",
+      "Reefill equips kitchens with low-to-zero commission partnerships (including our 0% commission campaign), integrated online ordering, and Point of Sale (POS) management.",
     ],
   },
   {
@@ -29,8 +29,8 @@ const COMMUNITY_GROUPS = [
     heading: "The people making the doorstep handoff.",
     icon: Bike,
     paragraphs: [
-      "Delivery partners bridge the final distance between a busy restaurant pass and a customer’s front door.",
-      "Their work turns careful kitchen preparation into a reliable, personal handoff across local streets.",
+      "Local delivery riders bridge the final distance between a busy kitchen pass and a customer’s doorstep across Visakhapatnam and Anakapalli.",
+      "Working alongside merchant teams and District Level Partners, riders turn careful kitchen preparation into a reliable, community-first handoff.",
     ],
   },
 ] as const;

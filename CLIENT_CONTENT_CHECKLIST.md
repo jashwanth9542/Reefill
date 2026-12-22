@@ -2,12 +2,14 @@
 
 This project implements **Design Concept 02: Local Stories** as an informational 5-page website (`/` Home, `/about`, `/services`, `/partners`, `/contact`).
 
-## 1. Integrated Client Assets
+## 1. Integrated Client Assets & Approved Copy
 
 | Asset / Content | Where Used | Notes |
 | :--- | :--- | :--- |
 | Reefill Emblem & Wordmark (`/images/brand/reefill-*.png`, `src/app/icon.svg`) | Global Header, Global Footer, Browser Favicon | Extracted cleanly from client-supplied brand lockup. Supply original vector SVG master when available. |
-| Office Address & Contact Numbers (`src/lib/content.ts`) | `/contact` & Global Footer | Dhanush Techno Systems, 54-12-55/11, Opp. Tea Tree Lane, Bhanu Nagar, Maddilapalem, Visakhapatnam - 530022; Phones: `9515080666`, `9701477447`, `9640171819`. |
+| Headquarters, Service Region & Digital Channels (`src/lib/content.ts`) | `/about`, `/partners`, `/contact`, Global Footer | M/s. Dhanush Techno Systems, 54-12-55/11, Opp. Tea Tree Lane, Bhanu Nagar, Maddilapalem, Visakhapatnam - 530022 (Visakhapatnam & Anakapalli, Andhra Pradesh, India); Email: `info@reefill.in`; Website: `www.reefill.in`; Phones: `+91 9515080666`, `9701477447`, `9640171819`; Platforms: Google Play Store (Android) & iOS. |
+| About Us & Our Mission Copy (`APPROVED_DIFFERENTIATORS`, `APPROVED_REWARDS`, `APPROVED_MISSION`) | `/`, `/about`, `/services` | Includes Who We Are, How We're Different, Exact Menu Prices, 0% Commission Campaign, Self-Collect Pickup, Integrated POS, Rewards (50% OFF first order, 6th-Order Loyalty Reward, Refer & Earn + Wallet Credits), Problem We're Solving, Core Mission, and The Three Pillars of Reefill. |
+| District Level Partner (DLP) & Expansion Desk (`APPROVED_DLP_PROGRAM`) | `/partners#district-partner`, `/partners`, `/contact?type=district` | Includes Why Become a Reefill DLP, Your Role as a DLP, What Reefill Provides, Who We Are Looking For, Reefill Expansion Desk (`info@reefill.in`, `+91 9515080666`, `www.reefill.in`), plus the **Expand With Us** callout on `/about`. |
 
 ## 2. Temporary Preview Photography Requiring Replacement Before Production
 
@@ -27,13 +29,9 @@ This project implements **Design Concept 02: Local Stories** as an informational
 | `/images/preview/min-partners-restaurants.jpg` | Partners Restaurants (`#restaurants`) | Temporary preview image | Replace with real open kitchen pass / culinary team photograph. |
 | `/images/preview/min-cafe-doorway.jpg` | Contact Intro | Temporary preview image | Replace with real neighbourhood restaurant exterior / team photograph. |
 
-## 3. Remaining Pending Approvals (`src/lib/content.ts`, `src/lib/seo.ts`)
+## 3. Remaining Optional / Pending Assets (`src/lib/content.ts`, `src/lib/seo.ts`)
 
-1. **Company Origin Story (`PENDING_CLIENT_COPY.originStory`)**: Confirm approved brand history, founding context, and approved copy for `/about`.
-2. **Mission, Vision & Values (`PENDING_CLIENT_COPY.missionAndVision`)**: Confirm official statements for `/about`.
-3. **Partnership Onboarding Process (`PENDING_CLIENT_COPY.partnershipOnboardingProcess`)**: Confirm verified onboarding steps, eligibility requirements, and commercial terms before publishing on `/partners`.
-4. **Verified Contact Emails (`VERIFIED_CONTACT.*Email`)**: Supply dedicated email addresses per enquiry category if desired alongside phone numbers.
-5. **Contact Enquiry Form (`VERIFIED_CONTACT.enquiryFormEndpoint`)**: Confirm whether an online form is wanted, along with its receiving owner, spam protection, and privacy policy link.
-6. **App Store Links & Screenshots (`VERIFIED_APP_LINKS`)**: Supply verified Apple App Store URL, Google Play Store URL, and approved app screenshots.
-7. **Legal & Social Links (`VERIFIED_SOCIAL_LINKS`, `VERIFIED_LEGAL_LINKS`)**: Supply verified social profile URLs, Privacy Policy, and Terms links.
-8. **Production Domain & Search Indexing (`SITE_CONFIG` in `src/lib/seo.ts`)**: Set `canonicalOrigin` and toggle `allowSearchIndexing: true` only after full client sign-off.
+1. **Direct Store App URLs & Screenshots (`VERIFIED_APP_LINKS`)**: Supply exact Google Play Store and Apple App Store deep links and approved app screenshots when ready to link directly to store listings alongside `www.reefill.in`.
+2. **Contact Enquiry Form (`VERIFIED_CONTACT.enquiryFormEndpoint`)**: Confirm whether an online form is wanted alongside `info@reefill.in` and phone lines, along with receiving owner, spam protection, and privacy policy link.
+3. **Legal & Social Links (`VERIFIED_SOCIAL_LINKS`, `VERIFIED_LEGAL_LINKS`)**: Supply verified social profile URLs, Privacy Policy, and Terms links.
+4. **Production Domain & Search Indexing (`SITE_CONFIG` in `src/lib/seo.ts`)**: Set `canonicalOrigin` to `"https://www.reefill.in"` and toggle `allowSearchIndexing: true` when launching to production.

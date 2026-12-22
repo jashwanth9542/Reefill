@@ -11,9 +11,9 @@ export function ServicesIntro() {
           <div className="lg:col-span-7">
             <SectionHeading
               as="h1"
-              eyebrow="Our services"
+              eyebrow="Our services · Visakhapatnam & Anakapalli"
               heading="Food that fits your day."
-              description="Reefill offers two straightforward ways to enjoy meals from participating local kitchens through our mobile application — delivered to your doorstep or ready for collection at the restaurant counter."
+              description="Reefill connects you directly to favorite local restaurants at exact menu prices — zero inflated online markups — with convenient doorstep delivery and Reefill Self-Collect pickup across Android, iOS, and www.reefill.in."
             />
             <div className="mt-7 flex flex-wrap gap-4">
               <ActionLink href="#delivery" variant="gold">

@@ -8,22 +8,22 @@ import { PREVIEW_IMAGES } from "@/lib/images";
 const HERO_PILLARS = [
   {
     index: "01",
-    label: "Doorstep Delivery",
-    detail: "Brought fresh from local kitchens to your door",
+    label: "Exact Menu Prices",
+    detail: "Pay printed dine-in menu prices with zero online markups",
     href: "/services#delivery",
     icon: Bike,
   },
   {
     index: "02",
-    label: "Counter Collection",
-    detail: "Ready to pick up straight from the restaurant",
+    label: "Self-Collect Pickup",
+    detail: "Skip the wait at the restaurant counter and save more",
     href: "/services#collection",
     icon: ShoppingBag,
   },
   {
     index: "03",
-    label: "Kitchen & Rider Partners",
-    detail: "Built with independent local hospitality teams",
+    label: "Merchant-First Network",
+    detail: "Low-to-zero commission partnerships & integrated kitchen POS",
     href: "/partners",
     icon: Store,
   },
@@ -55,8 +55,9 @@ export function HomeHero() {
             <em className="font-normal italic text-gold">everyday</em> life.
           </h1>
           <p className="mt-4 max-w-[48ch] text-base leading-[1.6] text-cream/90 min-[600px]:text-[17px]">
-            Reefill brings your favourite local kitchens closer — with
-            convenient food delivery and collection services.
+            Built by M/s. Dhanush Techno Systems for Visakhapatnam and
+            Anakapalli — bringing you exact menu prices, honest food delivery,
+            and Self-Collect pickup with zero hidden markups.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-3.5">
             <ActionLink href="/about" variant="gold">
@@ -94,9 +95,10 @@ export function HomeHero() {
               Connecting local food to your{" "}
               <em className="font-normal italic text-gold">everyday</em> life.
             </h1>
-            <p className="mt-5 max-w-[44ch] text-[17px] leading-[1.6] text-cream/95 xl:text-[18px]">
-              Reefill brings your favourite local kitchens closer — with
-              convenient food delivery and collection services.
+            <p className="mt-5 max-w-[46ch] text-[17px] leading-[1.6] text-cream/95 xl:text-[18px]">
+              Built by M/s. Dhanush Techno Systems for Visakhapatnam and
+              Anakapalli — bringing you exact menu prices, honest food delivery,
+              and Self-Collect pickup with zero hidden markups.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <ActionLink href="/about" variant="gold">

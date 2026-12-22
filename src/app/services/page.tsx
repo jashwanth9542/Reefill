@@ -10,7 +10,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Our Services",
   description:
-    "Explore Reefill's food delivery and food collection services, built to connect you with participating local kitchens.",
+    "Explore Reefill food delivery, Self-Collect pickup, exact menu pricing, loyalty rewards, and integrated restaurant POS across Visakhapatnam and Anakapalli.",
   path: "/services",
 });
 

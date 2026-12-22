@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import { Container } from "@/components/layout/Container";
+import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const NEXT_PATHWAYS = [
@@ -8,7 +9,7 @@ const NEXT_PATHWAYS = [
     index: "01",
     title: "Our Services",
     description:
-      "See how Reefill Food Delivery and Food Collection fit smoothly into everyday routines.",
+      "See how Reefill Food Delivery and Self-Collect pickup fit smoothly into everyday routines at exact menu prices.",
     href: "/services",
     cta: "Explore services",
   },
@@ -16,7 +17,7 @@ const NEXT_PATHWAYS = [
     index: "02",
     title: "Partner With Us",
     description:
-      "Learn how independent kitchens and local delivery partners collaborate with Reefill.",
+      "Learn how local restaurants, delivery riders, and District Level Partners grow alongside Reefill.",
     href: "/partners",
     cta: "Meet our partners",
   },
@@ -24,7 +25,7 @@ const NEXT_PATHWAYS = [
     index: "03",
     title: "Contact Us",
     description:
-      "Reach our Visakhapatnam office by phone or review our structured enquiry channels.",
+      "Reach M/s. Dhanush Techno Systems in Visakhapatnam at info@reefill.in or +91 9515080666.",
     href: "/contact",
     cta: "Get in touch",
   },
@@ -34,6 +35,29 @@ export function AboutNextSteps() {
   return (
     <section className="bg-cream py-16 md:py-24">
       <Container>
+        {/* Expand With Us callout explicitly linking About Us / Our Mission to District Level Partner */}
+        <div className="mb-12 rounded-[6px] border border-gold/35 bg-white p-6 sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-8">
+          <div className="max-w-[62ch]">
+            <p className="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+              <MapPin className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
+              <span>District expansion</span>
+            </p>
+            <h2 className="mt-1.5 font-editorial text-2xl font-semibold text-deep-brown sm:text-[28px]">
+              Bring Reefill to your district.
+            </h2>
+            <p className="mt-2 text-[15px] leading-[1.6] text-warm-brown">
+              Interested in leading merchant onboarding, hyperlocal promotion,
+              and local rider coordination with our ready-made platform and POS
+              ecosystem?
+            </p>
+          </div>
+          <div className="mt-5 shrink-0 lg:mt-0">
+            <ActionLink href="/partners#district-partner" variant="gold">
+              Expand With Us
+            </ActionLink>
+          </div>
+        </div>
+
         <div className="border-t border-hairline pt-12">
           <SectionHeading
             eyebrow="Next steps"
