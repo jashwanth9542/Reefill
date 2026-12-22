@@ -5,12 +5,13 @@ import { ServicesComparison } from "@/components/sections/services/ServicesCompa
 import { ServicesDelivery } from "@/components/sections/services/ServicesDelivery";
 import { ServicesFaq } from "@/components/sections/services/ServicesFaq";
 import { ServicesIntro } from "@/components/sections/services/ServicesIntro";
+import { ServicesPosAndRewards } from "@/components/sections/services/ServicesPosAndRewards";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Our Services",
   description:
-    "Explore Reefill food delivery, Self-Collect pickup, exact menu pricing, loyalty rewards, and integrated restaurant POS across Visakhapatnam and Anakapalli.",
+    "Explore Reefill Food Delivery, Self-Collect pickup, Integrated Restaurant POS, and Customer Rewards at exact menu prices across Visakhapatnam and Anakapalli.",
   path: "/services",
 });
 
@@ -26,6 +27,7 @@ export default function ServicesPage() {
           </div>
         </Container>
       </section>
+      <ServicesPosAndRewards />
       <ServicesComparison />
       <ServicesFaq />
     </>

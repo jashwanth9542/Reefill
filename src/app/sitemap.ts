@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { PRIMARY_NAV_ITEMS } from "@/lib/navigation";
+import { PUBLIC_PAGE_ROUTES } from "@/lib/navigation";
 import { SITE_CONFIG } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   const baseUrl = SITE_CONFIG.canonicalOrigin;
-  return PRIMARY_NAV_ITEMS.map((item) => ({
+  return PUBLIC_PAGE_ROUTES.map((item) => ({
     url: `${baseUrl}${item.href === "/" ? "" : item.href}`,
     changeFrequency: "monthly",
     priority: item.href === "/" ? 1.0 : 0.8,

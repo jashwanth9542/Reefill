@@ -2,6 +2,8 @@ import { render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import AboutPage from "@/app/about/page";
 import ContactPage from "@/app/contact/page";
+import DistrictLevelPartnerPage from "@/app/district-level-partner/page";
+import MissionPage from "@/app/mission/page";
 import NotFound from "@/app/not-found";
 import HomePage from "@/app/page";
 import PartnersPage from "@/app/partners/page";
@@ -14,7 +16,7 @@ vi.mock("next/navigation", () => ({
 }));
 
 describe("Reefill public pages & scope compliance", () => {
-  it("renders Home with one H1, hero CTA to /about, service links, and no on-site checkout controls", () => {
+  it("renders Home with one H1, hero CTA to /about, Why Reefill, Services, Rewards, POS, and Expand With Us links", () => {
     const { container } = render(<HomePage />);
 
     const h1s = screen.getAllByRole("heading", { level: 1 });
@@ -35,15 +37,21 @@ describe("Reefill public pages & scope compliance", () => {
       screen.getByRole("link", { name: /Explore Food Collection/i }),
     ).toHaveAttribute("href", "/services#collection");
     expect(
+      screen.getByRole("link", { name: /Explore Restaurant POS/i }),
+    ).toHaveAttribute("href", "/services#restaurant-pos");
+    expect(
       screen.getByRole("link", { name: /Partner With Reefill/i }),
     ).toHaveAttribute("href", "/partners");
+    expect(
+      screen.getByRole("link", { name: /Expand With Us/i }),
+    ).toHaveAttribute("href", "/district-level-partner");
 
     const text = container.textContent ?? "";
     expect(text).not.toMatch(/checkout|shopping cart|sign up|log in/i);
     expect(text).not.toMatch(/Industry ratings|Experience Reefill/i);
   });
 
-  it("renders About Us & Our Mission with approved Vizag copy, rewards, Three Pillars, ecosystem, and Expand With Us CTA", () => {
+  it("renders About Us and Our Mission dedicated pages cleanly with Expand With Us links", () => {
     render(<AboutPage />);
 
     expect(
@@ -60,14 +68,26 @@ describe("Reefill public pages & scope compliance", () => {
     expect(screen.getByText(/Collection journey/i)).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: /Expand With Us/i }),
-    ).toHaveAttribute("href", "/partners#district-partner");
+    ).toHaveAttribute("href", "/district-level-partner");
     expect(screen.getByRole("link", { name: /Our Services/i })).toHaveAttribute(
       "href",
       "/services",
     );
+    expect(
+      screen.getByRole("link", { name: /Read Our Full Mission/i }),
+    ).toHaveAttribute("href", "/mission");
+
+    render(<MissionPage />);
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: /Protecting Local Margins. Serving Honest Meals./i,
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getAllByText(/The Three Pillars of Reefill/i).length).toBe(1);
   });
 
-  it("renders Our Services with functioning #delivery and #collection anchors, exact menu pricing, and FAQs", () => {
+  it("renders Our Services with #delivery, #collection, #restaurant-pos, #rewards, comparison, and FAQs", () => {
     const { container } = render(<ServicesPage />);
 
     expect(
@@ -78,6 +98,8 @@ describe("Reefill public pages & scope compliance", () => {
     ).toBeInTheDocument();
     expect(container.querySelector("#delivery")).toBeInTheDocument();
     expect(container.querySelector("#collection")).toBeInTheDocument();
+    expect(container.querySelector("#restaurant-pos")).toBeInTheDocument();
+    expect(container.querySelector("#rewards")).toBeInTheDocument();
     expect(
       screen.getByRole("heading", {
         level: 2,
@@ -90,14 +112,20 @@ describe("Reefill public pages & scope compliance", () => {
         name: /Good food, ready when you collect/i,
       }),
     ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: /All-in-One Restaurant Ordering & POS/i,
+      }),
+    ).toBeInTheDocument();
     expect(screen.getByText(/Delivery vs Collection/i)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: /Frequently asked questions/i }),
     ).toBeInTheDocument();
   });
 
-  it("renders Partner With Us with restaurant POS, delivery partner, District Level Partner, and Expansion Desk details", () => {
-    const { container } = render(<PartnersPage />);
+  it("renders Partner With Us and dedicated District Level Partner (/district-level-partner) page", () => {
+    render(<PartnersPage />);
 
     expect(
       screen.getByRole("heading", {
@@ -105,13 +133,6 @@ describe("Reefill public pages & scope compliance", () => {
         name: /Good food brings people together/i,
       }),
     ).toBeInTheDocument();
-    expect(container.querySelector("#district-partner")).toBeInTheDocument();
-    expect(
-      screen.getByText(/Why Become a Reefill District Level Partner/i),
-    ).toBeInTheDocument();
-    expect(screen.getByText(/Your Role as a DLP/i)).toBeInTheDocument();
-    expect(screen.getByText(/What Reefill Provides/i)).toBeInTheDocument();
-    expect(screen.getByText(/Who We Are Looking For/i)).toBeInTheDocument();
     expect(
       screen.getByRole("link", {
         name: /Enquire about restaurant partnerships/i,
@@ -123,8 +144,22 @@ describe("Reefill public pages & scope compliance", () => {
       }),
     ).toHaveAttribute("href", "/contact?type=delivery");
     expect(
-      screen.getAllByRole("link", { name: /^District Level Partner$/i })[0],
+      screen.getByRole("link", { name: /Explore District Level Partner/i }),
+    ).toHaveAttribute("href", "/district-level-partner");
+
+    render(<DistrictLevelPartnerPage />);
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: /Why Become a Reefill District Level Partner/i,
+      }),
     ).toBeInTheDocument();
+    expect(screen.getAllByText(/Your Role as a DLP/i).length).toBe(2);
+    expect(screen.getByText(/What Reefill Provides/i)).toBeInTheDocument();
+    expect(screen.getByText(/Who Should Apply\?/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: /Open DLP Enquiry Channel/i }),
+    ).toHaveAttribute("href", "/contact?type=district");
   });
 
   it("renders Contact Us with verified office address, email, website, phones, and all six enquiry categories", () => {
@@ -164,7 +199,7 @@ describe("Reefill public pages & scope compliance", () => {
     expect(container.querySelector("form")).toBeNull();
   });
 
-  it("renders custom 404 page and Footer with verified office, email, website, and phone details", () => {
+  it("renders custom 404 page and Footer with verified office, 7-page links, email, website, and phone details", () => {
     render(
       <>
         <NotFound />
@@ -182,6 +217,13 @@ describe("Reefill public pages & scope compliance", () => {
       "href",
       "/",
     );
+    expect(screen.getByRole("link", { name: "Our Mission" })).toHaveAttribute(
+      "href",
+      "/mission",
+    );
+    expect(
+      screen.getByRole("link", { name: "District Level Partner" }),
+    ).toHaveAttribute("href", "/district-level-partner");
     expect(
       screen.getAllByText(/Dhanush Techno Systems/i).length,
     ).toBeGreaterThanOrEqual(1);
@@ -193,11 +235,13 @@ describe("Reefill public pages & scope compliance", () => {
     ).toHaveAttribute("href", "mailto:info@reefill.in");
   });
 
-  it("uses unique non-repeated preview images across all five pages", () => {
+  it("uses unique non-repeated preview images across all seven public routes", () => {
     const pages = [
       <AboutPage key="about" />,
+      <MissionPage key="mission" />,
       <ServicesPage key="services" />,
       <PartnersPage key="partners" />,
+      <DistrictLevelPartnerPage key="dlp" />,
       <ContactPage key="contact" />,
     ];
     const seenSrcs = new Set<string>();

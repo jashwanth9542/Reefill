@@ -1,4 +1,4 @@
-import { Bike, ShoppingBag } from "lucide-react";
+import { Bike, Cpu, ShoppingBag } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -8,24 +8,27 @@ export function ServicesIntro() {
     <section className="bg-cream py-12 md:py-16 lg:py-20">
       <Container>
         <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-6">
             <SectionHeading
               as="h1"
               eyebrow="Our services · Visakhapatnam & Anakapalli"
               heading="Food that fits your day."
-              description="Reefill connects you directly to favorite local restaurants at exact menu prices — zero inflated online markups — with convenient doorstep delivery and Reefill Self-Collect pickup across Android, iOS, and www.reefill.in."
+              description="Reefill connects customers directly with local restaurants at exact menu prices — zero inflated online markups — through Food Delivery, Self-Collect Pickup, and Integrated Restaurant POS across Android, iOS, and www.reefill.in."
             />
-            <div className="mt-7 flex flex-wrap gap-4">
+            <div className="mt-7 flex flex-wrap gap-3.5">
               <ActionLink href="#delivery" variant="gold">
                 Food Delivery
               </ActionLink>
               <ActionLink href="#collection" variant="outline">
-                Food Collection
+                Self-Collect
+              </ActionLink>
+              <ActionLink href="#restaurant-pos" variant="link">
+                Restaurant POS
               </ActionLink>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-5">
+          <div className="grid grid-cols-1 gap-4 min-[600px]:grid-cols-3 lg:col-span-6">
             <a
               href="#delivery"
               className="rounded-[4px] border border-deep-brown/12 bg-white p-5 hover:border-gold"
@@ -52,7 +55,22 @@ export function ServicesIntro() {
                 02 &middot; Counter
               </p>
               <p className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
-                Food Collection
+                Self-Collect
+              </p>
+            </a>
+
+            <a
+              href="#restaurant-pos"
+              className="rounded-[4px] border border-deep-brown/12 bg-white p-5 hover:border-gold"
+            >
+              <div className="flex h-9 w-9 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
+                <Cpu className="h-4 w-4" aria-hidden="true" />
+              </div>
+              <p className="mt-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                03 &middot; Kitchens
+              </p>
+              <p className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
+                Restaurant POS
               </p>
             </a>
           </div>

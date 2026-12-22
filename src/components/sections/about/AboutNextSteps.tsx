@@ -52,7 +52,7 @@ export function AboutNextSteps() {
             </p>
           </div>
           <div className="mt-5 shrink-0 lg:mt-0">
-            <ActionLink href="/partners#district-partner" variant="gold">
+            <ActionLink href="/district-level-partner" variant="gold">
               Expand With Us
             </ActionLink>
           </div>

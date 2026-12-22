@@ -81,7 +81,7 @@ export function PartnersCta() {
               </div>
               <div className="mt-5">
                 <ActionLink
-                  href="/contact?type=district"
+                  href="/district-level-partner"
                   variant="outline-light"
                   className="w-full"
                 >

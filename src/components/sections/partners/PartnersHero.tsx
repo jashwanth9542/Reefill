@@ -23,7 +23,7 @@ export function PartnersHero() {
               <ActionLink href="#delivery-partners" variant="outline">
                 For Delivery Partners
               </ActionLink>
-              <ActionLink href="#district-partner" variant="link">
+              <ActionLink href="/district-level-partner" variant="link">
                 District Level Partner
               </ActionLink>
             </div>

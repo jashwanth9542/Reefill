@@ -31,7 +31,7 @@ export function AboutIntro() {
             <ActionLink href="/partners" variant="outline">
               Partner With Us
             </ActionLink>
-            <ActionLink href="#our-mission" variant="link">
+            <ActionLink href="/mission" variant="link">
               Our Mission
             </ActionLink>
           </div>

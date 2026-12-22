@@ -1,4 +1,4 @@
-import { Bike, Store } from "lucide-react";
+import { Bike, Compass, Store } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -11,7 +11,7 @@ export function HomePartnershipTeaser() {
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
               <SectionHeading
-                eyebrow="Partnerships & Expansion"
+                eyebrow="Partnerships"
                 heading="Good food brings people together."
                 tone="light"
                 description="Built by M/s. Dhanush Techno Systems to protect local margins — uniting restaurants, local delivery riders, and District Level Partners around low-to-zero commission growth."
@@ -53,19 +53,45 @@ export function HomePartnershipTeaser() {
                     <Bike className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <p className="mt-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                    02 &middot; Riders &amp; Districts
+                    02 &middot; Riders
                   </p>
                   <h3 className="mt-1.5 font-editorial text-2xl font-semibold text-cream">
-                    Delivery &amp; District Partners
+                    Delivery partners
                   </h3>
                   <p className="mt-2.5 text-[15px] leading-[1.6] text-cream/85">
                     Join our Visakhapatnam &amp; Anakapalli delivery rider
-                    network or launch Reefill across your district as a District
-                    Level Partner (DLP).
+                    network coordinating reliable doorstep handoffs across local
+                    neighbourhoods.
                   </p>
                 </div>
               </article>
             </div>
+          </div>
+
+          {/* Block 08: Short "Expand With Us" callout introducing the dedicated DLP page */}
+          <div className="mt-8 flex flex-col justify-between gap-5 border-t border-cream/15 pt-7 sm:flex-row sm:items-center">
+            <div className="flex items-start gap-3.5">
+              <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-gold/35 bg-deep-brown-ink text-gold">
+                <Compass className="h-4 w-4" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
+                  District expansion &middot; DLP
+                </p>
+                <p className="mt-1 text-[15px] leading-[1.55] text-cream/90">
+                  Interested in introducing Reefill’s honest-price restaurant
+                  ecosystem to your district? Explore the District Level Partner
+                  opportunity.
+                </p>
+              </div>
+            </div>
+            <ActionLink
+              href="/district-level-partner"
+              variant="outline-light"
+              className="shrink-0"
+            >
+              Expand With Us
+            </ActionLink>
           </div>
         </div>
       </Container>
