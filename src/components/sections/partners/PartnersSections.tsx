@@ -65,7 +65,11 @@ export function PartnersSections() {
                 </p>
               </div>
               <div className="mt-8">
-                <ActionLink href="/contact?type=delivery" variant="brown">
+                <ActionLink
+                  href="/contact?type=delivery"
+                  variant="brown"
+                  className="w-full min-[460px]:w-auto"
+                >
                   Enquire about delivery partnerships
                 </ActionLink>
               </div>
@@ -123,11 +127,19 @@ export function PartnersSections() {
                 <p className="mt-3 max-w-[60ch] text-base leading-[1.65] text-warm-brown">
                   {APPROVED_DLP_PROGRAM.intro}
                 </p>
-                <div className="mt-6 flex flex-wrap gap-3.5">
-                  <ActionLink href="/district-level-partner" variant="gold">
+                <div className="mt-6 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:gap-3.5">
+                  <ActionLink
+                    href="/district-level-partner"
+                    variant="gold"
+                    className="w-full min-[460px]:w-auto"
+                  >
                     Explore District Level Partner
                   </ActionLink>
-                  <ActionLink href="/contact?type=district" variant="outline">
+                  <ActionLink
+                    href="/contact?type=district"
+                    variant="outline"
+                    className="w-full min-[460px]:w-auto"
+                  >
                     Enquire with Expansion Desk
                   </ActionLink>
                 </div>

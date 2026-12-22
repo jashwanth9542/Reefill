@@ -16,11 +16,19 @@ export function PartnersHero() {
               heading="Good food brings people together."
               description="Reefill partners with independent kitchens through low-to-zero commissions and integrated POS tech, coordinates local delivery riders across Visakhapatnam and Anakapalli, and empowers District Level Partners to expand fair food tech into new districts."
             />
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <ActionLink href="#restaurants" variant="gold">
+            <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+              <ActionLink
+                href="#restaurants"
+                variant="gold"
+                className="w-full min-[460px]:w-auto"
+              >
                 For Restaurant Partners
               </ActionLink>
-              <ActionLink href="#delivery-partners" variant="outline">
+              <ActionLink
+                href="#delivery-partners"
+                variant="outline"
+                className="w-full min-[460px]:w-auto"
+              >
                 For Delivery Partners
               </ActionLink>
               <ActionLink href="/district-level-partner" variant="link">

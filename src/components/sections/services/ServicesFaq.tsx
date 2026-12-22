@@ -30,8 +30,12 @@ export function ServicesFaq() {
                 Reach out to us for customer assistance, service questions, or
                 partnership enquiries.
               </p>
-              <div className="mt-5 flex flex-wrap items-center gap-4">
-                <ActionLink href="/contact" variant="brown">
+              <div className="mt-5 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-4">
+                <ActionLink
+                  href="/contact"
+                  variant="brown"
+                  className="w-full min-[460px]:w-auto"
+                >
                   Contact Us
                 </ActionLink>
                 {VERIFIED_CONTACT.contactNumbers[0] && (

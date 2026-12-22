@@ -19,11 +19,19 @@ export function DlpView() {
               heading={APPROVED_DLP_PROGRAM.heading}
               description={APPROVED_DLP_PROGRAM.intro}
             />
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <ActionLink href="#apply-dlp" variant="gold">
+            <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+              <ActionLink
+                href="#apply-dlp"
+                variant="gold"
+                className="w-full min-[460px]:w-auto"
+              >
                 Apply to Become a District Level Partner
               </ActionLink>
-              <ActionLink href="#dlp-role" variant="outline">
+              <ActionLink
+                href="#dlp-role"
+                variant="outline"
+                className="w-full min-[460px]:w-auto"
+              >
                 Your Role as a DLP
               </ActionLink>
               <ActionLink href="/partners" variant="link">

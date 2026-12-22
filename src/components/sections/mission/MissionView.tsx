@@ -19,11 +19,19 @@ export function MissionView() {
               heading={APPROVED_MISSION.headline}
               description={APPROVED_MISSION.subheadline}
             />
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <ActionLink href="/partners" variant="gold">
+            <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+              <ActionLink
+                href="/partners"
+                variant="gold"
+                className="w-full min-[460px]:w-auto"
+              >
                 Partner With Us
               </ActionLink>
-              <ActionLink href="/about" variant="outline">
+              <ActionLink
+                href="/about"
+                variant="outline"
+                className="w-full min-[460px]:w-auto"
+              >
                 Read About Us
               </ActionLink>
             </div>
@@ -123,11 +131,19 @@ export function MissionView() {
                 and delivery partnerships.
               </p>
             </div>
-            <div className="mt-6 flex flex-wrap gap-3.5 lg:mt-0 lg:shrink-0">
-              <ActionLink href="/district-level-partner" variant="gold">
+            <div className="mt-6 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:gap-3.5 lg:mt-0 lg:shrink-0">
+              <ActionLink
+                href="/district-level-partner"
+                variant="gold"
+                className="w-full min-[460px]:w-auto"
+              >
                 Expand With Us
               </ActionLink>
-              <ActionLink href="/partners" variant="outline-light">
+              <ActionLink
+                href="/partners"
+                variant="outline-light"
+                className="w-full min-[460px]:w-auto"
+              >
                 Partner With Us
               </ActionLink>
             </div>

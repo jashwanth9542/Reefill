@@ -45,11 +45,19 @@ export function AboutPurpose() {
                 ))}
               </dl>
 
-              <div className="mt-7 flex flex-wrap items-center gap-4">
-                <ActionLink href="/mission" variant="brown">
+              <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-4">
+                <ActionLink
+                  href="/mission"
+                  variant="brown"
+                  className="w-full min-[460px]:w-auto"
+                >
                   Read Our Full Mission
                 </ActionLink>
-                <ActionLink href="/partners" variant="outline">
+                <ActionLink
+                  href="/partners"
+                  variant="outline"
+                  className="w-full min-[460px]:w-auto"
+                >
                   Partner With Us
                 </ActionLink>
               </div>

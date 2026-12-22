@@ -41,11 +41,19 @@ export function ServicesPosAndRewards() {
                 heading="All-in-One Restaurant Ordering & POS."
                 description="Beyond customer ordering, Reefill provides integrated Point of Sale (POS) technology so independent local kitchens can manage digital orders and grow independently."
               />
-              <div className="mt-7 flex flex-wrap gap-3.5">
-                <ActionLink href="/contact?type=restaurant" variant="brown">
+              <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:gap-3.5">
+                <ActionLink
+                  href="/contact?type=restaurant"
+                  variant="brown"
+                  className="w-full min-[460px]:w-auto"
+                >
                   Enquire about Restaurant POS
                 </ActionLink>
-                <ActionLink href="/partners#restaurants" variant="outline">
+                <ActionLink
+                  href="/partners#restaurants"
+                  variant="outline"
+                  className="w-full min-[460px]:w-auto"
+                >
                   Partner as a Restaurant
                 </ActionLink>
               </div>

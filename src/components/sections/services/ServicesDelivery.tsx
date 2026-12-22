@@ -27,10 +27,10 @@ export function ServicesDelivery() {
       </div>
 
       {/* Editorial content panel below photo */}
-      <div className="flex flex-1 flex-col justify-between p-7 sm:p-9">
+      <div className="flex flex-1 flex-col justify-between p-5 min-[375px]:p-6 sm:p-9">
         <div>
           <div className="flex items-center justify-between gap-4">
-            <p className="text-[12.5px] font-semibold uppercase tracking-[0.09em] text-warm-brown">
+            <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
               01 &middot; Food Delivery
             </p>
             <span className="inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
@@ -38,7 +38,7 @@ export function ServicesDelivery() {
             </span>
           </div>
 
-          <h2 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.16] tracking-[-0.01em] text-deep-brown sm:text-[32px]">
+          <h2 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.16] tracking-[-0.01em] text-deep-brown min-[375px]:text-[28px] sm:text-[32px]">
             Your favourite local food,{" "}
             <em className="font-normal italic">delivered.</em>
           </h2>

@@ -184,12 +184,12 @@ export function ContactDirectory() {
                 Prefer to call our Visakhapatnam office directly?
               </h3>
             </div>
-            <div className="mt-5 flex flex-wrap gap-3 lg:mt-0 lg:shrink-0">
+            <div className="mt-5 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap lg:mt-0 lg:shrink-0">
               {VERIFIED_CONTACT.contactNumbers.map((num) => (
                 <a
                   key={num}
                   href={`tel:${num.replace(/\s+/g, "")}`}
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[4px] border border-gold/50 bg-deep-brown-ink/60 px-4 py-2 text-[15px] font-semibold tabular-nums text-cream hover:border-gold hover:bg-gold hover:text-deep-brown-ink"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[4px] border border-gold/50 bg-deep-brown-ink/60 px-4 py-2 text-[15px] font-semibold tabular-nums text-cream hover:border-gold hover:bg-gold hover:text-deep-brown-ink min-[460px]:justify-start"
                 >
                   <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>{num}</span>

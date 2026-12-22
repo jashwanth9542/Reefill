@@ -43,27 +43,35 @@ export function HomeHero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[center_28%]"
+            className="object-cover object-[78%_20%]"
           />
         </div>
-        <Container className="py-7 min-[600px]:py-10">
-          <p className="inline-block border-l-2 border-gold pl-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-gold">
+        <Container className="py-8 min-[600px]:py-10">
+          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
             Food &middot; People &middot; Local Kitchens
           </p>
-          <h1 className="mt-3 font-editorial text-[34px] font-semibold leading-[1.12] tracking-[-0.015em] text-cream min-[600px]:text-[42px] md:text-[46px]">
+          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.14] tracking-[-0.015em] text-cream min-[375px]:text-[36px] min-[600px]:text-[42px] md:text-[46px]">
             Connecting local food to your{" "}
             <em className="font-normal italic text-gold">everyday</em> life.
           </h1>
-          <p className="mt-3 max-w-[48ch] text-[15.5px] leading-[1.58] text-cream/90 min-[600px]:text-[16.5px]">
+          <p className="mt-4 max-w-[48ch] text-base leading-[1.65] text-cream/90 min-[600px]:text-[17px]">
             Built by M/s. Dhanush Techno Systems for Visakhapatnam and
             Anakapalli — bringing you exact menu prices, honest food delivery,
             and Self-Collect pickup with zero hidden markups.
           </p>
-          <div className="mt-6 flex flex-wrap items-center gap-3">
-            <ActionLink href="/about" variant="gold">
+          <div className="mt-6 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+            <ActionLink
+              href="/about"
+              variant="gold"
+              className="w-full min-[460px]:w-auto"
+            >
               Discover Our Story
             </ActionLink>
-            <ActionLink href="/services" variant="outline-light">
+            <ActionLink
+              href="/services"
+              variant="outline-light"
+              className="w-full min-[460px]:w-auto"
+            >
               Explore Services
             </ActionLink>
           </div>
@@ -75,7 +83,7 @@ export function HomeHero() {
         <Container className="py-10 xl:py-12">
           <div className="grid grid-cols-12 items-center gap-10 xl:gap-12">
             <div className="col-span-5 py-4">
-              <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.1em] text-gold">
+              <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-gold">
                 Food &middot; People &middot; Local Kitchens
               </p>
               <h1 className="mt-4 font-editorial text-[46px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream xl:text-[54px]">
@@ -105,7 +113,7 @@ export function HomeHero() {
                   fill
                   priority
                   sizes="(min-width: 1280px) 740px, 58vw"
-                  className="object-cover object-[center_28%]"
+                  className="object-cover object-[68%_20%]"
                 />
               </div>
             </div>

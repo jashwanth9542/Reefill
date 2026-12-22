@@ -16,9 +16,9 @@ export function ServicesCollection() {
         <div className="h-[3px] w-full bg-deep-brown" aria-hidden="true" />
 
         {/* Typography-first editorial header & overview */}
-        <div className="p-7 pb-6 sm:p-9 sm:pb-6">
+        <div className="p-5 pb-6 min-[375px]:p-6 min-[375px]:pb-6 sm:p-9 sm:pb-6">
           <div className="flex items-center justify-between gap-4">
-            <p className="text-[12.5px] font-semibold uppercase tracking-[0.09em] text-warm-brown">
+            <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
               02 &middot; Food Collection
             </p>
             <span className="inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
@@ -26,7 +26,7 @@ export function ServicesCollection() {
             </span>
           </div>
 
-          <h2 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.16] tracking-[-0.01em] text-deep-brown sm:text-[32px]">
+          <h2 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.16] tracking-[-0.01em] text-deep-brown min-[375px]:text-[28px] sm:text-[32px]">
             Good food, ready{" "}
             <em className="font-normal italic">when you collect.</em>
           </h2>
@@ -68,7 +68,7 @@ export function ServicesCollection() {
       </div>
 
       {/* Distinct inset framed photograph & bottom anchor link */}
-      <div className="px-6 pb-7 sm:px-8 sm:pb-9">
+      <div className="px-5 pb-6 min-[375px]:px-6 min-[375px]:pb-7 sm:px-8 sm:pb-9">
         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[4px] bg-deep-brown/10 ring-1 ring-deep-brown/15">
           <Image
             src={image.src}

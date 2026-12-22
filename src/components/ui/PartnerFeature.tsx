@@ -61,7 +61,11 @@ export function PartnerFeature({
         </dl>
 
         <div className="mt-8">
-          <ActionLink href={ctaHref} variant="brown">
+          <ActionLink
+            href={ctaHref}
+            variant="brown"
+            className="w-full min-[460px]:w-auto"
+          >
             {ctaLabel}
           </ActionLink>
         </div>

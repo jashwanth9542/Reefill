@@ -15,12 +15,12 @@ export interface ReefillImageAsset {
 
 export const PREVIEW_IMAGES = {
   heroHandoff: {
-    src: "/images/editorial/hero-handoff.jpg",
-    alt: "An Indian restaurant staff member in a charcoal apron handing a sealed brown paper takeaway bag to a smiling delivery partner beside a scooter on a sunlit veranda.",
+    src: "/images/editorial/hero-doorway-v2.jpg",
+    alt: "A smiling Indian hospitality professional in a dark charcoal shirt and slate apron handing a freshly packed brown paper takeaway order to a delivery partner at a fluted teak and brass restaurant doorway.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
-    category: "Home Hero — Restaurant-to-rider veranda handoff",
+    category: "Home Hero — Restaurant doorway order handover",
   },
   customersTable: {
     src: "/images/editorial/customers-table.jpg",

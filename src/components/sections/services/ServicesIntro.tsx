@@ -15,11 +15,19 @@ export function ServicesIntro() {
               heading="Food that fits your day."
               description="Reefill connects customers directly with local restaurants at exact menu prices — zero inflated online markups — through Food Delivery, Self-Collect Pickup, and Integrated Restaurant POS across Android, iOS, and www.reefill.in."
             />
-            <div className="mt-7 flex flex-wrap gap-3.5">
-              <ActionLink href="#delivery" variant="gold">
+            <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+              <ActionLink
+                href="#delivery"
+                variant="gold"
+                className="w-full min-[460px]:w-auto"
+              >
                 Food Delivery
               </ActionLink>
-              <ActionLink href="#collection" variant="outline">
+              <ActionLink
+                href="#collection"
+                variant="outline"
+                className="w-full min-[460px]:w-auto"
+              >
                 Self-Collect
               </ActionLink>
               <ActionLink href="#restaurant-pos" variant="link">

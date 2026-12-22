@@ -51,8 +51,12 @@ export function AboutNextSteps() {
               ecosystem?
             </p>
           </div>
-          <div className="mt-5 shrink-0 lg:mt-0">
-            <ActionLink href="/district-level-partner" variant="gold">
+          <div className="mt-6 shrink-0 lg:mt-0">
+            <ActionLink
+              href="/district-level-partner"
+              variant="gold"
+              className="w-full min-[460px]:w-auto"
+            >
               Expand With Us
             </ActionLink>
           </div>

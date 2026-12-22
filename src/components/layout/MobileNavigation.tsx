@@ -53,7 +53,7 @@ export function MobileNavigation() {
         <nav
           id={menuId}
           aria-label="Mobile navigation"
-          className="absolute inset-x-0 top-full z-40 border-b border-deep-brown/15 bg-cream px-4 pb-6 pt-3 shadow-sm sm:px-6"
+          className="absolute inset-x-0 top-full z-40 border-b border-deep-brown/15 bg-cream px-4 pb-6 pt-3 shadow-sm min-[360px]:px-5 sm:px-6"
         >
           <ul className="flex flex-col divide-y divide-deep-brown/10">
             {PRIMARY_NAV_ITEMS.map((item, index) => {
@@ -70,7 +70,7 @@ export function MobileNavigation() {
                     href={item.href}
                     aria-current={isActive ? "page" : undefined}
                     onClick={() => setIsOpen(false)}
-                    className={`flex min-h-[48px] items-center justify-between py-2 text-base ${
+                    className={`flex min-h-[48px] items-center justify-between py-2.5 text-base ${
                       isActive
                         ? "font-semibold text-deep-brown underline decoration-gold decoration-2 underline-offset-4"
                         : "font-medium text-warm-brown hover:text-deep-brown"

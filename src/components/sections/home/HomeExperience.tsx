@@ -61,12 +61,12 @@ const EXPERIENCE_LINKS = [
 
 export function HomeExperience() {
   return (
-    <section className="bg-cream py-14 md:py-20 lg:py-24">
+    <section className="bg-cream py-12 min-[375px]:py-14 md:py-20 lg:py-24">
       <Container>
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-          {/* Documentary triptych: 6 columns */}
-          <div className="grid grid-cols-2 gap-3.5 sm:gap-4 lg:col-span-6">
-            <div className="col-span-2">
+          {/* Documentary triptych: full-width stack on phones, 2-col sub-grid >=480px */}
+          <div className="grid grid-cols-1 gap-4 min-[480px]:grid-cols-2 lg:col-span-6">
+            <div className="min-[480px]:col-span-2">
               <EditorialImage
                 image={PREVIEW_IMAGES.customersTable}
                 aspectClass="aspect-[16/10]"
@@ -78,19 +78,20 @@ export function HomeExperience() {
                 image={PREVIEW_IMAGES.kitchenPlating}
                 aspectClass="aspect-[4/3]"
                 objectPosition="object-[center_20%]"
-                sizes="(min-width: 1280px) 270px, (min-width: 1024px) 210px, 50vw"
+                sizes="(min-width: 1280px) 270px, (min-width: 1024px) 210px, (min-width: 480px) 50vw, 100vw"
               />
             </div>
             <div>
               <EditorialImage
                 image={PREVIEW_IMAGES.riderStreet}
                 aspectClass="aspect-[4/3]"
-                sizes="(min-width: 1280px) 270px, (min-width: 1024px) 210px, 50vw"
+                objectPosition="object-[center_20%]"
+                sizes="(min-width: 1280px) 270px, (min-width: 1024px) 210px, (min-width: 480px) 50vw, 100vw"
               />
             </div>
           </div>
 
-          {/* Editorial company introduction + Why Reefill (4 restrained points) */}
+          {/* Editorial company introduction + Why Reefill */}
           <div className="lg:col-span-6">
             <SectionHeading
               eyebrow="Why Reefill · Visakhapatnam & Anakapalli"
@@ -111,16 +112,16 @@ export function HomeExperience() {
                 return (
                   <li
                     key={item.title}
-                    className="flex items-start gap-3.5 py-4"
+                    className="flex items-start gap-4 py-4.5"
                   >
-                    <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
+                    <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
                       <Icon className="h-4 w-4" aria-hidden="true" />
                     </span>
                     <div className="min-w-0 flex-1">
-                      <h3 className="font-editorial text-[18px] font-semibold leading-snug text-deep-brown sm:text-[19px]">
+                      <h3 className="font-editorial text-[20px] font-semibold leading-snug text-deep-brown">
                         {item.title}
                       </h3>
-                      <p className="mt-1 text-[14.5px] leading-[1.55] text-warm-brown">
+                      <p className="mt-1.5 text-[15.5px] leading-[1.6] text-warm-brown">
                         {item.description}
                       </p>
                     </div>
@@ -129,23 +130,27 @@ export function HomeExperience() {
               })}
             </ul>
 
-            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
-              <ActionLink href="/about" variant="outline">
-                About Us
-              </ActionLink>
-              <ActionLink href="/mission" variant="link">
-                Our Mission
-              </ActionLink>
-              {EXPERIENCE_LINKS.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="inline-flex min-h-[44px] items-center gap-1.5 text-[14px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
-                >
-                  <span>{item.title}</span>
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </Link>
-              ))}
+            <div className="mt-7 flex flex-col gap-3 min-[460px]:flex-row min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-x-6 min-[460px]:gap-y-2">
+              <div className="grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:items-center min-[460px]:gap-5">
+                <ActionLink href="/about" variant="outline">
+                  About Us
+                </ActionLink>
+                <ActionLink href="/mission" variant="link">
+                  Our Mission
+                </ActionLink>
+              </div>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+                {EXPERIENCE_LINKS.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="inline-flex min-h-[44px] items-center gap-1.5 text-[14.5px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
+                  >
+                    <span>{item.title}</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
         </div>

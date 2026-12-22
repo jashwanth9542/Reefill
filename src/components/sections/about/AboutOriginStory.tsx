@@ -26,7 +26,7 @@ export function AboutOriginStory() {
           </div>
 
           <div className="lg:col-span-7">
-            <div className="max-w-[62ch] space-y-5 border-l-2 border-gold pl-6 text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+            <div className="max-w-[62ch] space-y-5 border-l-2 border-gold pl-4 text-base leading-[1.7] text-warm-brown min-[375px]:pl-5 sm:pl-6 sm:text-[17px]">
               {approved?.paragraphs.map((paragraph, idx) => (
                 <p key={idx}>{paragraph}</p>
               ))}
