@@ -16,10 +16,11 @@ This project implements **Design Concept 02: Local Stories** across a **7-page i
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/editorial/hero-handover-v3.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
-| `/images/editorial/customers-table.jpg` | Home Experience | Provisional concept image | Replace with approved customer dining photograph. |
-| `/images/editorial/kitchen-plating.jpg` | Home Experience | Provisional concept image | Replace with approved kitchen preparation photograph. |
-| `/images/editorial/rider-street.jpg` | Home Experience | Provisional concept image | Replace with approved delivery partner photograph. |
+| `/images/editorial/hero-editorial-v4.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
+| `/images/editorial/what-is-reefill-dining.jpg` | Home What Is Reefill | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant interior photograph. |
+| `/images/editorial/customers-table.jpg` | Home Who We Connect | Provisional concept image | Replace with approved customer dining photograph. |
+| `/images/editorial/kitchen-plating.jpg` | Home Who We Connect | Provisional concept image | Replace with approved kitchen preparation photograph. |
+| `/images/editorial/rider-street.jpg` | Home Who We Connect | Provisional concept image | Replace with approved delivery partner photograph. |
 | `/images/editorial/delivery-doorstep.jpg` | Home Services | Provisional concept image | Replace with approved doorstep handoff photograph. |
 | `/images/editorial/collection-counter.jpg` | Home Services | Provisional concept image | Replace with approved counter collection photograph. |
 | `/images/editorial/restaurant-interior.jpg` | About Intro | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant photograph. |

@@ -11,21 +11,21 @@ import {
 } from "@/lib/content";
 import { PREVIEW_IMAGES } from "@/lib/images";
 
-const HOME_SERVICES = [
+const HOW_REEFILL_WORKS = [
   {
-    eyebrow: "Doorstep delivery · Honest menu prices",
+    eyebrow: "01 · Food Delivery",
     title: "Food Delivery",
     description:
-      "Pay the restaurant’s printed dine-in menu price with zero hidden markups. Reefill coordinates direct doorstep delivery from participating Visakhapatnam & Anakapalli kitchens.",
+      "Arrange dishes at exact restaurant menu prices in the Reefill app. Kitchens prepare your order fresh, pass it to a local delivery partner, and bring it to your door across Visakhapatnam and Anakapalli.",
     image: PREVIEW_IMAGES.deliveryDoorstep,
     ctaLabel: "Explore Food Delivery",
     href: "/services#delivery",
   },
   {
-    eyebrow: "Self-Collect pickup · Counter ready",
+    eyebrow: "02 · Self-Collect Pickup",
     title: "Food Collection",
     description:
-      "Skip the wait and save even more on your way home. Place your order via Android, iOS, or www.reefill.in and pick it up fresh straight from the counter.",
+      "Browse nearby restaurants via Android, iOS, or www.reefill.in, place your request in advance, and collect your freshly prepared food order directly at the restaurant counter without inflated pricing.",
     image: PREVIEW_IMAGES.collectionCounter,
     ctaLabel: "Explore Food Collection",
     href: "/services#collection",
@@ -38,9 +38,9 @@ export function HomeServicesOverview() {
       <Container>
         <div className="flex flex-col justify-between gap-5 border-b border-hairline pb-7 md:flex-row md:items-end md:gap-6 md:pb-8">
           <SectionHeading
-            eyebrow="Our services"
-            heading="Delivery and Self-Collect, built around honest pricing."
-            description="Access local kitchens at exact menu prices on Google Play Store (Android), iOS, and www.reefill.in."
+            eyebrow="How Reefill works"
+            heading="Two ways to enjoy local food at printed menu prices."
+            description="Delivery and Self-Collect work side-by-side in the existing Reefill application with zero hidden online menu markups."
           />
           <ActionLink href="/services" variant="link" className="shrink-0">
             Compare services
@@ -48,7 +48,7 @@ export function HomeServicesOverview() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-12 min-[600px]:grid-cols-2 min-[600px]:gap-8 lg:gap-10">
-          {HOME_SERVICES.map((service) => (
+          {HOW_REEFILL_WORKS.map((service) => (
             <article
               key={service.title}
               className="flex flex-col justify-between min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream-soft min-[600px]:p-6 sm:p-7"
@@ -83,13 +83,13 @@ export function HomeServicesOverview() {
           ))}
         </div>
 
-        {/* Compact Rewards & Integrated Kitchen POS blocks */}
+        {/* Integrated Restaurant POS & Customer Rewards summary */}
         <div className="mt-14 grid grid-cols-1 gap-10 border-t border-hairline pt-12 min-[600px]:mt-12 min-[600px]:border-t-0 min-[600px]:pt-0 lg:grid-cols-12 lg:gap-8">
           <div className="min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-7 lg:col-span-7">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                 <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
-                <span>Customer Rewards</span>
+                <span>Customer Rewards (In-App)</span>
               </p>
               <Link
                 href="/services#rewards"
@@ -120,15 +120,15 @@ export function HomeServicesOverview() {
             <div>
               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                 <Cpu className="h-4 w-4 text-gold" aria-hidden="true" />
-                <span>All-in-One Restaurant Tech</span>
+                <span>Restaurant Technology</span>
               </p>
               <h3 className="mt-2.5 font-editorial text-[22px] font-semibold text-deep-brown sm:text-xl">
                 Integrated Online Ordering &amp; POS
               </h3>
               <p className="mt-3 text-base leading-[1.65] text-warm-brown sm:text-[14.5px]">
-                We equip local food businesses with seamless online ordering and
-                integrated Point of Sale (POS) management so kitchens grow
-                independently.
+                Reefill equips participating kitchens with seamless online
+                ordering and integrated Point of Sale (POS) management so food
+                businesses grow independently.
               </p>
             </div>
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-hairline pt-4">
@@ -150,9 +150,8 @@ export function HomeServicesOverview() {
           </div>
         </div>
 
-        {/* Calm verified platform strip */}
         <p className="mt-8 text-[15px] leading-[1.65] text-warm-brown sm:mt-6 sm:text-[14px]">
-          Order via{" "}
+          Accessed via{" "}
           <a
             href={VERIFIED_CONTACT.websiteUrl}
             target="_blank"
@@ -161,8 +160,8 @@ export function HomeServicesOverview() {
           >
             {VERIFIED_CONTACT.websiteLabel}
           </a>{" "}
-          on {VERIFIED_APP_LINKS.platformsLabel}. In-app offer eligibility and
-          terms apply.
+          on {VERIFIED_APP_LINKS.platformsLabel}. In-app offer terms and
+          eligibility apply.
         </p>
       </Container>
     </section>

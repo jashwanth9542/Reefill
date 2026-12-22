@@ -15,12 +15,20 @@ export interface ReefillImageAsset {
 
 export const PREVIEW_IMAGES = {
   heroHandoff: {
-    src: "/images/editorial/hero-handover-v3.jpg",
-    alt: "A smiling Indian restaurant hospitality worker in a charcoal apron handing a freshly packed brown takeaway parcel through a glass-and-timber doorway to a cheerful delivery partner in a helmet.",
+    src: "/images/editorial/hero-editorial-v4.jpg",
+    alt: "An Indian restaurant staff member in a cream linen shirt and charcoal apron handing a neatly packed brown takeaway parcel through a timber-framed doorway to a helmeted delivery rider.",
     width: 1408,
     height: 768,
     isTemporaryPreview: true,
     category: "Home Hero — Restaurant doorway delivery handover",
+  },
+  whatIsReefillDining: {
+    src: "/images/editorial/what-is-reefill-dining.jpg",
+    alt: "A serene modern Indian dining room with limewash arches, teak tables, rattan chairs, potted olive tree, and chefs working in the open kitchen pass.",
+    width: 1408,
+    height: 768,
+    isTemporaryPreview: true,
+    category: "Home What Is Reefill — Boutique restaurant & kitchen pass",
   },
   customersTable: {
     src: "/images/editorial/customers-table.jpg",
@@ -28,7 +36,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Experience — Customers dining",
+    category: "Home Who We Connect — Customers dining",
   },
   kitchenPlating: {
     src: "/images/editorial/kitchen-plating.jpg",
@@ -36,7 +44,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Experience — Chef kitchen plating",
+    category: "Home Who We Connect — Restaurant partner kitchen plating",
   },
   riderStreet: {
     src: "/images/editorial/rider-street.jpg",
@@ -44,7 +52,7 @@ export const PREVIEW_IMAGES = {
     width: 1200,
     height: 900,
     isTemporaryPreview: true,
-    category: "Home Experience — Street delivery partner",
+    category: "Home Who We Connect — Street delivery partner",
   },
   deliveryDoorstep: {
     src: "/images/editorial/delivery-doorstep.jpg",

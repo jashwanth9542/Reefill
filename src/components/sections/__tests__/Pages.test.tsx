@@ -31,6 +31,24 @@ describe("Reefill public pages & scope compliance", () => {
     expect(storyLinks[0]).toHaveAttribute("href", "/about");
 
     expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: /More than delivery. A local food network/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: /Three distinct communities around one local table/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: /Continue exploring Reefill/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
       screen.getByRole("link", { name: /Explore Food Delivery/i }),
     ).toHaveAttribute("href", "/services#delivery");
     expect(
@@ -253,7 +271,7 @@ describe("Reefill public pages & scope compliance", () => {
     homeRender.container.querySelectorAll("img").forEach((img) => {
       const src = img.getAttribute("src") ?? "";
       if (!src.includes("/images/editorial/")) return;
-      if (src.includes("hero-handover-v3.jpg")) {
+      if (src.includes("hero-editorial-v4.jpg")) {
         homeHeroSrcs.add(src);
       } else {
         homeOtherSrcs.push(src);
@@ -275,6 +293,6 @@ describe("Reefill public pages & scope compliance", () => {
       });
     }
 
-    expect(seenSrcs.size).toBe(13);
+    expect(seenSrcs.size).toBe(14);
   });
 });
