@@ -7,7 +7,6 @@
 
 export interface VerifiedAppLinks {
   websiteUrl: string;
-  platformsLabel: string;
   appleAppStoreUrl: string | null;
   googlePlayStoreUrl: string | null;
   appScreenshotPath: string | null;
@@ -18,12 +17,6 @@ export interface VerifiedContactChannels {
   serviceRegion: string;
   officeAddress: string[];
   contactNumbers: string[];
-  generalEmail: string;
-  customerAssistanceEmail: string;
-  restaurantPartnershipsEmail: string;
-  deliveryPartnershipsEmail: string;
-  businessCollaborationEmail: string;
-  expansionEmail: string;
   supportHours: string | null;
   /** Only enable when client confirms receiving owner, spam protection, and privacy notice. */
   enquiryFormEndpoint: string | null;
@@ -53,7 +46,6 @@ export const CLIENT_BRAND_ASSETS = {
 
 export const VERIFIED_APP_LINKS: VerifiedAppLinks = {
   websiteUrl: "https://www.reefill.in",
-  platformsLabel: "Google Play Store (Android) & iOS",
   appleAppStoreUrl: null,
   googlePlayStoreUrl: null,
   appScreenshotPath: null,
@@ -69,12 +61,6 @@ export const VERIFIED_CONTACT: VerifiedContactChannels = {
     "Visakhapatnam - 530022",
   ],
   contactNumbers: ["+91 9515080666", "9701477447", "9640171819"],
-  generalEmail: "info@reefill.in",
-  customerAssistanceEmail: "info@reefill.in",
-  restaurantPartnershipsEmail: "info@reefill.in",
-  deliveryPartnershipsEmail: "info@reefill.in",
-  businessCollaborationEmail: "info@reefill.in",
-  expansionEmail: "info@reefill.in",
   supportHours: null,
   enquiryFormEndpoint: null,
 };
@@ -174,7 +160,7 @@ export const APPROVED_DLP_PROGRAM = {
     {
       title: "Complete Tech Ready",
       description:
-        "Android app, iOS app, online ordering, Self-Collect pickup, and integrated restaurant POS—all built and maintained by our core team.",
+        "Mobile app, online ordering, Self-Collect pickup, and integrated restaurant POS—all built and maintained by our core team.",
     },
     {
       title: "Built-in Growth Offers",
@@ -284,7 +270,7 @@ export interface EnquiryCategory {
   title: string;
   description: string;
   audienceLabel: string;
-  verifiedEmail: string;
+  verifiedPhone: string;
 }
 
 export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
@@ -294,15 +280,15 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     description:
       "Questions about Reefill across Visakhapatnam and Anakapalli, brand information, or community requests.",
     audienceLabel: "Brand & general",
-    verifiedEmail: VERIFIED_CONTACT.generalEmail,
+    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
   {
     id: "customer",
     title: "Customer assistance",
     description:
-      "Help with Reefill food ordering, Self-Collect pickup, loyalty rewards, wallet credits, or orders on Google Play Store (Android) and iOS.",
-    audienceLabel: "App & web users",
-    verifiedEmail: VERIFIED_CONTACT.customerAssistanceEmail,
+      "Help with Reefill food ordering, Self-Collect pickup, loyalty rewards, wallet credits, or your active orders.",
+    audienceLabel: "App users",
+    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
   {
     id: "restaurant",
@@ -310,7 +296,7 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     description:
       "For local hotels, restaurants, cafes, and cloud kitchens interested in low-to-zero commission partnerships (including our 0% commission campaign) and integrated POS.",
     audienceLabel: "Kitchens & hoteliers",
-    verifiedEmail: VERIFIED_CONTACT.restaurantPartnershipsEmail,
+    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
   {
     id: "delivery",
@@ -318,7 +304,7 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     description:
       "For prospective delivery partners looking to join Reefill’s local delivery network across Visakhapatnam and Anakapalli.",
     audienceLabel: "Riders & drivers",
-    verifiedEmail: VERIFIED_CONTACT.deliveryPartnershipsEmail,
+    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
   {
     id: "district",
@@ -326,7 +312,7 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     description:
       "Connect with the Reefill Expansion Desk (M/s. Dhanush Techno Systems) to lead merchant onboarding, hyperlocal promotion, and district operations.",
     audienceLabel: "DLP Expansion Desk",
-    verifiedEmail: VERIFIED_CONTACT.expansionEmail,
+    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
   {
     id: "business",
@@ -334,7 +320,7 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     description:
       "Commercial discussions, local initiatives, and strategic collaborations with M/s. Dhanush Techno Systems.",
     audienceLabel: "Organisations",
-    verifiedEmail: VERIFIED_CONTACT.businessCollaborationEmail,
+    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
 ];
 
@@ -350,7 +336,7 @@ export const CONFIRMED_SERVICE_FAQS: ServiceFaqItem[] = [
     category: "App availability",
     question: "Where can I access Reefill and which areas are served?",
     answer:
-      "Reefill is available on Google Play Store (Android) and iOS, currently serving Visakhapatnam and Anakapalli, Andhra Pradesh, India.",
+      "Reefill is available through the Reefill mobile application, currently serving Visakhapatnam and Anakapalli, Andhra Pradesh, India.",
   },
   {
     category: "Delivery",
@@ -375,6 +361,6 @@ export const CONFIRMED_SERVICE_FAQS: ServiceFaqItem[] = [
     question:
       "How can restaurants, riders, or District Level Partners connect with Reefill?",
     answer:
-      "Reach M/s. Dhanush Techno Systems directly via email at info@reefill.in, call +91 9515080666, or visit our Partner With Us and Contact Us pages.",
+      "Reach M/s. Dhanush Techno Systems directly by phone at +91 9515080666, or visit our Partner With Us and Contact Us pages.",
   },
 ];

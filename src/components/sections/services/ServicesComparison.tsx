@@ -16,7 +16,7 @@ const COMPARISON_OPTIONS = [
       {
         label: "How you access it",
         value:
-          "Order directly via Google Play Store (Android) or iOS across Visakhapatnam & Anakapalli.",
+          "Order directly in the Reefill mobile app across Visakhapatnam & Anakapalli.",
       },
       {
         label: "Everyday rewards",
@@ -38,7 +38,7 @@ const COMPARISON_OPTIONS = [
       {
         label: "How you access it",
         value:
-          "Place your order ahead via Google Play Store (Android) or iOS and collect straight from the counter.",
+          "Place your order ahead in the Reefill app and collect straight from the counter.",
       },
       {
         label: "All-in-one restaurant tech",

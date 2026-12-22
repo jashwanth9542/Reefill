@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, Smartphone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { VERIFIED_APP_LINKS } from "@/lib/content";
 
 const DISCOVER_LINKS = [
   {
@@ -33,7 +32,7 @@ const DISCOVER_LINKS = [
     index: "04",
     title: "Contact Information",
     description:
-      "Reach M/s. Dhanush Techno Systems at info@reefill.in, call +91 9515080666, or view our Visakhapatnam address.",
+      "Reach M/s. Dhanush Techno Systems at +91 9515080666 or view our Visakhapatnam headquarters address.",
     href: "/contact",
     cta: "Contact Us",
   },
@@ -43,22 +42,12 @@ export function HomeDiscoverMore() {
   return (
     <section className="border-t border-hairline bg-cream py-16 md:py-20 lg:py-24">
       <Container>
-        <div className="flex flex-col justify-between gap-6 border-b border-hairline pb-8 lg:flex-row lg:items-end">
+        <div className="border-b border-hairline pb-8">
           <SectionHeading
             eyebrow="Discover more"
             heading="Continue exploring Reefill."
             description="Find detailed company information across our pages, or use the existing Reefill platform directly when ordering."
           />
-
-          <div className="rounded-[4px] border border-deep-brown/15 bg-white px-5 py-4 lg:shrink-0">
-            <p className="inline-flex items-center gap-2 text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-              <Smartphone className="h-4 w-4 text-gold" aria-hidden="true" />
-              <span>Verified App Access</span>
-            </p>
-            <p className="mt-1.5 text-[15px] leading-[1.55] text-deep-brown">
-              {VERIFIED_APP_LINKS.platformsLabel}
-            </p>
-          </div>
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 lg:grid-cols-4">

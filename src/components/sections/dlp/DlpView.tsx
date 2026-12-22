@@ -1,4 +1,4 @@
-import { Compass, Mail, Phone } from "lucide-react";
+import { Compass, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -167,18 +167,6 @@ export function DlpView() {
                 </p>
 
                 <ul className="mt-5 space-y-1.5 text-[15px]">
-                  <li>
-                    <a
-                      href={`mailto:${VERIFIED_CONTACT.expansionEmail}`}
-                      className="inline-flex min-h-[44px] items-center gap-2.5 font-semibold text-cream underline decoration-gold/70 underline-offset-4 hover:text-gold"
-                    >
-                      <Mail
-                        className="h-4 w-4 shrink-0 text-gold"
-                        aria-hidden="true"
-                      />
-                      <span>Email: {VERIFIED_CONTACT.expansionEmail}</span>
-                    </a>
-                  </li>
                   <li>
                     <a
                       href={`tel:${expansionPhone.replace(/\s+/g, "")}`}

@@ -1,17 +1,15 @@
-import { Gift, Mail, MapPin, Phone, Smartphone } from "lucide-react";
+import { Gift, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
   APPROVED_DIFFERENTIATORS,
   APPROVED_REWARDS,
   PENDING_CLIENT_COPY,
-  VERIFIED_APP_LINKS,
   VERIFIED_CONTACT,
 } from "@/lib/content";
 
 export function AboutOriginStory() {
   const approved = PENDING_CLIENT_COPY.originStory.approvedContent;
-  const primaryPhone = VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666";
 
   return (
     <section className="bg-white py-16 md:py-20">
@@ -109,36 +107,20 @@ export function AboutOriginStory() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 divide-y divide-hairline min-[600px]:grid-cols-2 min-[600px]:gap-4 min-[600px]:divide-y-0 lg:col-span-7">
-              <a
-                href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
-                className="flex min-h-[48px] items-center gap-3 py-2 text-base font-semibold text-deep-brown underline decoration-gold/60 underline-offset-4 hover:text-warm-brown min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[15px] min-[600px]:no-underline hover:border-gold"
-              >
-                <Mail
-                  className="h-4 w-4 shrink-0 text-gold"
-                  aria-hidden="true"
-                />
-                <span className="break-all">
-                  {VERIFIED_CONTACT.generalEmail}
-                </span>
-              </a>
-              <a
-                href={`tel:${primaryPhone.replace(/\s+/g, "")}`}
-                className="flex min-h-[48px] items-center gap-3 py-2 text-base font-semibold tabular-nums text-deep-brown underline decoration-gold/60 underline-offset-4 hover:text-warm-brown min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[15px] min-[600px]:no-underline hover:border-gold"
-              >
-                <Phone
-                  className="h-4 w-4 shrink-0 text-gold"
-                  aria-hidden="true"
-                />
-                <span>{primaryPhone}</span>
-              </a>
-              <div className="flex min-h-[48px] items-center gap-3 py-2 text-base font-medium text-warm-brown min-[600px]:col-span-2 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[14.5px]">
-                <Smartphone
-                  className="h-4 w-4 shrink-0 text-gold"
-                  aria-hidden="true"
-                />
-                <span>Available on: {VERIFIED_APP_LINKS.platformsLabel}</span>
-              </div>
+            <div className="grid grid-cols-1 divide-y divide-hairline min-[600px]:grid-cols-3 min-[600px]:gap-4 min-[600px]:divide-y-0 lg:col-span-7">
+              {VERIFIED_CONTACT.contactNumbers.map((num) => (
+                <a
+                  key={num}
+                  href={`tel:${num.replace(/\s+/g, "")}`}
+                  className="flex min-h-[48px] items-center gap-3 py-2 text-base font-semibold tabular-nums text-deep-brown underline decoration-gold/60 underline-offset-4 hover:text-warm-brown min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[15px] min-[600px]:no-underline hover:border-gold"
+                >
+                  <Phone
+                    className="h-4 w-4 shrink-0 text-gold"
+                    aria-hidden="true"
+                  />
+                  <span>{num}</span>
+                </a>
+              ))}
             </div>
           </div>
         </div>

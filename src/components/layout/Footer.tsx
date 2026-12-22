@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ReefillLogo } from "@/components/ui/ReefillLogo";
 import {
-  VERIFIED_APP_LINKS,
   VERIFIED_CONTACT,
   VERIFIED_LEGAL_LINKS,
   VERIFIED_SOCIAL_LINKS,
@@ -151,36 +150,21 @@ export function Footer() {
                 )}
               </div>
 
-              <div className="mt-7 flex flex-col gap-3 border-t border-cream/12 pt-6 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-                <div className="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
-                  <a
-                    href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
-                    className="inline-flex min-h-[44px] items-center gap-2 text-base text-cream underline decoration-gold/60 underline-offset-4 hover:text-gold sm:text-[15px]"
-                  >
-                    <Mail
-                      className="h-4 w-4 shrink-0 text-gold"
-                      aria-hidden="true"
-                    />
-                    <span className="break-all">
-                      {VERIFIED_CONTACT.generalEmail}
-                    </span>
-                  </a>
+              {VERIFIED_SOCIAL_LINKS.length > 0 && (
+                <div className="mt-7 flex flex-wrap items-center gap-4 border-t border-cream/12 pt-6">
+                  {VERIFIED_SOCIAL_LINKS.map((social) => (
+                    <a
+                      key={social.platform}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] items-center text-[15px] text-cream/90 underline underline-offset-4 hover:text-gold"
+                    >
+                      {social.label}
+                    </a>
+                  ))}
                 </div>
-                <p className="text-[14.5px] leading-[1.6] text-cream/80 sm:text-[13.5px]">
-                  Available on: {VERIFIED_APP_LINKS.platformsLabel}
-                </p>
-                {VERIFIED_SOCIAL_LINKS.map((social) => (
-                  <a
-                    key={social.platform}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] items-center text-[15px] text-cream/90 underline underline-offset-4 hover:text-gold"
-                  >
-                    {social.label}
-                  </a>
-                ))}
-              </div>
+              )}
             </div>
           </div>
         </div>

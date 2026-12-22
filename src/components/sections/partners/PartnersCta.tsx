@@ -75,8 +75,8 @@ export function PartnersCta() {
                   For districts (DLP)
                 </h3>
                 <p className="mt-1.5 text-[14.5px] leading-[1.55] text-cream/80">
-                  Launch and lead Reefill in your district with our Expansion
-                  Desk at info@reefill.in.
+                  Launch and lead Reefill in your district with the M/s. Dhanush
+                  Techno Systems Expansion Desk.
                 </p>
               </div>
               <div className="mt-5">

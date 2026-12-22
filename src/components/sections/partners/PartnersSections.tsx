@@ -19,7 +19,7 @@ export function PartnersSections() {
             image={PREVIEW_IMAGES.partnersRestaurants}
             paragraphs={[
               "Unlike high-commission national aggregators, Reefill offers low-to-zero commission partnerships (including our 0% commission campaign) so hotels, restaurants, cafes, and cloud kitchens keep what they earn.",
-              "Alongside direct online ordering and Self-Collect pickup on Google Play Store (Android) and iOS, we provide integrated Point of Sale (POS) management so hoteliers protect profit margins and own their customer relationships.",
+              "Alongside direct online ordering and Self-Collect pickup, we provide integrated Point of Sale (POS) management so hoteliers protect profit margins and own their customer relationships.",
             ]}
             highlights={[
               {
@@ -165,12 +165,11 @@ export function PartnersSections() {
             <p className="mt-6 border-t border-hairline pt-4 text-[13.5px] text-warm-brown">
               Reefill Expansion Desk ({VERIFIED_CONTACT.companyName}):{" "}
               <a
-                href={`mailto:${VERIFIED_CONTACT.expansionEmail}`}
-                className="font-semibold text-deep-brown underline decoration-gold underline-offset-4"
+                href={`tel:${(VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666").replace(/\s+/g, "")}`}
+                className="font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4"
               >
-                {VERIFIED_CONTACT.expansionEmail}
-              </a>{" "}
-              &middot; {VERIFIED_CONTACT.contactNumbers[0]}
+                {VERIFIED_CONTACT.contactNumbers[0]}
+              </a>
             </p>
           </div>
         </Container>

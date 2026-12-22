@@ -13,7 +13,7 @@ export function ServicesIntro() {
               as="h1"
               eyebrow="Our services · Visakhapatnam & Anakapalli"
               heading="Food that fits your day."
-              description="Reefill connects customers directly with local restaurants at exact menu prices — zero inflated online markups — through Food Delivery, Self-Collect Pickup, and Integrated Restaurant POS across Google Play Store (Android) and iOS."
+              description="Reefill connects customers directly with local restaurants at exact menu prices — zero inflated online markups — through Food Delivery, Self-Collect Pickup, and Integrated Restaurant POS."
             />
             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
               <ActionLink

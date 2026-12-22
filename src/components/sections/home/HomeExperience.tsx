@@ -9,7 +9,7 @@ const ECOSYSTEM_PARTICIPANTS = [
   {
     title: "Customers",
     description:
-      "Browse nearby restaurants via Google Play Store (Android) and iOS and pay exact printed menu prices for delivery or Self-Collect pickup.",
+      "Browse nearby restaurants in the Reefill mobile app and pay exact printed menu prices for delivery or Self-Collect pickup.",
     icon: Users,
   },
   {

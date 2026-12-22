@@ -200,10 +200,11 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getAllByRole("link", { name: "9640171819" })[0],
     ).toHaveAttribute("href", "tel:9640171819");
-    expect(
-      screen.getAllByRole("link", { name: "info@reefill.in" })[0],
-    ).toHaveAttribute("href", "mailto:info@reefill.in");
     expect(container.textContent).not.toMatch(/www\.reefill\.in/i);
+    expect(container.textContent).not.toMatch(/info@reefill\.in/i);
+    expect(container.textContent).not.toMatch(
+      /Google Play Store \(Android\) & iOS/i,
+    );
 
     expect(screen.getByText("General enquiries")).toBeInTheDocument();
     expect(screen.getByText("Customer assistance")).toBeInTheDocument();
@@ -215,7 +216,7 @@ describe("Reefill public pages & scope compliance", () => {
     expect(container.querySelector("form")).toBeNull();
   });
 
-  it("renders custom 404 page and Footer with verified office, 7-page links, email, and phone details without www.reefill.in copy", () => {
+  it("renders custom 404 page and Footer with verified office, 7-page links, and phone details without removed copy", () => {
     const { container } = render(
       <>
         <NotFound />
@@ -246,10 +247,11 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getByRole("link", { name: "+91 9515080666" }),
     ).toHaveAttribute("href", "tel:+919515080666");
-    expect(
-      screen.getByRole("link", { name: "info@reefill.in" }),
-    ).toHaveAttribute("href", "mailto:info@reefill.in");
     expect(container.textContent).not.toMatch(/www\.reefill\.in/i);
+    expect(container.textContent).not.toMatch(/info@reefill\.in/i);
+    expect(container.textContent).not.toMatch(
+      /Google Play Store \(Android\) & iOS/i,
+    );
   });
 
   it("uses unique non-repeated preview images across all seven public routes", () => {

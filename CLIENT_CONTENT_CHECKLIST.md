@@ -7,10 +7,10 @@ This project implements **Design Concept 02: Local Stories** across a **7-page i
 | Asset / Content | Where Used | Notes |
 | :--- | :--- | :--- |
 | Reefill Emblem & Wordmark (`/images/brand/reefill-*.png`, `src/app/icon.svg`) | Global Header, Global Footer, Browser Favicon | Original approved Reefill emblem & wordmark preserved. Supply vector SVG master if updated. |
-| Headquarters, Service Region & Digital Channels (`src/lib/content.ts`) | `/about`, `/mission`, `/partners`, `/district-level-partner`, `/contact`, Footer | M/s. Dhanush Techno Systems, 54-12-55/11, Opp. Tea Tree Lane, Bhanu Nagar, Maddilapalem, Visakhapatnam - 530022 (Visakhapatnam & Anakapalli, Andhra Pradesh, India); Email: `info@reefill.in`; Phones: `+91 9515080666`, `9701477447`, `9640171819`; Platforms: Google Play Store (Android) & iOS. |
+| Headquarters & Service Region (`src/lib/content.ts`) | `/about`, `/mission`, `/partners`, `/district-level-partner`, `/contact`, Footer | M/s. Dhanush Techno Systems, 54-12-55/11, Opp. Tea Tree Lane, Bhanu Nagar, Maddilapalem, Visakhapatnam - 530022 (Visakhapatnam & Anakapalli, Andhra Pradesh, India); Phones: `+91 9515080666`, `9701477447`, `9640171819`. |
 | Homepage Compact Blocks & Why Reefill (`HomeExperience`, `HomeServicesOverview`, `HomePartnershipTeaser`) | `/` | Added compact Why Reefill (4 points), Services + Rewards + Restaurant POS blocks, and Expand With Us DLP callout. |
 | About Us & Dedicated Mission Page (`/about`, `/mission`) | `/about`, `/mission` | Includes Who We Are, How We're Different, Exact Menu Prices, 0% Commission Campaign, Delivery & Self-Collect, Restaurant POS, Rewards, Protecting Local Margins headline, Problem We're Solving, Core Mission, and The Three Pillars of Reefill. |
-| Dedicated District Level Partner Page (`/district-level-partner`) | `/district-level-partner`, `/partners` | Dedicated expansion page covering Why Become a DLP, Your Role as a DLP, What Reefill Provides, Who Should Apply, and Reefill Expansion Desk (`info@reefill.in`, `+91 9515080666`). |
+| Dedicated District Level Partner Page (`/district-level-partner`) | `/district-level-partner`, `/partners` | Dedicated expansion page covering Why Become a DLP, Your Role as a DLP, What Reefill Provides, Who Should Apply, and Reefill Expansion Desk (`+91 9515080666`). |
 
 ## 2. Temporary Preview Photography Requiring Replacement Before Production
 

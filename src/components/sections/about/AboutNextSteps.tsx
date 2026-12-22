@@ -25,7 +25,7 @@ const NEXT_PATHWAYS = [
     index: "03",
     title: "Contact Us",
     description:
-      "Reach M/s. Dhanush Techno Systems in Visakhapatnam at info@reefill.in or +91 9515080666.",
+      "Reach M/s. Dhanush Techno Systems in Visakhapatnam at +91 9515080666.",
     href: "/contact",
     cta: "Get in touch",
   },

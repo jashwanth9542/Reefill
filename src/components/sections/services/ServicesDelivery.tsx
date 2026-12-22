@@ -63,7 +63,7 @@ export function ServicesDelivery() {
                 className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
                 aria-hidden="true"
               />
-              <span>Available on Google Play Store (Android) &amp; iOS</span>
+              <span>Available in the Reefill mobile application</span>
             </li>
             <li className="flex items-start gap-2.5">
               <span

@@ -1,12 +1,11 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { Mail, MapPin, Phone, Smartphone } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
   ENQUIRY_CATEGORIES,
-  VERIFIED_APP_LINKS,
   VERIFIED_CONTACT,
   VERIFIED_SOCIAL_LINKS,
 } from "@/lib/content";
@@ -18,8 +17,8 @@ export function ContactDirectory() {
   return (
     <section className="bg-white py-16 md:py-24">
       <Container>
-        {/* Verified headquarters, phones, and digital channels */}
-        <div className="grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 lg:grid-cols-3 lg:gap-8">
+        {/* Verified headquarters and phone numbers */}
+        <div className="grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 lg:gap-8">
           <article className="border-t-2 border-t-gold pt-6 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-8">
             <div className="flex items-start gap-4">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown min-[600px]:bg-white">
@@ -73,38 +72,6 @@ export function ContactDirectory() {
               </div>
             </div>
           </article>
-
-          <article className="border-t-2 border-t-gold pt-6 min-[600px]:col-span-2 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-8 lg:col-span-1">
-            <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown min-[600px]:bg-white">
-                <Smartphone className="h-5 w-5" aria-hidden="true" />
-              </div>
-              <div className="min-w-0 flex-1">
-                <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                  Digital &amp; Expansion Desk
-                </p>
-                <h2 className="mt-1 font-editorial text-2xl font-semibold text-deep-brown">
-                  Email &amp; Platforms
-                </h2>
-                <ul className="mt-3.5 space-y-1">
-                  <li>
-                    <a
-                      href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
-                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
-                    >
-                      <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                      <span className="break-all">
-                        {VERIFIED_CONTACT.generalEmail}
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-                <p className="mt-2.5 text-[15px] leading-[1.6] text-warm-brown">
-                  Available on: {VERIFIED_APP_LINKS.platformsLabel}
-                </p>
-              </div>
-            </div>
-          </article>
         </div>
 
         {/* Structured enquiry categories */}
@@ -112,7 +79,7 @@ export function ContactDirectory() {
           <SectionHeading
             eyebrow="Enquiry channels"
             heading="How we can help."
-            description="Select the enquiry track that matches your conversation and reach our team directly by email at info@reefill.in or by phone."
+            description="Select the enquiry track that matches your conversation and reach our team directly by phone."
           />
 
           <div className="mt-10 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 lg:grid-cols-3">
@@ -147,14 +114,17 @@ export function ContactDirectory() {
                     </p>
                   </div>
 
-                  {category.verifiedEmail && (
+                  {category.verifiedPhone && (
                     <div className="mt-5 pt-2 min-[600px]:mt-6 min-[600px]:border-t min-[600px]:border-hairline min-[600px]:pt-4">
                       <a
-                        href={`mailto:${category.verifiedEmail}`}
-                        className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown sm:text-[15px]"
+                        href={`tel:${category.verifiedPhone.replace(/\s+/g, "")}`}
+                        className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown sm:text-[15px]"
                       >
-                        <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                        <span>{category.verifiedEmail}</span>
+                        <Phone
+                          className="h-4 w-4 shrink-0"
+                          aria-hidden="true"
+                        />
+                        <span>{category.verifiedPhone}</span>
                       </a>
                     </div>
                   )}

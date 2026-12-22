@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, Cpu, Gift, Smartphone } from "lucide-react";
+import { ArrowRight, Cpu, Gift } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { EditorialImage } from "@/components/ui/EditorialImage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { APPROVED_REWARDS, VERIFIED_APP_LINKS } from "@/lib/content";
+import { APPROVED_REWARDS } from "@/lib/content";
 import { PREVIEW_IMAGES } from "@/lib/images";
 
 const HOW_REEFILL_WORKS = [
@@ -21,7 +21,7 @@ const HOW_REEFILL_WORKS = [
     eyebrow: "02 · Self-Collect Pickup",
     title: "Food Collection",
     description:
-      "Browse nearby restaurants via Google Play Store (Android) and iOS, place your request in advance, and collect your freshly prepared food order directly at the restaurant counter without inflated pricing.",
+      "Browse nearby restaurants in the Reefill app, place your request in advance, and collect your freshly prepared food order directly at the restaurant counter without inflated pricing.",
     image: PREVIEW_IMAGES.collectionCounter,
     ctaLabel: "Explore Food Collection",
     href: "/services#collection",
@@ -135,20 +135,13 @@ export function HomeServicesOverview() {
                 <span>Explore Restaurant POS</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
-              <span className="inline-flex items-center gap-1.5 text-[14px] text-warm-brown sm:text-[13.5px]">
-                <Smartphone
-                  className="h-3.5 w-3.5 shrink-0 text-gold"
-                  aria-hidden="true"
-                />
-                <span>{VERIFIED_APP_LINKS.platformsLabel}</span>
-              </span>
             </div>
           </div>
         </div>
 
         <p className="mt-8 text-[15px] leading-[1.65] text-warm-brown sm:mt-6 sm:text-[14px]">
-          Available on {VERIFIED_APP_LINKS.platformsLabel}. In-app offer terms
-          and eligibility apply.
+          Available in the Reefill mobile application. In-app offer terms and
+          eligibility apply.
         </p>
       </Container>
     </section>
