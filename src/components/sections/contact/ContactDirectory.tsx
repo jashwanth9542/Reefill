@@ -175,7 +175,7 @@ export function ContactDirectory() {
 
         {/* Calm closing reassurance band */}
         {VERIFIED_CONTACT.contactNumbers.length > 0 && (
-          <div className="mt-12 rounded-[4px] border border-gold/30 bg-deep-brown p-6 text-cream sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-8">
+          <div className="mt-12 rounded-[4px] border border-gold/30 bg-deep-brown p-6 text-cream sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-8">
             <div>
               <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
                 Direct line · Expansion Desk &amp; Support
@@ -184,7 +184,7 @@ export function ContactDirectory() {
                 Prefer to call our Visakhapatnam office directly?
               </h3>
             </div>
-            <div className="mt-4 flex flex-wrap gap-3 sm:mt-0 sm:shrink-0">
+            <div className="mt-5 flex flex-wrap gap-3 lg:mt-0 lg:shrink-0">
               {VERIFIED_CONTACT.contactNumbers.map((num) => (
                 <a
                   key={num}
