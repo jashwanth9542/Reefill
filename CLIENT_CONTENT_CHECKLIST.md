@@ -13,19 +13,19 @@ This project implements **Design Concept 02: Local Stories** as an informational
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/preview/real-hero-handoff.jpg` | Home Hero | Temporary preview image | Replace with real restaurant-to-rider handoff photography with written consent. |
-| `/images/preview/real-customers-table.jpg` | Home Experience | Temporary preview image | Replace with real customer dining photograph with usage rights. |
-| `/images/preview/real-kitchen-plating.jpg` | Home Experience | Temporary preview image | Replace with real kitchen preparation photograph with venue permission. |
-| `/images/preview/real-rider-street.jpg` | Home Experience | Temporary preview image | Replace with real delivery partner photograph with consent. |
-| `/images/preview/real-delivery-doorstep.jpg` | Home Services | Temporary preview image | Replace with real doorstep handoff photograph. |
-| `/images/preview/real-collection-counter.jpg` | Home Services | Temporary preview image | Replace with real counter collection photograph. |
-| `/images/preview/real-restaurant-interior.jpg` | About Intro | Temporary preview image | Replace with real local restaurant interior photograph. |
-| `/images/preview/real-kitchen-counter.jpg` | About Purpose | Temporary preview image | Replace with real kitchen counter / food parcel photograph. |
-| `/images/preview/real-services-delivery.jpg` | Services Delivery (`#delivery`) | Temporary preview image | Replace with real delivered home dining photograph. |
-| `/images/preview/real-services-collection.jpg` | Services Collection (`#collection`) | Temporary preview image | Replace with real counter collection photograph. |
-| `/images/preview/real-restaurant-team.jpg` | Partners Hero | Temporary preview image | Replace with real restaurant staff/owner photograph with consent. |
-| `/images/preview/real-partners-restaurants.jpg` | Partners Restaurants (`#restaurants`) | Temporary preview image | Replace with real open kitchen pass / culinary team photograph. |
-| `/images/preview/real-cafe-doorway.jpg` | Contact Intro | Temporary preview image | Replace with real neighbourhood restaurant exterior / team photograph. |
+| `/images/preview/min-hero-handoff.jpg` | Home Hero | Temporary preview image | Replace with real restaurant-to-rider handoff photography with written consent. |
+| `/images/preview/min-customers-table.jpg` | Home Experience | Temporary preview image | Replace with real customer dining photograph with usage rights. |
+| `/images/preview/min-kitchen-plating.jpg` | Home Experience | Temporary preview image | Replace with real kitchen preparation photograph with venue permission. |
+| `/images/preview/min-rider-street.jpg` | Home Experience | Temporary preview image | Replace with real delivery partner photograph with consent. |
+| `/images/preview/min-delivery-doorstep.jpg` | Home Services | Temporary preview image | Replace with real doorstep handoff photograph. |
+| `/images/preview/min-collection-counter.jpg` | Home Services | Temporary preview image | Replace with real counter collection photograph. |
+| `/images/preview/min-restaurant-interior.jpg` | About Intro | Temporary preview image | Replace with real local restaurant interior photograph. |
+| `/images/preview/min-kitchen-counter.jpg` | About Purpose | Temporary preview image | Replace with real kitchen counter / food parcel photograph. |
+| `/images/preview/min-services-delivery.jpg` | Services Delivery (`#delivery`) | Temporary preview image | Replace with real delivered home dining photograph. |
+| `/images/preview/min-services-collection.jpg` | Services Collection (`#collection`) | Temporary preview image | Replace with real counter collection photograph. |
+| `/images/preview/min-restaurant-team.jpg` | Partners Hero | Temporary preview image | Replace with real restaurant staff/owner photograph with consent. |
+| `/images/preview/min-partners-restaurants.jpg` | Partners Restaurants (`#restaurants`) | Temporary preview image | Replace with real open kitchen pass / culinary team photograph. |
+| `/images/preview/min-cafe-doorway.jpg` | Contact Intro | Temporary preview image | Replace with real neighbourhood restaurant exterior / team photograph. |
 
 ## 3. Remaining Pending Approvals (`src/lib/content.ts`, `src/lib/seo.ts`)
 

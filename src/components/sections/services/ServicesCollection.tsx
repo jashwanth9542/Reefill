@@ -67,14 +67,14 @@ export function ServicesCollection() {
 
       {/* Distinct inset framed photograph & bottom anchor link */}
       <div className="px-6 pb-7 sm:px-8 sm:pb-9">
-        <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-deep-brown/10 ring-1 ring-deep-brown/15">
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[4px] bg-deep-brown/10 ring-1 ring-deep-brown/15">
           <Image
             src={image.src}
             alt={image.alt}
             fill
             priority
             sizes="(min-width: 1024px) 500px, 100vw"
-            className="object-cover object-[center_20%]"
+            className="object-cover object-top"
           />
         </div>
 
