@@ -19,7 +19,7 @@ export function PartnersSections() {
             image={PREVIEW_IMAGES.partnersRestaurants}
             paragraphs={[
               "Unlike high-commission national aggregators, Reefill offers low-to-zero commission partnerships (including our 0% commission campaign) so hotels, restaurants, cafes, and cloud kitchens keep what they earn.",
-              "Alongside direct online ordering and Self-Collect pickup on Android, iOS, and www.reefill.in, we provide integrated Point of Sale (POS) management so hoteliers protect profit margins and own their customer relationships.",
+              "Alongside direct online ordering and Self-Collect pickup on Google Play Store (Android) and iOS, we provide integrated Point of Sale (POS) management so hoteliers protect profit margins and own their customer relationships.",
             ]}
             highlights={[
               {

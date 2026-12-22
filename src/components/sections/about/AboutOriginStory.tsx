@@ -1,4 +1,4 @@
-import { Gift, Globe, Mail, MapPin, Phone, Smartphone } from "lucide-react";
+import { Gift, Mail, MapPin, Phone, Smartphone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
@@ -111,18 +111,6 @@ export function AboutOriginStory() {
 
             <div className="grid grid-cols-1 divide-y divide-hairline min-[600px]:grid-cols-2 min-[600px]:gap-4 min-[600px]:divide-y-0 lg:col-span-7">
               <a
-                href={VERIFIED_CONTACT.websiteUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex min-h-[48px] items-center gap-3 py-2 text-base font-semibold text-deep-brown underline decoration-gold/60 underline-offset-4 hover:text-warm-brown min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[15px] min-[600px]:no-underline hover:border-gold"
-              >
-                <Globe
-                  className="h-4 w-4 shrink-0 text-gold"
-                  aria-hidden="true"
-                />
-                <span>{VERIFIED_CONTACT.websiteLabel}</span>
-              </a>
-              <a
                 href={`mailto:${VERIFIED_CONTACT.generalEmail}`}
                 className="flex min-h-[48px] items-center gap-3 py-2 text-base font-semibold text-deep-brown underline decoration-gold/60 underline-offset-4 hover:text-warm-brown min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[15px] min-[600px]:no-underline hover:border-gold"
               >
@@ -144,7 +132,7 @@ export function AboutOriginStory() {
                 />
                 <span>{primaryPhone}</span>
               </a>
-              <div className="flex min-h-[48px] items-center gap-3 py-2 text-base font-medium text-warm-brown min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[14.5px]">
+              <div className="flex min-h-[48px] items-center gap-3 py-2 text-base font-medium text-warm-brown min-[600px]:col-span-2 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-white min-[600px]:px-4 min-[600px]:py-3 min-[600px]:text-[14.5px]">
                 <Smartphone
                   className="h-4 w-4 shrink-0 text-gold"
                   aria-hidden="true"

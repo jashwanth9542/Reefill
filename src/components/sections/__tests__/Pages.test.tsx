@@ -203,9 +203,7 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getAllByRole("link", { name: "info@reefill.in" })[0],
     ).toHaveAttribute("href", "mailto:info@reefill.in");
-    expect(
-      screen.getAllByRole("link", { name: "www.reefill.in" })[0],
-    ).toHaveAttribute("href", "https://www.reefill.in");
+    expect(container.textContent).not.toMatch(/www\.reefill\.in/i);
 
     expect(screen.getByText("General enquiries")).toBeInTheDocument();
     expect(screen.getByText("Customer assistance")).toBeInTheDocument();
@@ -217,8 +215,8 @@ describe("Reefill public pages & scope compliance", () => {
     expect(container.querySelector("form")).toBeNull();
   });
 
-  it("renders custom 404 page and Footer with verified office, 7-page links, email, website, and phone details", () => {
-    render(
+  it("renders custom 404 page and Footer with verified office, 7-page links, email, and phone details without www.reefill.in copy", () => {
+    const { container } = render(
       <>
         <NotFound />
         <Footer />
@@ -251,6 +249,7 @@ describe("Reefill public pages & scope compliance", () => {
     expect(
       screen.getByRole("link", { name: "info@reefill.in" }),
     ).toHaveAttribute("href", "mailto:info@reefill.in");
+    expect(container.textContent).not.toMatch(/www\.reefill\.in/i);
   });
 
   it("uses unique non-repeated preview images across all seven public routes", () => {

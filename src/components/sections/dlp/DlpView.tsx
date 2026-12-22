@@ -1,4 +1,4 @@
-import { Compass, Globe, Mail, Phone } from "lucide-react";
+import { Compass, Mail, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -189,20 +189,6 @@ export function DlpView() {
                         aria-hidden="true"
                       />
                       <span>Phone: {expansionPhone}</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={VERIFIED_CONTACT.websiteUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center gap-2.5 font-semibold text-cream underline decoration-gold/70 underline-offset-4 hover:text-gold"
-                    >
-                      <Globe
-                        className="h-4 w-4 shrink-0 text-gold"
-                        aria-hidden="true"
-                      />
-                      <span>Website: {VERIFIED_CONTACT.websiteLabel}</span>
                     </a>
                   </li>
                 </ul>

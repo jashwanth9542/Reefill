@@ -90,16 +90,16 @@ export function ServicesPosAndRewards() {
           <div className="flex items-center gap-2 text-warm-brown">
             <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
             <span className="text-[13px] font-semibold uppercase tracking-[0.06em]">
-              Customer Rewards · App &amp; Web Benefits
+              Customer Rewards · App Benefits
             </span>
           </div>
           <h2 className="mt-2.5 font-editorial text-[26px] font-semibold leading-[1.2] text-deep-brown min-[375px]:text-[28px] sm:text-[32px]">
             Rewards that come back to you.
           </h2>
           <p className="mt-3 max-w-[60ch] text-base leading-[1.65] text-warm-brown">
-            Available inside the Reefill application and www.reefill.in
-            alongside exact dine-in menu pricing. Offer terms, eligibility, and
-            active windows apply inside the Reefill app.
+            Available inside the Reefill application alongside exact dine-in
+            menu pricing. Offer terms, eligibility, and active windows apply
+            inside the Reefill app.
           </p>
 
           <div className="mt-9 grid grid-cols-1 gap-8 min-[600px]:grid-cols-2 min-[600px]:gap-6 md:grid-cols-3">

@@ -7,7 +7,6 @@
 
 export interface VerifiedAppLinks {
   websiteUrl: string;
-  websiteLabel: string;
   platformsLabel: string;
   appleAppStoreUrl: string | null;
   googlePlayStoreUrl: string | null;
@@ -19,8 +18,6 @@ export interface VerifiedContactChannels {
   serviceRegion: string;
   officeAddress: string[];
   contactNumbers: string[];
-  websiteUrl: string;
-  websiteLabel: string;
   generalEmail: string;
   customerAssistanceEmail: string;
   restaurantPartnershipsEmail: string;
@@ -56,7 +53,6 @@ export const CLIENT_BRAND_ASSETS = {
 
 export const VERIFIED_APP_LINKS: VerifiedAppLinks = {
   websiteUrl: "https://www.reefill.in",
-  websiteLabel: "www.reefill.in",
   platformsLabel: "Google Play Store (Android) & iOS",
   appleAppStoreUrl: null,
   googlePlayStoreUrl: null,
@@ -73,8 +69,6 @@ export const VERIFIED_CONTACT: VerifiedContactChannels = {
     "Visakhapatnam - 530022",
   ],
   contactNumbers: ["+91 9515080666", "9701477447", "9640171819"],
-  websiteUrl: "https://www.reefill.in",
-  websiteLabel: "www.reefill.in",
   generalEmail: "info@reefill.in",
   customerAssistanceEmail: "info@reefill.in",
   restaurantPartnershipsEmail: "info@reefill.in",
@@ -180,7 +174,7 @@ export const APPROVED_DLP_PROGRAM = {
     {
       title: "Complete Tech Ready",
       description:
-        "Android app, iOS app, web ordering (www.reefill.in), Self-Collect pickup, and integrated restaurant POS—all built and maintained by our core team.",
+        "Android app, iOS app, online ordering, Self-Collect pickup, and integrated restaurant POS—all built and maintained by our core team.",
     },
     {
       title: "Built-in Growth Offers",
@@ -306,7 +300,7 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     id: "customer",
     title: "Customer assistance",
     description:
-      "Help with Reefill food ordering, Self-Collect pickup, loyalty rewards, wallet credits, or orders on Android, iOS, and www.reefill.in.",
+      "Help with Reefill food ordering, Self-Collect pickup, loyalty rewards, wallet credits, or orders on Google Play Store (Android) and iOS.",
     audienceLabel: "App & web users",
     verifiedEmail: VERIFIED_CONTACT.customerAssistanceEmail,
   },
@@ -356,7 +350,7 @@ export const CONFIRMED_SERVICE_FAQS: ServiceFaqItem[] = [
     category: "App availability",
     question: "Where can I access Reefill and which areas are served?",
     answer:
-      "Reefill is available on Google Play Store (Android), iOS, and web ordering at www.reefill.in, currently serving Visakhapatnam and Anakapalli, Andhra Pradesh, India.",
+      "Reefill is available on Google Play Store (Android) and iOS, currently serving Visakhapatnam and Anakapalli, Andhra Pradesh, India.",
   },
   {
     category: "Delivery",

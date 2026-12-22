@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Globe, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ReefillLogo } from "@/components/ui/ReefillLogo";
 import {
@@ -164,18 +164,6 @@ export function Footer() {
                     <span className="break-all">
                       {VERIFIED_CONTACT.generalEmail}
                     </span>
-                  </a>
-                  <a
-                    href={VERIFIED_CONTACT.websiteUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] items-center gap-2 text-base text-cream underline decoration-gold/60 underline-offset-4 hover:text-gold sm:text-[15px]"
-                  >
-                    <Globe
-                      className="h-4 w-4 shrink-0 text-gold"
-                      aria-hidden="true"
-                    />
-                    <span>{VERIFIED_CONTACT.websiteLabel}</span>
                   </a>
                 </div>
                 <p className="text-[14.5px] leading-[1.6] text-cream/80 sm:text-[13.5px]">

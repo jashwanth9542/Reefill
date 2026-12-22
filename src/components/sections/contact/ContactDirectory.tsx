@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { Globe, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone, Smartphone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
@@ -77,7 +77,7 @@ export function ContactDirectory() {
           <article className="border-t-2 border-t-gold pt-6 min-[600px]:col-span-2 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-8 lg:col-span-1">
             <div className="flex items-start gap-4">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown min-[600px]:bg-white">
-                <Globe className="h-5 w-5" aria-hidden="true" />
+                <Smartphone className="h-5 w-5" aria-hidden="true" />
               </div>
               <div className="min-w-0 flex-1">
                 <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
@@ -96,17 +96,6 @@ export function ContactDirectory() {
                       <span className="break-all">
                         {VERIFIED_CONTACT.generalEmail}
                       </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={VERIFIED_CONTACT.websiteUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
-                    >
-                      <Globe className="h-4 w-4 shrink-0" aria-hidden="true" />
-                      <span>{VERIFIED_CONTACT.websiteLabel}</span>
                     </a>
                   </li>
                 </ul>

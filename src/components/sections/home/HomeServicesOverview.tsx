@@ -4,11 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
 import { EditorialImage } from "@/components/ui/EditorialImage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import {
-  APPROVED_REWARDS,
-  VERIFIED_APP_LINKS,
-  VERIFIED_CONTACT,
-} from "@/lib/content";
+import { APPROVED_REWARDS, VERIFIED_APP_LINKS } from "@/lib/content";
 import { PREVIEW_IMAGES } from "@/lib/images";
 
 const HOW_REEFILL_WORKS = [
@@ -25,7 +21,7 @@ const HOW_REEFILL_WORKS = [
     eyebrow: "02 · Self-Collect Pickup",
     title: "Food Collection",
     description:
-      "Browse nearby restaurants via Android, iOS, or www.reefill.in, place your request in advance, and collect your freshly prepared food order directly at the restaurant counter without inflated pricing.",
+      "Browse nearby restaurants via Google Play Store (Android) and iOS, place your request in advance, and collect your freshly prepared food order directly at the restaurant counter without inflated pricing.",
     image: PREVIEW_IMAGES.collectionCounter,
     ctaLabel: "Explore Food Collection",
     href: "/services#collection",
@@ -151,17 +147,8 @@ export function HomeServicesOverview() {
         </div>
 
         <p className="mt-8 text-[15px] leading-[1.65] text-warm-brown sm:mt-6 sm:text-[14px]">
-          Accessed via{" "}
-          <a
-            href={VERIFIED_CONTACT.websiteUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
-          >
-            {VERIFIED_CONTACT.websiteLabel}
-          </a>{" "}
-          on {VERIFIED_APP_LINKS.platformsLabel}. In-app offer terms and
-          eligibility apply.
+          Available on {VERIFIED_APP_LINKS.platformsLabel}. In-app offer terms
+          and eligibility apply.
         </p>
       </Container>
     </section>

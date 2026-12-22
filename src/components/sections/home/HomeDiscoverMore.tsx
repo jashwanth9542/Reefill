@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { ArrowRight, Globe, Smartphone } from "lucide-react";
+import { ArrowRight, Smartphone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { VERIFIED_APP_LINKS, VERIFIED_CONTACT } from "@/lib/content";
+import { VERIFIED_APP_LINKS } from "@/lib/content";
 
 const DISCOVER_LINKS = [
   {
@@ -53,19 +53,10 @@ export function HomeDiscoverMore() {
           <div className="rounded-[4px] border border-deep-brown/15 bg-white px-5 py-4 lg:shrink-0">
             <p className="inline-flex items-center gap-2 text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
               <Smartphone className="h-4 w-4 text-gold" aria-hidden="true" />
-              <span>Verified App &amp; Web Access</span>
+              <span>Verified App Access</span>
             </p>
             <p className="mt-1.5 text-[15px] leading-[1.55] text-deep-brown">
-              {VERIFIED_APP_LINKS.platformsLabel} &middot;{" "}
-              <a
-                href={VERIFIED_CONTACT.websiteUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-semibold underline decoration-gold underline-offset-4 hover:text-warm-brown"
-              >
-                <Globe className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>{VERIFIED_CONTACT.websiteLabel}</span>
-              </a>
+              {VERIFIED_APP_LINKS.platformsLabel}
             </p>
           </div>
         </div>
