@@ -42,7 +42,7 @@ const COLLECTION_STEPS = [
 
 export function AboutEcosystem() {
   return (
-    <section className="bg-deep-brown py-12 text-cream md:py-20">
+    <section className="bg-deep-brown py-16 text-cream md:py-20">
       <Container>
         <SectionHeading
           eyebrow="How it connects"
@@ -51,24 +51,24 @@ export function AboutEcosystem() {
           description="Depending on how you choose to enjoy your meal, Reefill supports two clear journeys through the same local network."
         />
 
-        <div className="mt-10 space-y-8">
+        <div className="mt-12 space-y-12 md:mt-10 md:space-y-8">
           {/* Delivery Journey */}
-          <div className="border border-cream/20 bg-deep-brown-ink/40 p-6 md:p-8">
-            <h3 className="font-editorial text-xl font-semibold text-gold sm:text-2xl">
+          <div className="border-t border-cream/20 pt-8 md:border md:bg-deep-brown-ink/40 md:p-8">
+            <h3 className="font-editorial text-2xl font-semibold text-gold">
               Delivery journey
             </h3>
-            <ol className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-4 md:gap-6">
+            <ol className="mt-6 grid grid-cols-1 gap-6 border-l-2 border-gold/40 pl-5 md:grid-cols-4 md:gap-6 md:border-l-0 md:pl-0">
               {DELIVERY_STEPS.map((item, idx) => (
                 <li
                   key={item.step}
-                  className="relative flex flex-col justify-between border-t border-cream/20 pt-4 md:border-l md:border-t-0 md:pl-5 md:pt-0 first:border-0 first:pl-0 first:pt-0"
+                  className="relative flex flex-col justify-between md:border-l md:border-cream/20 md:pl-5 first:md:border-0 first:md:pl-0"
                 >
                   <div>
-                    <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-gold">
-                      0{idx + 1}
+                    <span className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
+                      Step 0{idx + 1}
                     </span>
                     <div className="mt-1 flex items-center gap-2">
-                      <p className="font-editorial text-lg font-semibold text-cream">
+                      <p className="font-editorial text-xl font-semibold text-cream md:text-lg">
                         {item.step}
                       </p>
                       {idx < DELIVERY_STEPS.length - 1 && (
@@ -78,7 +78,7 @@ export function AboutEcosystem() {
                         />
                       )}
                     </div>
-                    <p className="mt-2 text-[15px] leading-[1.55] text-cream/85">
+                    <p className="mt-1.5 text-base leading-[1.6] text-cream/85 md:text-[15px]">
                       {item.role}
                     </p>
                   </div>
@@ -88,22 +88,22 @@ export function AboutEcosystem() {
           </div>
 
           {/* Collection Journey */}
-          <div className="border border-cream/20 bg-deep-brown-ink/40 p-6 md:p-8">
-            <h3 className="font-editorial text-xl font-semibold text-gold sm:text-2xl">
+          <div className="border-t border-cream/20 pt-8 md:border md:bg-deep-brown-ink/40 md:p-8">
+            <h3 className="font-editorial text-2xl font-semibold text-gold">
               Collection journey
             </h3>
-            <ol className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-4 md:gap-6">
+            <ol className="mt-6 grid grid-cols-1 gap-6 border-l-2 border-gold/40 pl-5 md:grid-cols-4 md:gap-6 md:border-l-0 md:pl-0">
               {COLLECTION_STEPS.map((item, idx) => (
                 <li
                   key={item.step}
-                  className="relative flex flex-col justify-between border-t border-cream/20 pt-4 md:border-l md:border-t-0 md:pl-5 md:pt-0 first:border-0 first:pl-0 first:pt-0"
+                  className="relative flex flex-col justify-between md:border-l md:border-cream/20 md:pl-5 first:md:border-0 first:md:pl-0"
                 >
                   <div>
-                    <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-gold">
-                      0{idx + 1}
+                    <span className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
+                      Step 0{idx + 1}
                     </span>
                     <div className="mt-1 flex items-center gap-2">
-                      <p className="font-editorial text-lg font-semibold text-cream">
+                      <p className="font-editorial text-xl font-semibold text-cream md:text-lg">
                         {item.step}
                       </p>
                       {idx < COLLECTION_STEPS.length - 1 && (
@@ -113,7 +113,7 @@ export function AboutEcosystem() {
                         />
                       )}
                     </div>
-                    <p className="mt-2 text-[15px] leading-[1.55] text-cream/85">
+                    <p className="mt-1.5 text-base leading-[1.6] text-cream/85 md:text-[15px]">
                       {item.role}
                     </p>
                   </div>
