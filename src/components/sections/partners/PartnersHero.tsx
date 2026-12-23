@@ -28,10 +28,10 @@ const PARTNER_OVERVIEW_TRACKS = [
 
 export function PartnersHero() {
   return (
-    <section className="bg-cream-soft py-12 md:py-16 lg:py-20">
+    <section className="bg-cream py-12 md:py-16 lg:py-20">
       <Container>
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:order-2 lg:col-span-6">
+          <div className="lg:col-span-6">
             <SectionHeading
               as="h1"
               eyebrow="Partner with us · M/s. Dhanush Techno Systems"
@@ -41,7 +41,7 @@ export function PartnersHero() {
             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
               <ActionLink
                 href="#restaurants"
-                variant="brown"
+                variant="gold"
                 className="w-full min-[460px]:w-auto"
               >
                 For Restaurant Partners
@@ -59,7 +59,7 @@ export function PartnersHero() {
             </div>
           </div>
 
-          <div className="lg:order-1 lg:col-span-6">
+          <div className="lg:col-span-6">
             <EditorialImage
               image={PREVIEW_IMAGES.restaurantTeam}
               aspectClass="aspect-[4/3]"
