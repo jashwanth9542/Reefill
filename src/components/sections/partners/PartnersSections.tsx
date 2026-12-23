@@ -1,6 +1,7 @@
 import { Bike, Compass, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
+import { EditorialImage } from "@/components/ui/EditorialImage";
 import { PartnerFeature } from "@/components/ui/PartnerFeature";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { APPROVED_DLP_PROGRAM, VERIFIED_CONTACT } from "@/lib/content";
@@ -39,32 +40,76 @@ export function PartnersSections() {
         </Container>
       </section>
 
-      {/* 02: Delivery Partnerships */}
+      {/* 02: Delivery Partnerships (Asymmetric mirror layout with dedicated rider photography) */}
       <section className="bg-cream py-16 md:py-20">
         <Container>
           <article
             id="delivery-partners"
-            className="grid scroll-mt-8 grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:items-center lg:gap-14"
+            className="grid scroll-mt-8 grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14"
           >
-            <div className="lg:col-span-6">
-              <SectionHeading
-                eyebrow="Delivery partnerships"
-                heading="For delivery partners"
-                as="h2"
-              />
-              <div className="mt-4 max-w-[60ch] space-y-4 text-base leading-[1.65] text-warm-brown sm:text-[17px]">
-                <p>
-                  Local delivery riders are the human connection keeping
-                  neighbourhood food moving reliably across Visakhapatnam,
-                  Anakapalli, and partner districts.
-                </p>
-                <p>
-                  Every handoff builds community trust — collecting fresh,
-                  exact-menu-priced meals from independent kitchens and
-                  delivering them safely to customers at home or work.
-                </p>
+            <div className="space-y-6 lg:col-span-5">
+              <div>
+                <SectionHeading
+                  eyebrow="Delivery partnerships"
+                  heading="For delivery partners"
+                  as="h2"
+                />
+                <div className="mt-4 max-w-[54ch] space-y-4 text-base leading-[1.68] text-warm-brown sm:text-[17px]">
+                  <p>
+                    Local delivery riders are the human connection keeping
+                    neighbourhood food moving reliably across Visakhapatnam,
+                    Anakapalli, and partner districts.
+                  </p>
+                  <p>
+                    Every handoff builds community trust — collecting fresh,
+                    exact-menu-priced meals from independent kitchens and
+                    delivering them safely to customers at home or work.
+                  </p>
+                </div>
               </div>
-              <div className="mt-8">
+
+              <div className="overflow-hidden rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white shadow-xs">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-hairline bg-cream-soft px-5 py-3.5">
+                  <div className="flex items-center gap-2.5 text-deep-brown">
+                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
+                      <Bike className="h-4 w-4" aria-hidden="true" />
+                    </div>
+                    <span className="font-editorial text-lg font-semibold">
+                      Rider Network Focus
+                    </span>
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-warm-brown">
+                    <MapPin
+                      className="h-3.5 w-3.5 text-gold"
+                      aria-hidden="true"
+                    />
+                    <span>Visakhapatnam &amp; Anakapalli</span>
+                  </span>
+                </div>
+
+                <dl className="divide-y divide-hairline px-5 py-1">
+                  <div className="py-4">
+                    <dt className="border-l-2 border-gold pl-3 text-[15px] font-semibold text-deep-brown">
+                      Connected to local kitchens
+                    </dt>
+                    <dd className="mt-1 pl-3.5 text-[14.5px] leading-[1.6] text-warm-brown">
+                      Pick up prepared dishes straight from local hospitality
+                      partners and deliver within nearby neighbourhoods.
+                    </dd>
+                  </div>
+                  <div className="py-4">
+                    <dt className="border-l-2 border-gold pl-3 text-[15px] font-semibold text-deep-brown">
+                      Direct onboarding conversations
+                    </dt>
+                    <dd className="mt-1 pl-3.5 text-[14.5px] leading-[1.6] text-warm-brown">
+                      Connect with our local team or District Level Partners to
+                      discuss current rider opportunities and coordination.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div>
                 <ActionLink
                   href="/contact?type=delivery"
                   variant="brown"
@@ -75,47 +120,13 @@ export function PartnersSections() {
               </div>
             </div>
 
-            <div className="space-y-4 lg:col-span-6">
-              <div className="overflow-hidden rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white shadow-xs">
-                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-hairline bg-cream-soft px-6 py-4">
-                  <div className="flex items-center gap-2.5 text-deep-brown">
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
-                      <Bike className="h-4 w-4" aria-hidden="true" />
-                    </div>
-                    <span className="font-editorial text-lg font-semibold">
-                      Rider Network Focus
-                    </span>
-                  </div>
-                  <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-warm-brown">
-                    <MapPin
-                      className="h-3.5 w-3.5 text-gold"
-                      aria-hidden="true"
-                    />
-                    <span>Visakhapatnam &amp; Anakapalli</span>
-                  </span>
-                </div>
-
-                <dl className="divide-y divide-hairline px-6 py-2">
-                  <div className="py-5">
-                    <dt className="border-l-2 border-gold pl-3.5 text-[15.5px] font-semibold text-deep-brown">
-                      Connected to local kitchens
-                    </dt>
-                    <dd className="mt-1.5 pl-4 text-[15px] leading-[1.6] text-warm-brown">
-                      Pick up prepared dishes straight from local hospitality
-                      partners and deliver within nearby neighbourhoods.
-                    </dd>
-                  </div>
-                  <div className="py-5">
-                    <dt className="border-l-2 border-gold pl-3.5 text-[15.5px] font-semibold text-deep-brown">
-                      Direct onboarding conversations
-                    </dt>
-                    <dd className="mt-1.5 pl-4 text-[15px] leading-[1.6] text-warm-brown">
-                      Connect with our local team or District Level Partners to
-                      discuss current rider opportunities and coordination.
-                    </dd>
-                  </div>
-                </dl>
-              </div>
+            <div className="lg:col-span-7">
+              <EditorialImage
+                image={PREVIEW_IMAGES.partnersDelivery}
+                aspectClass="aspect-[4/3]"
+                objectPosition="object-[center_20%]"
+                sizes="(min-width: 1024px) 640px, 100vw"
+              />
             </div>
           </article>
         </Container>

@@ -67,7 +67,7 @@ export function AboutOriginStory() {
               Rewards That Come Back to You
             </span>
           </div>
-          <h2 className="mt-2.5 font-editorial text-[26px] font-semibold leading-[1.2] text-deep-brown min-[375px]:text-[28px] sm:text-[32px]">
+          <h2 className="mt-2.5 font-editorial text-[26px] font-semibold leading-[1.2] text-deep-brown min-[375px]:text-[28px] min-[600px]:text-[32px] md:text-[34px] lg:text-[38px] xl:text-[42px] xl:leading-[1.14]">
             Everyday rewards that actually add up.
           </h2>
 

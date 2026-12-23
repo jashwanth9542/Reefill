@@ -43,40 +43,53 @@ export function HomeServicesOverview() {
           </ActionLink>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-12 min-[600px]:grid-cols-2 min-[600px]:gap-8 lg:gap-10">
-          {HOW_REEFILL_WORKS.map((service) => (
-            <article
-              key={service.title}
-              className="flex flex-col justify-between min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream-soft min-[600px]:p-6 sm:p-7"
-            >
-              <div>
-                <EditorialImage
-                  image={service.image}
-                  aspectClass="aspect-[4/3]"
-                  objectPosition="object-[center_20%]"
-                  sizes="(min-width: 768px) 520px, 100vw"
-                />
-                <p className="mt-6 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                  {service.eyebrow}
-                </p>
-                <h3 className="mt-2 font-editorial text-[24px] font-semibold leading-snug text-deep-brown sm:text-[26px]">
-                  {service.title}
-                </h3>
-                <p className="mt-3 max-w-[50ch] text-base leading-[1.68] text-warm-brown">
-                  {service.description}
-                </p>
-              </div>
-              <div className="mt-6 pt-1">
-                <ActionLink
-                  href={service.href}
-                  variant="outline"
-                  className="w-full min-[460px]:w-auto"
+        <div className="mt-10 space-y-12 lg:mt-12 lg:space-y-14">
+          {HOW_REEFILL_WORKS.map((service, idx) => {
+            const reverseOnDesktop = idx % 2 === 1;
+            return (
+              <article
+                key={service.title}
+                className="grid grid-cols-1 items-center gap-8 rounded-[6px] border border-deep-brown/12 bg-cream-soft p-5 min-[375px]:p-6 sm:p-8 lg:grid-cols-12 lg:gap-12 lg:p-10"
+              >
+                <div
+                  className={`lg:col-span-6 ${
+                    reverseOnDesktop ? "lg:order-2" : "lg:order-1"
+                  }`}
                 >
-                  {service.ctaLabel}
-                </ActionLink>
-              </div>
-            </article>
-          ))}
+                  <EditorialImage
+                    image={service.image}
+                    aspectClass="aspect-[4/3]"
+                    objectPosition="object-[center_20%]"
+                    sizes="(min-width: 1024px) 540px, 100vw"
+                  />
+                </div>
+                <div
+                  className={`lg:col-span-6 ${
+                    reverseOnDesktop ? "lg:order-1" : "lg:order-2"
+                  }`}
+                >
+                  <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                    {service.eyebrow}
+                  </p>
+                  <h3 className="mt-2 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px]">
+                    {service.title}
+                  </h3>
+                  <p className="mt-4 max-w-[50ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+                    {service.description}
+                  </p>
+                  <div className="mt-7">
+                    <ActionLink
+                      href={service.href}
+                      variant="outline"
+                      className="w-full min-[460px]:w-auto"
+                    >
+                      {service.ctaLabel}
+                    </ActionLink>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
 
         {/* Integrated Restaurant POS & Customer Rewards summary */}

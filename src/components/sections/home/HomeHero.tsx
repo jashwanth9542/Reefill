@@ -43,7 +43,7 @@ export function HomeHero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[76%_20%]"
+            className="object-cover object-[50%_20%]"
           />
         </div>
         <Container className="py-9 min-[600px]:py-12">
@@ -79,25 +79,25 @@ export function HomeHero() {
         </Container>
       </div>
 
-      {/* Laptop & Desktop (>=1024px): Wide split composition with unobstructed photography */}
+      {/* Laptop & Desktop (>=1024px): Wide editorial split with unobstructed photography */}
       <div className="hidden lg:block">
-        <Container className="py-10 xl:py-12">
-          <div className="grid grid-cols-12 items-center gap-10 xl:gap-12">
-            <div className="col-span-5 py-4">
+        <Container className="py-12 xl:py-16">
+          <div className="grid grid-cols-12 items-center gap-10 xl:gap-14">
+            <div className="col-span-5 py-2">
               <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-gold">
                 Reefill &middot; Local Food-Tech Network
               </p>
-              <h1 className="mt-4 font-editorial text-[46px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream xl:text-[54px]">
+              <h1 className="mt-4 font-editorial text-[48px] font-semibold leading-[1.06] tracking-[-0.015em] text-cream xl:text-[56px]">
                 Connecting local food to your{" "}
                 <em className="font-normal italic text-gold">everyday</em> life.
               </h1>
-              <p className="mt-5 max-w-[44ch] text-[16.5px] leading-[1.62] text-cream/90 xl:text-[17.5px]">
+              <p className="mt-5 max-w-[42ch] text-[16.5px] leading-[1.65] text-cream/90 xl:text-[17.5px]">
                 Built by M/s. Dhanush Techno Systems for Visakhapatnam and
                 Anakapalli — Reefill brings together local restaurants, delivery
                 partners, and customers for honest food delivery and
                 Self-Collect pickup at exact printed menu prices.
               </p>
-              <div className="mt-7 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <ActionLink href="/about" variant="gold">
                   Discover Our Story
                 </ActionLink>
@@ -108,14 +108,14 @@ export function HomeHero() {
             </div>
 
             <div className="col-span-7">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-deep-brown-ink ring-1 ring-gold/25">
+              <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[4px] bg-deep-brown-ink ring-1 ring-gold/30">
                 <Image
                   src={heroImage.src}
                   alt={heroImage.alt}
                   fill
                   priority
-                  sizes="(min-width: 1280px) 740px, 58vw"
-                  className="object-cover object-[72%_20%]"
+                  sizes="(min-width: 1280px) 690px, 58vw"
+                  className="object-cover object-[50%_22%]"
                 />
               </div>
             </div>
