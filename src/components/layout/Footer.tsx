@@ -13,7 +13,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="mt-auto border-t border-gold/35 bg-deep-brown-ink text-cream">
+    <footer className="mt-auto border-t-[3px] border-gold bg-deep-brown-ink text-cream">
       <Container className="py-14 min-[375px]:py-16 lg:py-20">
         {/* Band 1: Brand signature & quick pathways */}
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">

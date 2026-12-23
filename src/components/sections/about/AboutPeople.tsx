@@ -45,31 +45,34 @@ export function AboutPeople() {
           description="Reefill brings together three distinct groups who make every meal possible."
         />
 
-        <div className="mt-10 grid grid-cols-1 divide-y divide-hairline border-y border-hairline min-[600px]:mt-12 min-[600px]:grid-cols-2 min-[600px]:gap-6 min-[600px]:divide-y-0 min-[600px]:border-y-0 md:grid-cols-3 lg:gap-8">
+        <div className="mt-10 divide-y divide-hairline border-y border-hairline md:mt-12">
           {COMMUNITY_GROUPS.map((group) => {
             const Icon = group.icon;
             return (
               <article
                 key={group.index}
-                className="flex flex-col justify-between py-8 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:border-t-2 min-[600px]:border-t-gold min-[600px]:bg-cream-soft min-[600px]:p-6 min-[600px]:last:col-span-2 sm:p-7 md:last:col-span-1"
+                className="grid grid-cols-1 gap-6 py-8 md:py-10 lg:grid-cols-12 lg:gap-12"
               >
-                <div>
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                <div className="lg:col-span-5">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
+                      <Icon className="h-4 w-4" aria-hidden="true" />
+                    </div>
+                    <span className="text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
                       {group.index} &middot; {group.eyebrow}
                     </span>
-                    <div className="flex h-10 w-10 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown min-[600px]:bg-white">
-                      <Icon className="h-5 w-5" aria-hidden="true" />
-                    </div>
                   </div>
-                  <h3 className="mt-4 font-editorial text-2xl font-semibold leading-snug text-deep-brown">
+                  <h3 className="mt-3 font-editorial text-2xl font-semibold leading-snug text-deep-brown sm:text-[28px]">
                     {group.heading}
                   </h3>
-                  <div className="mt-4 space-y-3.5 text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
-                    {group.paragraphs.map((text, idx) => (
-                      <p key={idx}>{text}</p>
-                    ))}
-                  </div>
+                </div>
+
+                <div className="space-y-4 text-base leading-[1.7] text-warm-brown sm:text-[17px] lg:col-span-7">
+                  {group.paragraphs.map((text, idx) => (
+                    <p key={idx} className="max-w-[58ch]">
+                      {text}
+                    </p>
+                  ))}
                 </div>
               </article>
             );

@@ -45,12 +45,8 @@ const CONNECTION_GROUPS = [
 ] as const;
 
 export function HomeWhoWeConnect() {
-  const leadCommunity = CONNECTION_GROUPS[0];
-  const secondaryCommunities = CONNECTION_GROUPS.slice(1);
-  const LeadIcon = leadCommunity.icon;
-
   return (
-    <section className="border-t border-hairline bg-cream py-16 md:py-20 lg:py-24">
+    <section className="border-t border-hairline bg-white py-16 md:py-20 lg:py-24">
       <Container>
         <div className="flex flex-col justify-between gap-4 border-b border-hairline pb-8 lg:flex-row lg:items-end">
           <SectionHeading
@@ -63,71 +59,40 @@ export function HomeWhoWeConnect() {
           </ActionLink>
         </div>
 
-        {/* Lead asymmetrical 7:5 story (Customers) */}
-        <article className="mt-10 grid grid-cols-1 items-center gap-8 lg:mt-12 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
-            <EditorialImage
-              image={leadCommunity.image}
-              aspectClass="aspect-[4/3]"
-              objectPosition={leadCommunity.objectPosition}
-              sizes="(min-width: 1280px) 660px, (min-width: 1024px) 540px, 100vw"
-            />
-          </div>
-          <div className="lg:col-span-5">
-            <div className="flex items-center gap-3">
-              <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
-                <LeadIcon className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                {leadCommunity.index} &middot; {leadCommunity.eyebrow}
-              </p>
-            </div>
-            <h3 className="mt-4 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown min-[375px]:text-[28px] sm:text-[32px] lg:text-[34px]">
-              {leadCommunity.heading}
-            </h3>
-            <p className="mt-4 max-w-[50ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
-              {leadCommunity.description}
-            </p>
-            <div className="mt-6">
-              <ActionLink
-                href={leadCommunity.href}
-                variant="outline"
-                className="w-full min-[460px]:w-auto"
-              >
-                {leadCommunity.ctaLabel}
-              </ActionLink>
-            </div>
-          </div>
-        </article>
-
-        {/* Paired 2-column gallery stories (Restaurant & Delivery partners) */}
-        <div className="mt-14 grid grid-cols-1 gap-12 border-t border-hairline pt-12 md:grid-cols-2 lg:gap-14">
-          {secondaryCommunities.map((group) => {
+        {/* Asymmetric 3-column Editorial Triptych (1.35fr / 1fr / 1fr) */}
+        <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 lg:mt-12 lg:grid-cols-[1.35fr_1fr_1fr] lg:gap-10">
+          {CONNECTION_GROUPS.map((group, idx) => {
             const Icon = group.icon;
+            const spanTabletLast =
+              idx === 2 ? "md:col-span-2 lg:col-span-1" : "";
             return (
               <article
                 key={group.eyebrow}
-                className="flex flex-col justify-between"
+                className={`flex flex-col justify-between ${spanTabletLast}`}
               >
                 <div>
                   <EditorialImage
                     image={group.image}
-                    aspectClass="aspect-[4/3]"
+                    aspectClass={idx === 0 ? "aspect-[4/3]" : "aspect-[4/3]"}
                     objectPosition={group.objectPosition}
-                    sizes="(min-width: 768px) 560px, 100vw"
+                    sizes={
+                      idx === 0
+                        ? "(min-width: 1024px) 440px, 100vw"
+                        : "(min-width: 1024px) 340px, 100vw"
+                    }
                   />
-                  <div className="mt-6 flex items-center gap-3">
-                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                  <div className="mt-5 flex items-center gap-3">
+                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown">
                       <Icon className="h-4 w-4" aria-hidden="true" />
                     </span>
                     <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                       {group.index} &middot; {group.eyebrow}
                     </p>
                   </div>
-                  <h3 className="mt-3 font-editorial text-[24px] font-semibold leading-[1.2] text-deep-brown sm:text-[28px]">
+                  <h3 className="mt-3 font-editorial text-[24px] font-semibold leading-[1.2] text-deep-brown sm:text-[26px]">
                     {group.heading}
                   </h3>
-                  <p className="mt-3 max-w-[52ch] text-base leading-[1.68] text-warm-brown sm:text-[16.5px]">
+                  <p className="mt-3 max-w-[48ch] text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
                     {group.description}
                   </p>
                 </div>
