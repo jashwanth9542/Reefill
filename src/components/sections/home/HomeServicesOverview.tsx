@@ -43,13 +43,13 @@ export function HomeServicesOverview() {
           </ActionLink>
         </div>
 
-        <div className="mt-10 space-y-12 lg:mt-12 lg:space-y-14">
+        <div className="mt-12 divide-y divide-hairline lg:mt-14">
           {HOW_REEFILL_WORKS.map((service, idx) => {
             const reverseOnDesktop = idx % 2 === 1;
             return (
               <article
                 key={service.title}
-                className="grid grid-cols-1 items-center gap-8 rounded-[6px] border border-deep-brown/12 bg-cream-soft p-5 min-[375px]:p-6 sm:p-8 lg:grid-cols-12 lg:gap-12 lg:p-10"
+                className="grid grid-cols-1 items-center gap-8 py-10 first:pt-0 last:pb-0 lg:grid-cols-12 lg:gap-14 lg:py-14"
               >
                 <div
                   className={`lg:col-span-6 ${
@@ -60,7 +60,7 @@ export function HomeServicesOverview() {
                     image={service.image}
                     aspectClass="aspect-[4/3]"
                     objectPosition="object-[center_20%]"
-                    sizes="(min-width: 1024px) 540px, 100vw"
+                    sizes="(min-width: 1024px) 560px, 100vw"
                   />
                 </div>
                 <div
@@ -68,10 +68,10 @@ export function HomeServicesOverview() {
                     reverseOnDesktop ? "lg:order-1" : "lg:order-2"
                   }`}
                 >
-                  <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                  <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
                     {service.eyebrow}
                   </p>
-                  <h3 className="mt-2 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px]">
+                  <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px] lg:text-[36px]">
                     {service.title}
                   </h3>
                   <p className="mt-4 max-w-[50ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">

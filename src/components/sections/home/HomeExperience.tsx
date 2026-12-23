@@ -28,50 +28,16 @@ const ECOSYSTEM_PARTICIPANTS = [
 
 export function HomeExperience() {
   return (
-    <section className="bg-cream py-16 md:py-20 lg:py-24">
+    <section className="bg-cream-soft py-16 md:py-20 lg:py-24">
       <Container>
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
-          {/* Editorial visual story photograph */}
-          <div className="lg:col-span-6">
-            <EditorialImage
-              image={PREVIEW_IMAGES.whatIsReefillDining}
-              aspectClass="aspect-[16/10]"
-              sizes="(min-width: 1280px) 580px, (min-width: 1024px) 460px, 100vw"
-              caption="This website introduces Reefill's company identity, services, and partnerships alongside our existing mobile application."
-            />
-          </div>
-
-          {/* Section 2: What is Reefill? */}
-          <div className="lg:col-span-6">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+          {/* Editorial copy left */}
+          <div className="lg:col-span-5">
             <SectionHeading
               eyebrow="What is Reefill?"
               heading="More than delivery. A local food network."
               description="Reefill is an informational and ordering brand built by M/s. Dhanush Techno Systems in Visakhapatnam and Anakapalli. Our platform connects customers with local restaurants for doorstep food delivery and in-person counter collection—while equipping kitchens with transparent Point of Sale tools."
             />
-
-            <ul className="mt-8 divide-y divide-hairline border-y border-hairline">
-              {ECOSYSTEM_PARTICIPANTS.map((item) => {
-                const Icon = item.icon;
-                return (
-                  <li
-                    key={item.title}
-                    className="flex items-start gap-4 py-6 lg:py-5"
-                  >
-                    <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
-                      <Icon className="h-4 w-4" aria-hidden="true" />
-                    </span>
-                    <div className="min-w-0 flex-1">
-                      <h3 className="font-editorial text-[20px] font-semibold leading-snug text-deep-brown">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1.5 text-base leading-[1.65] text-warm-brown lg:text-[15.5px]">
-                        {item.description}
-                      </p>
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
 
             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-5">
               <ActionLink
@@ -86,7 +52,42 @@ export function HomeExperience() {
               </ActionLink>
             </div>
           </div>
+
+          {/* Wide architectural dining room photograph right */}
+          <div className="lg:col-span-7">
+            <EditorialImage
+              image={PREVIEW_IMAGES.whatIsReefillDining}
+              aspectClass="aspect-[16/10]"
+              sizes="(min-width: 1280px) 660px, (min-width: 1024px) 540px, 100vw"
+              caption="This website introduces Reefill's company identity, services, and partnerships alongside our existing mobile application."
+            />
+          </div>
         </div>
+
+        {/* 3-column architectural participant strip */}
+        <ul className="mt-12 grid grid-cols-1 gap-8 border-t border-hairline pt-10 md:grid-cols-3 md:gap-10 lg:mt-14 lg:pt-12">
+          {ECOSYSTEM_PARTICIPANTS.map((item, idx) => {
+            const Icon = item.icon;
+            return (
+              <li key={item.title} className="border-t-2 border-t-gold pt-5">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                    0{idx + 1} &middot; Ecosystem Role
+                  </span>
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                </div>
+                <h3 className="mt-3 font-editorial text-[22px] font-semibold leading-snug text-deep-brown">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-base leading-[1.68] text-warm-brown lg:text-[15.5px]">
+                  {item.description}
+                </p>
+              </li>
+            );
+          })}
+        </ul>
       </Container>
     </section>
   );

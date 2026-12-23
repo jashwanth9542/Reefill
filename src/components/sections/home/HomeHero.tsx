@@ -33,29 +33,30 @@ export function HomeHero() {
   const heroImage = PREVIEW_IMAGES.heroHandoff;
 
   return (
-    <section className="bg-deep-brown text-cream">
-      {/* Mobile & Tablet (<1024px): Unobstructed full-bleed doorway photograph framed above deep-brown copy */}
+    <section className="bg-cream text-deep-brown">
+      {/* Mobile & Tablet (<1024px): Unobstructed sunlit veranda handover above airy cream editorial copy */}
       <div className="lg:hidden">
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-deep-brown-ink min-[600px]:aspect-[16/10]">
+        <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown/10 min-[600px]:aspect-[16/9]">
           <Image
             src={heroImage.src}
             alt={heroImage.alt}
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[78%_18%]"
+            className="object-cover object-[50%_20%]"
           />
         </div>
         <div className="h-[3px] w-full bg-gold" aria-hidden="true" />
         <Container className="py-8 min-[375px]:py-9 min-[600px]:py-12">
-          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-gold">
+          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
             Reefill &middot; Visakhapatnam &amp; Anakapalli
           </p>
-          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.12] tracking-[-0.015em] text-cream min-[375px]:text-[38px] min-[600px]:text-[44px] md:text-[48px]">
+          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.12] tracking-[-0.015em] text-deep-brown min-[375px]:text-[38px] min-[600px]:text-[44px] md:text-[48px]">
             Connecting local food to your{" "}
-            <em className="font-normal italic text-gold">everyday</em> life.
+            <em className="font-normal italic text-warm-brown">everyday</em>{" "}
+            life.
           </h1>
-          <p className="mt-4 max-w-[46ch] text-base leading-[1.66] text-cream/90 min-[600px]:text-[17px]">
+          <p className="mt-4 max-w-[46ch] text-base leading-[1.68] text-warm-brown min-[600px]:text-[17px]">
             Built by M/s. Dhanush Techno Systems — Reefill connects local
             restaurants, delivery partners, and customers for honest food
             delivery and Self-Collect pickup at exact printed menu prices.
@@ -63,14 +64,14 @@ export function HomeHero() {
           <div className="mt-7 grid grid-cols-1 gap-3.5 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center">
             <ActionLink
               href="/about"
-              variant="gold"
+              variant="brown"
               className="w-full min-[460px]:w-auto"
             >
               Discover Our Story
             </ActionLink>
             <ActionLink
               href="/services"
-              variant="outline-light"
+              variant="outline"
               className="w-full min-[460px]:w-auto"
             >
               Explore Services
@@ -79,62 +80,62 @@ export function HomeHero() {
         </Container>
       </div>
 
-      {/* Laptop & Desktop (>=1024px): Edge-to-edge architectural photographic hero with high-contrast espresso scrim */}
-      <div className="relative hidden min-h-[540px] items-center overflow-hidden bg-deep-brown-ink lg:flex xl:min-h-[600px] 2xl:min-h-[640px]">
-        <Image
-          src={heroImage.src}
-          alt={heroImage.alt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[70%_18%]"
-        />
-        <div
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,#3D1708_0%,rgba(61,23,8,0.93)_34%,rgba(85,34,15,0.72)_47%,rgba(85,34,15,0.16)_63%,rgba(85,34,15,0)_80%)]"
-          aria-hidden="true"
-        />
-        <div
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-deep-brown-ink/45 to-transparent"
-          aria-hidden="true"
-        />
-
-        <Container className="relative z-10 py-14 xl:py-16">
-          <div className="max-w-[540px] xl:max-w-[580px]">
-            <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-gold">
-              Reefill &middot; Visakhapatnam &amp; Anakapalli
-            </p>
-            <h1 className="mt-4 font-editorial text-[52px] font-semibold leading-[1.04] tracking-[-0.018em] text-cream xl:text-[60px] 2xl:text-[64px]">
-              Connecting local food to your{" "}
-              <em className="font-normal italic text-gold">everyday</em> life.
-            </h1>
-            <p className="mt-5 max-w-[44ch] text-[17px] leading-[1.64] text-cream/92 xl:text-[18px]">
-              Built by M/s. Dhanush Techno Systems — Reefill connects local
-              restaurants, delivery partners, and customers for honest food
-              delivery and Self-Collect pickup at exact printed menu prices.
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <ActionLink href="/about" variant="gold">
-                Discover Our Story
-              </ActionLink>
-              <ActionLink href="/services" variant="outline-light">
-                Explore Services
-              </ActionLink>
+      {/* Laptop & Desktop (>=1024px): Editorial Cream Canopy + Unobstructed Panoramic Photography */}
+      <div className="hidden lg:block">
+        <Container className="pb-12 pt-10 xl:pb-14 xl:pt-12">
+          <div className="grid grid-cols-12 items-end gap-8 pb-8 xl:gap-12 xl:pb-10">
+            <div className="col-span-7">
+              <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                Reefill &middot; Visakhapatnam &amp; Anakapalli
+              </p>
+              <h1 className="mt-3.5 font-editorial text-[52px] font-semibold leading-[1.04] tracking-[-0.02em] text-deep-brown xl:text-[60px]">
+                Connecting local food to your{" "}
+                <em className="font-normal italic text-warm-brown">everyday</em>{" "}
+                life.
+              </h1>
             </div>
+
+            <div className="col-span-5 pb-1">
+              <p className="text-[16.5px] leading-[1.65] text-warm-brown xl:text-[17.5px]">
+                Built by M/s. Dhanush Techno Systems — Reefill connects local
+                restaurants, delivery partners, and customers for honest food
+                delivery and Self-Collect pickup at exact printed menu prices.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-3.5">
+                <ActionLink href="/about" variant="brown">
+                  Discover Our Story
+                </ActionLink>
+                <ActionLink href="/services" variant="outline">
+                  Explore Services
+                </ActionLink>
+              </div>
+            </div>
+          </div>
+
+          <div className="relative aspect-[2/1] max-h-[540px] w-full overflow-hidden rounded-[6px] bg-deep-brown/10 ring-1 ring-deep-brown/15 shadow-sm">
+            <Image
+              src={heroImage.src}
+              alt={heroImage.alt}
+              fill
+              priority
+              sizes="(min-width: 1280px) 1140px, 92vw"
+              className="object-cover object-[50%_26%]"
+            />
           </div>
         </Container>
       </div>
 
-      {/* Anchored 3-pillar editorial strip grounding the opening section */}
-      <div className="border-t border-gold/25 bg-deep-brown-ink">
+      {/* Crisp white architectural 3-pillar strip grounding the hero cleanly */}
+      <div className="border-y border-hairline bg-white">
         <Container>
-          <ul className="grid grid-cols-1 divide-y divide-cream/10 min-[600px]:grid-cols-2 min-[600px]:divide-y-0 lg:grid-cols-3 lg:divide-x">
+          <ul className="grid grid-cols-1 divide-y divide-hairline min-[600px]:grid-cols-2 min-[600px]:divide-y-0 lg:grid-cols-3 lg:divide-x">
             {HERO_PILLARS.map((pillar, idx) => {
               const Icon = pillar.icon;
               const itemBorder =
                 idx === 1
-                  ? "min-[600px]:border-l min-[600px]:border-cream/10 lg:border-l-0"
+                  ? "min-[600px]:border-l min-[600px]:border-hairline lg:border-l-0"
                   : idx === 2
-                    ? "min-[600px]:col-span-2 min-[600px]:border-t min-[600px]:border-cream/10 lg:col-span-1 lg:border-t-0"
+                    ? "min-[600px]:col-span-2 min-[600px]:border-t min-[600px]:border-hairline lg:col-span-1 lg:border-t-0"
                     : "";
               const linkPadding =
                 idx === 0
@@ -147,23 +148,23 @@ export function HomeHero() {
                 <li key={pillar.index} className={itemBorder}>
                   <Link
                     href={pillar.href}
-                    className={`flex min-h-[44px] items-start justify-between gap-4 py-6 hover:bg-deep-brown/35 lg:py-5 ${linkPadding}`}
+                    className={`flex min-h-[44px] items-start justify-between gap-4 py-6 hover:bg-cream-soft lg:py-5 ${linkPadding}`}
                   >
                     <div className="flex items-start gap-3.5">
-                      <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-gold/30 bg-deep-brown text-gold">
+                      <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown">
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </span>
                       <div>
-                        <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold sm:text-[12px]">
+                        <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown sm:text-[12px]">
                           {pillar.index} &middot; {pillar.label}
                         </p>
-                        <p className="mt-1.5 text-[15.5px] leading-[1.55] text-cream/90 lg:mt-1 lg:text-[14px] lg:leading-[1.45]">
+                        <p className="mt-1.5 text-[15.5px] leading-[1.55] text-deep-brown lg:mt-1 lg:text-[14px] lg:leading-[1.45]">
                           {pillar.detail}
                         </p>
                       </div>
                     </div>
                     <ArrowRight
-                      className="mt-1 h-4 w-4 shrink-0 text-gold/80"
+                      className="mt-1 h-4 w-4 shrink-0 text-gold"
                       aria-hidden="true"
                     />
                   </Link>

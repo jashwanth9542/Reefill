@@ -16,7 +16,7 @@ This project implements **Design Concept 02: Local Stories** across a **7-page i
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/editorial/hero-handoff-v6.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
+| `/images/editorial/hero-handoff-v7.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
 | `/images/editorial/what-is-reefill-v5.jpg` | Home What Is Reefill | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant interior photograph. |
 | `/images/editorial/customers-table-v5.jpg` | Home Who We Connect | Provisional concept image | Replace with approved customer dining photograph. |
 | `/images/editorial/kitchen-plating-v5.jpg` | Home Who We Connect | Provisional concept image | Replace with approved kitchen preparation photograph. |

@@ -15,12 +15,12 @@ export interface ReefillImageAsset {
 
 export const PREVIEW_IMAGES = {
   heroHandoff: {
-    src: "/images/editorial/hero-handoff-v6.jpg",
-    alt: "Beside fluted teak doorway panels in warm daylight, a smiling Indian restaurant staff member hands a folded brown kraft takeaway bag to a smiling helmeted delivery partner.",
+    src: "/images/editorial/hero-handoff-v7.jpg",
+    alt: "At a sunlit modern Indian restaurant veranda framed by fern planters, a hospitality worker in a linen shirt and charcoal apron hands a folded brown kraft food parcel to a smiling delivery partner beside his scooter.",
     width: 1344,
     height: 756,
     isTemporaryPreview: true,
-    category: "Home Hero — Full-bleed teak doorway delivery handover",
+    category: "Home Hero — Sunlit restaurant veranda delivery handover",
   },
   whatIsReefillDining: {
     src: "/images/editorial/what-is-reefill-v5.jpg",
