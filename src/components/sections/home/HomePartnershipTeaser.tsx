@@ -6,7 +6,7 @@ import { APPROVED_MISSION, VERIFIED_CONTACT } from "@/lib/content";
 
 export function HomePartnershipTeaser() {
   return (
-    <section className="border-t border-hairline bg-white py-16 md:py-20 lg:py-24">
+    <section className="border-t border-hairline bg-cream-soft py-14 md:py-20 lg:py-24">
       <Container>
         <div className="rounded-[6px] border border-gold/30 bg-deep-brown p-6 text-cream shadow-sm sm:p-10 lg:p-12">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
