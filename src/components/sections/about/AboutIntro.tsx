@@ -10,10 +10,21 @@ export function AboutIntro() {
   const introImage = PREVIEW_IMAGES.restaurantInterior;
 
   return (
-    <section className="overflow-x-hidden bg-cream py-8 min-[375px]:py-10 lg:py-16">
+    <section className="overflow-x-hidden bg-cream pb-12 pt-0 lg:py-20">
       <Container>
-        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
-          <div className="order-2 pt-1 lg:order-1 lg:col-span-5 lg:pt-0">
+        <div className="grid grid-cols-1 gap-8 lg:gap-10">
+          {/* Mobile: edge-to-edge opening photograph at top; Laptop: editorial spread below heading */}
+          <div className="-mx-4 min-[375px]:-mx-6 md:-mx-8 lg:order-2 lg:mx-0">
+            <EditorialImage
+              image={introImage}
+              aspectClass="aspect-[16/10] lg:aspect-[16/9]"
+              sizes="(min-width: 1200px) 1072px, 100vw"
+              priority
+              className="[&>div]:rounded-none [&>div]:ring-0 lg:[&>div]:rounded-[4px] lg:[&>div]:ring-1"
+            />
+          </div>
+
+          <div className="max-w-[66ch] pt-1 lg:order-1 lg:pt-0">
             <SectionHeading
               as="h1"
               eyebrow="About Us · M/s. Dhanush Techno Systems"
@@ -42,16 +53,6 @@ export function AboutIntro() {
                 Our Mission
               </ActionLink>
             </div>
-          </div>
-
-          <div className="order-1 -mx-4 min-[375px]:-mx-6 md:mx-0 lg:order-2 lg:col-span-7">
-            <EditorialImage
-              image={introImage}
-              aspectClass="aspect-[16/10]"
-              sizes="(min-width: 1200px) 660px, (min-width: 1024px) 56vw, 100vw"
-              priority
-              className="[&>div]:rounded-none [&>div]:ring-0 md:[&>div]:rounded-[6px] md:[&>div]:ring-1"
-            />
           </div>
         </div>
       </Container>

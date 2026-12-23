@@ -39,21 +39,19 @@ export function AboutOriginStory() {
             heading="Honest pricing for diners. Fair technology for kitchens."
           />
 
-          <div className="mt-8 grid grid-cols-1 divide-y divide-hairline border-y border-hairline md:mt-10 md:grid-cols-2 md:divide-y-0">
+          <div className="mt-8 grid grid-cols-1 divide-y divide-hairline border-y border-hairline min-[600px]:mt-9 min-[600px]:grid-cols-2 min-[600px]:gap-6 min-[600px]:divide-y-0 min-[600px]:border-y-0 lg:gap-8">
             {APPROVED_DIFFERENTIATORS.map((item, idx) => (
               <article
                 key={item.title}
-                className={`py-6 md:p-8 ${
-                  idx % 2 === 1 ? "md:border-l md:border-hairline" : ""
-                } ${idx >= 2 ? "md:border-t md:border-hairline" : ""}`}
+                className="py-6 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:border-t-2 min-[600px]:border-t-gold min-[600px]:bg-cream-soft min-[600px]:p-6 sm:p-7"
               >
-                <span className="inline-block border-b-2 border-gold pb-0.5 text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                <span className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                   0{idx + 1}
                 </span>
-                <h3 className="mt-3 font-editorial text-xl font-semibold text-deep-brown sm:text-2xl">
+                <h3 className="mt-2 font-editorial text-xl font-semibold text-deep-brown sm:text-2xl">
                   {item.title}
                 </h3>
-                <p className="mt-2.5 max-w-[46ch] text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
+                <p className="mt-2.5 text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
                   {item.description}
                 </p>
               </article>
@@ -73,22 +71,23 @@ export function AboutOriginStory() {
             Everyday rewards that actually add up.
           </h2>
 
-          <div className="mt-8 overflow-hidden rounded-[6px] border border-deep-brown/12 bg-cream-soft md:mt-9">
-            <div className="grid grid-cols-1 divide-y divide-hairline md:grid-cols-3 md:divide-x md:divide-y-0">
-              {APPROVED_REWARDS.map((reward, idx) => (
-                <article key={reward.title} className="p-6 sm:p-7">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.07em] text-gold">
-                    0{idx + 1} &middot; Reward
-                  </p>
-                  <h3 className="mt-2 font-editorial text-xl font-semibold text-deep-brown">
-                    {reward.title}
-                  </h3>
-                  <p className="mt-2 text-base leading-[1.65] text-warm-brown sm:text-[15px]">
-                    {reward.description}
-                  </p>
-                </article>
-              ))}
-            </div>
+          <div className="mt-8 grid grid-cols-1 gap-8 border-t border-hairline pt-8 md:mt-10 md:grid-cols-3 md:gap-10">
+            {APPROVED_REWARDS.map((reward, idx) => (
+              <article
+                key={reward.title}
+                className="border-t-2 border-t-gold pt-5"
+              >
+                <span className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                  0{idx + 1} &middot; Customer Reward
+                </span>
+                <h3 className="mt-2 font-editorial text-xl font-semibold text-deep-brown">
+                  {reward.title}
+                </h3>
+                <p className="mt-2 text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
+                  {reward.description}
+                </p>
+              </article>
+            ))}
           </div>
         </div>
 

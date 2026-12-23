@@ -40,7 +40,7 @@ const DISCOVER_LINKS = [
 
 export function HomeDiscoverMore() {
   return (
-    <section className="border-t border-hairline bg-white py-14 md:py-20 lg:py-24">
+    <section className="border-t border-hairline bg-cream-soft py-16 md:py-20 lg:py-24">
       <Container>
         <div className="border-b border-hairline pb-8">
           <SectionHeading

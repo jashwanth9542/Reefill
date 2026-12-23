@@ -16,21 +16,22 @@ This project implements **Design Concept 02: Local Stories** across a **7-page i
 
 | Asset File | Used On | Status | Required Client Action |
 | :--- | :--- | :--- | :--- |
-| `/images/editorial/hero-handoff-v7.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
-| `/images/editorial/what-is-reefill-v5.jpg` | Home What Is Reefill | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant interior photograph. |
-| `/images/editorial/customers-table-v5.jpg` | Home Who We Connect | Provisional concept image | Replace with approved customer dining photograph. |
-| `/images/editorial/kitchen-plating-v5.jpg` | Home Who We Connect | Provisional concept image | Replace with approved kitchen preparation photograph. |
-| `/images/editorial/rider-street-v5.jpg` | Home Who We Connect | Provisional concept image | Replace with approved delivery partner photograph. |
-| `/images/editorial/delivery-doorstep-v5.jpg` | Home Services | Provisional concept image | Replace with approved doorstep handoff photograph. |
-| `/images/editorial/collection-counter-v5.jpg` | Home Services | Provisional concept image | Replace with approved counter collection photograph. |
-| `/images/editorial/restaurant-interior-v5.jpg` | About Intro | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant photograph. |
-| `/images/editorial/kitchen-counter-v5.jpg` | About Purpose | Provisional concept image | Replace with approved kitchen counter photograph. |
-| `/images/editorial/services-delivery-v5.jpg` | Services Delivery (`#delivery`) | Provisional concept image | Replace with approved delivered home dining photograph. |
-| `/images/editorial/services-collection-v5.jpg` | Services Collection (`#collection`) | Provisional concept image | Replace with approved counter collection photograph. |
-| `/images/editorial/restaurant-team-v5.jpg` | Partners Hero | Provisional concept image | Replace with approved restaurant staff/owner photograph. |
-| `/images/editorial/partners-restaurants-v5.jpg` | Partners Restaurants (`#restaurants`) | Provisional concept image | Replace with approved kitchen pass team photograph. |
-| `/images/editorial/partners-delivery-v5.jpg` | Partners Delivery (`#delivery-partners`) | Provisional concept image | Replace with approved delivery rider route photograph. |
-| `/images/editorial/cafe-doorway-v5.jpg` | Contact Intro | Provisional concept image | Replace with approved neighbourhood restaurant exterior photograph. |
+| `/images/editorial/hero-handoff-v8.jpg` | Home Hero | Provisional concept image | Replace with authentic restaurant-to-rider handoff photo with written consent. |
+| `/images/editorial/what-is-reefill-v8.jpg` | Home What Is Reefill | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant interior photograph. |
+| `/images/editorial/customers-table-v8.jpg` | Home Who We Connect | Provisional concept image | Replace with approved customer dining photograph. |
+| `/images/editorial/kitchen-plating-v8.jpg` | Home Who We Connect | Provisional concept image | Replace with approved kitchen preparation photograph. |
+| `/images/editorial/rider-street-v8.jpg` | Home Who We Connect | Provisional concept image | Replace with approved delivery partner photograph. |
+| `/images/editorial/delivery-doorstep-v8.jpg` | Home Services | Provisional concept image | Replace with approved doorstep handoff photograph. |
+| `/images/editorial/collection-counter-v8.jpg` | Home Services | Provisional concept image | Replace with approved counter collection photograph. |
+| `/images/editorial/restaurant-interior-v8.jpg` | About Intro | Provisional concept image | Replace with approved Visakhapatnam/Anakapalli restaurant photograph. |
+| `/images/editorial/kitchen-counter-v8.jpg` | About Purpose | Provisional concept image | Replace with approved kitchen counter photograph. |
+| `/images/editorial/services-hero-v8.jpg` | Services Intro | Provisional concept image | Replace with approved kitchen prep counter photograph. |
+| `/images/editorial/services-delivery-v8.jpg` | Services Delivery (`#delivery`) | Provisional concept image | Replace with approved delivered home dining photograph. |
+| `/images/editorial/services-collection-v8.jpg` | Services Collection (`#collection`) | Provisional concept image | Replace with approved counter collection photograph. |
+| `/images/editorial/restaurant-team-v8.jpg` | Partners Hero | Provisional concept image | Replace with approved restaurant staff/owner photograph. |
+| `/images/editorial/partners-restaurants-v8.jpg` | Partners Restaurants (`#restaurants`) | Provisional concept image | Replace with approved restaurant team portrait photograph. |
+| `/images/editorial/partners-delivery-v8.jpg` | Partners Delivery (`#delivery-partners`) | Provisional concept image | Replace with approved delivery partner handoff photograph. |
+| `/images/editorial/cafe-doorway-v8.jpg` | Contact Intro | Provisional concept image | Replace with approved neighbourhood restaurant exterior photograph. |
 
 ## 3. Client Confirmations Required Before Public Launch (Expansion Brief §07)
 

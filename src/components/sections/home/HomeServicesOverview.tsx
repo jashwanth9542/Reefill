@@ -29,11 +29,8 @@ const HOW_REEFILL_WORKS = [
 ] as const;
 
 export function HomeServicesOverview() {
-  const delivery = HOW_REEFILL_WORKS[0];
-  const collection = HOW_REEFILL_WORKS[1];
-
   return (
-    <section className="border-t border-hairline bg-cream py-14 md:py-20 lg:py-24">
+    <section className="bg-white py-16 md:py-20 lg:py-24">
       <Container>
         <div className="flex flex-col justify-between gap-5 border-b border-hairline pb-7 md:flex-row md:items-end md:gap-6 md:pb-8">
           <SectionHeading
@@ -46,78 +43,76 @@ export function HomeServicesOverview() {
           </ActionLink>
         </div>
 
-        {/* Contrast Diptych: Crisp White Food Delivery vs Deep Espresso Food Collection */}
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
-          {/* 01: Food Delivery — Crisp White Panel, Photo Top */}
-          <article className="flex flex-col justify-between overflow-hidden rounded-[8px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white shadow-xs">
-            <div>
-              <div className="p-4 pb-0 sm:p-6 sm:pb-0">
-                <EditorialImage
-                  image={delivery.image}
-                  aspectClass="aspect-[4/3]"
-                  objectPosition="object-[center_20%]"
-                  sizes="(min-width: 768px) 520px, 100vw"
-                />
-              </div>
-              <div className="p-6 sm:p-8">
-                <p className="text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
-                  {delivery.eyebrow}
-                </p>
-                <h3 className="mt-2 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px]">
-                  {delivery.title}
-                </h3>
-                <p className="mt-3 text-base leading-[1.68] text-warm-brown sm:text-[16.5px]">
-                  {delivery.description}
-                </p>
-              </div>
+        <div className="mt-12 space-y-12 lg:mt-14 lg:space-y-16">
+          {/* 01 · Food Delivery: Wide 7:5 open photo-left editorial composition */}
+          <article className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-14">
+            <div className="lg:col-span-7">
+              <EditorialImage
+                image={HOW_REEFILL_WORKS[0].image}
+                aspectClass="aspect-[16/10]"
+                objectPosition="object-[center_20%]"
+                sizes="(min-width: 1024px) 640px, 100vw"
+              />
             </div>
-            <div className="border-t border-hairline px-6 py-5 sm:px-8">
-              <ActionLink
-                href={delivery.href}
-                variant="outline"
-                className="w-full min-[460px]:w-auto"
-              >
-                {delivery.ctaLabel}
-              </ActionLink>
-            </div>
-          </article>
-
-          {/* 02: Food Collection — Dark Espresso Panel, Copy Top & Photo Framed Below */}
-          <article className="flex flex-col justify-between overflow-hidden rounded-[8px] border border-gold/30 border-t-[3px] border-t-gold bg-deep-brown text-cream shadow-xs">
-            <div className="p-6 sm:p-8">
-              <p className="text-[12.5px] font-semibold uppercase tracking-[0.07em] text-gold">
-                {collection.eyebrow}
+            <div className="lg:col-span-5">
+              <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                {HOW_REEFILL_WORKS[0].eyebrow}
               </p>
-              <h3 className="mt-2 font-editorial text-[26px] font-semibold leading-[1.18] text-cream sm:text-[32px]">
-                {collection.title}
+              <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px] lg:text-[36px]">
+                {HOW_REEFILL_WORKS[0].title}
               </h3>
-              <p className="mt-3 text-base leading-[1.68] text-cream/85 sm:text-[16.5px]">
-                {collection.description}
+              <p className="mt-4 max-w-[48ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+                {HOW_REEFILL_WORKS[0].description}
               </p>
-              <div className="mt-6">
+              <div className="mt-7">
                 <ActionLink
-                  href={collection.href}
-                  variant="gold"
+                  href={HOW_REEFILL_WORKS[0].href}
+                  variant="brown"
                   className="w-full min-[460px]:w-auto"
                 >
-                  {collection.ctaLabel}
+                  {HOW_REEFILL_WORKS[0].ctaLabel}
                 </ActionLink>
               </div>
             </div>
-            <div className="p-4 pt-0 sm:p-6 sm:pt-0">
+          </article>
+
+          {/* 02 · Food Collection: Distinct 5:7 Cream architectural inset composition */}
+          <article className="grid grid-cols-1 items-center gap-8 border-t border-hairline pt-12 lg:grid-cols-12 lg:gap-14 lg:pt-14">
+            <div className="order-2 lg:order-1 lg:col-span-5">
+              <p className="inline-block border-l-2 border-deep-brown pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                {HOW_REEFILL_WORKS[1].eyebrow}
+              </p>
+              <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px] lg:text-[36px]">
+                {HOW_REEFILL_WORKS[1].title}
+              </h3>
+              <p className="mt-4 max-w-[48ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+                {HOW_REEFILL_WORKS[1].description}
+              </p>
+              <div className="mt-7">
+                <ActionLink
+                  href={HOW_REEFILL_WORKS[1].href}
+                  variant="outline"
+                  className="w-full min-[460px]:w-auto"
+                >
+                  {HOW_REEFILL_WORKS[1].ctaLabel}
+                </ActionLink>
+              </div>
+            </div>
+            <div className="order-1 rounded-[6px] border border-deep-brown/12 bg-cream p-4 min-[375px]:p-5 sm:p-7 lg:order-2 lg:col-span-7">
               <EditorialImage
-                image={collection.image}
+                image={HOW_REEFILL_WORKS[1].image}
                 aspectClass="aspect-[4/3]"
                 objectPosition="object-[center_20%]"
-                sizes="(min-width: 768px) 520px, 100vw"
+                sizes="(min-width: 1024px) 600px, 100vw"
+                caption="Prepared fresh for direct restaurant counter pickup across Visakhapatnam and Anakapalli."
               />
             </div>
           </article>
         </div>
 
         {/* Integrated Restaurant POS & Customer Rewards summary */}
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:mt-14 lg:grid-cols-12">
-          <div className="rounded-[6px] border border-deep-brown/12 bg-white p-6 sm:p-8 lg:col-span-7">
+        <div className="mt-14 grid grid-cols-1 gap-10 border-t border-hairline pt-12 min-[600px]:mt-12 min-[600px]:border-t-0 min-[600px]:pt-0 lg:grid-cols-12 lg:gap-8">
+          <div className="min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-7 lg:col-span-7">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                 <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
@@ -131,11 +126,11 @@ export function HomeServicesOverview() {
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
             </div>
-            <ul className="mt-4 grid grid-cols-1 gap-6 min-[600px]:mt-3 min-[600px]:grid-cols-3 min-[600px]:gap-5">
+            <ul className="mt-4 grid grid-cols-1 gap-6 min-[600px]:mt-3 min-[600px]:grid-cols-3 min-[600px]:gap-4">
               {APPROVED_REWARDS.map((reward) => (
                 <li
                   key={reward.title}
-                  className="border-t border-hairline pt-4 min-[600px]:border-l min-[600px]:border-t-0 min-[600px]:pl-5 min-[600px]:pt-0 first:border-0 first:pl-0 first:pt-0"
+                  className="border-t border-hairline pt-4 min-[600px]:border-l min-[600px]:border-t-0 min-[600px]:pl-4 min-[600px]:pt-0 first:border-0 first:pl-0 first:pt-0"
                 >
                   <p className="font-editorial text-[20px] font-semibold leading-snug text-deep-brown sm:text-[18px]">
                     {reward.title}
@@ -148,7 +143,7 @@ export function HomeServicesOverview() {
             </ul>
           </div>
 
-          <div className="flex flex-col justify-between rounded-[6px] border border-deep-brown/12 bg-white p-6 sm:p-8 lg:col-span-5">
+          <div className="flex flex-col justify-between border-t border-hairline pt-8 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream-soft min-[600px]:p-6 sm:p-7 lg:col-span-5">
             <div>
               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
                 <Cpu className="h-4 w-4 text-gold" aria-hidden="true" />

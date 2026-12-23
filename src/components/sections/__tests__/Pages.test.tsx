@@ -272,7 +272,7 @@ describe("Reefill public pages & scope compliance", () => {
     homeRender.container.querySelectorAll("img").forEach((img) => {
       const src = img.getAttribute("src") ?? "";
       if (!src.includes("/images/editorial/")) return;
-      if (src.includes("hero-handoff-v7.jpg")) {
+      if (src.includes("hero-handoff-v8.jpg")) {
         homeHeroSrcs.add(src);
       } else {
         homeOtherSrcs.push(src);
@@ -294,6 +294,6 @@ describe("Reefill public pages & scope compliance", () => {
       });
     }
 
-    expect(seenSrcs.size).toBe(15);
+    expect(seenSrcs.size).toBe(16);
   });
 });

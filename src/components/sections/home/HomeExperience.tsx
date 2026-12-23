@@ -28,10 +28,10 @@ const ECOSYSTEM_PARTICIPANTS = [
 
 export function HomeExperience() {
   return (
-    <section className="bg-white py-14 md:py-20 lg:py-24">
+    <section className="bg-cream-soft py-16 md:py-20 lg:py-24">
       <Container>
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-          {/* Editorial manifesto column */}
+          {/* Editorial copy left */}
           <div className="lg:col-span-5">
             <SectionHeading
               eyebrow="What is Reefill?"
@@ -53,7 +53,7 @@ export function HomeExperience() {
             </div>
           </div>
 
-          {/* Wide architectural dining pass showcase */}
+          {/* Wide architectural dining room photograph right */}
           <div className="lg:col-span-7">
             <EditorialImage
               image={PREVIEW_IMAGES.whatIsReefillDining}
@@ -64,22 +64,17 @@ export function HomeExperience() {
           </div>
         </div>
 
-        {/* 3-column architectural participant index */}
-        <ul className="mt-12 grid grid-cols-1 divide-y divide-hairline border-y border-hairline md:grid-cols-3 md:divide-x md:divide-y-0 lg:mt-14">
+        {/* 3-column architectural participant strip */}
+        <ul className="mt-12 grid grid-cols-1 gap-8 border-t border-hairline pt-10 md:grid-cols-3 md:gap-10 lg:mt-14 lg:pt-12">
           {ECOSYSTEM_PARTICIPANTS.map((item, idx) => {
             const Icon = item.icon;
             return (
-              <li
-                key={item.title}
-                className={`py-6 md:py-8 ${
-                  idx === 0 ? "md:pr-8" : idx === 1 ? "md:px-8" : "md:pl-8"
-                }`}
-              >
+              <li key={item.title} className="border-t-2 border-t-gold pt-5">
                 <div className="flex items-center justify-between gap-3">
                   <span className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
                     0{idx + 1} &middot; Ecosystem Role
                   </span>
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream-soft text-warm-brown">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
                     <Icon className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </div>

@@ -9,80 +9,40 @@ export function DlpView() {
 
   return (
     <>
-      {/* Split Hero with Immediate Desk Panel */}
+      {/* Hero */}
       <section className="bg-cream py-12 md:py-16 lg:py-20">
         <Container>
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-7">
-              <SectionHeading
-                as="h1"
-                eyebrow={`Business Expansion · ${VERIFIED_CONTACT.companyName}`}
-                heading={APPROVED_DLP_PROGRAM.heading}
-                description={APPROVED_DLP_PROGRAM.intro}
-              />
-              <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
-                <ActionLink
-                  href="#apply-dlp"
-                  variant="gold"
-                  className="w-full min-[460px]:w-auto"
-                >
-                  Apply to Become a District Level Partner
-                </ActionLink>
-                <ActionLink
-                  href="#dlp-role"
-                  variant="outline"
-                  className="w-full min-[460px]:w-auto"
-                >
-                  Your Role as a DLP
-                </ActionLink>
-                <ActionLink href="/partners" variant="link">
-                  Back to Partner With Us
-                </ActionLink>
-              </div>
-            </div>
-
-            <div className="rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white p-6 shadow-xs sm:p-8 lg:col-span-5">
-              <p className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
-                Program Snapshot
-              </p>
-              <dl className="mt-4 divide-y divide-hairline">
-                <div className="py-3.5 first:pt-0">
-                  <dt className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                    Proven Playbook
-                  </dt>
-                  <dd className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
-                    Visakhapatnam &amp; Anakapalli model
-                  </dd>
-                </div>
-                <div className="py-3.5">
-                  <dt className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                    Technology Suite
-                  </dt>
-                  <dd className="mt-1 font-editorial text-lg font-semibold text-deep-brown">
-                    Customer app, Self-Collect &amp; Integrated POS
-                  </dd>
-                </div>
-                <div className="py-3.5 last:pb-0">
-                  <dt className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
-                    Expansion Desk Line
-                  </dt>
-                  <dd className="mt-1">
-                    <a
-                      href={`tel:${expansionPhone.replace(/\s+/g, "")}`}
-                      className="inline-flex min-h-[44px] items-center gap-2 font-editorial text-lg font-semibold tabular-nums text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
-                    >
-                      <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-                      <span>{expansionPhone}</span>
-                    </a>
-                  </dd>
-                </div>
-              </dl>
+          <div className="max-w-[66ch]">
+            <SectionHeading
+              as="h1"
+              eyebrow={`Business Expansion · ${VERIFIED_CONTACT.companyName}`}
+              heading={APPROVED_DLP_PROGRAM.heading}
+              description={APPROVED_DLP_PROGRAM.intro}
+            />
+            <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+              <ActionLink
+                href="#apply-dlp"
+                variant="gold"
+                className="w-full min-[460px]:w-auto"
+              >
+                Apply to Become a District Level Partner
+              </ActionLink>
+              <ActionLink
+                href="#dlp-role"
+                variant="outline"
+                className="w-full min-[460px]:w-auto"
+              >
+                Your Role as a DLP
+              </ActionLink>
+              <ActionLink href="/partners" variant="link">
+                Back to Partner With Us
+              </ActionLink>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* Why Become a DLP — Hairline Architectural Grid */}
+      {/* Why Become a DLP */}
       <section id="why-dlp" className="scroll-mt-8 bg-white py-14 md:py-20">
         <Container>
           <SectionHeading
@@ -91,21 +51,19 @@ export function DlpView() {
             description="Introduce Reefill’s tested Visakhapatnam and Anakapalli operating model to hospitality businesses in your district."
           />
 
-          <div className="mt-10 grid grid-cols-1 divide-y divide-hairline border-y border-hairline md:grid-cols-2 md:divide-y-0">
+          <div className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:gap-8">
             {APPROVED_DLP_PROGRAM.highlights.map((item, idx) => (
               <article
                 key={item.title}
-                className={`py-6 md:p-8 ${
-                  idx % 2 === 1 ? "md:border-l md:border-hairline" : ""
-                } ${idx >= 2 ? "md:border-t md:border-hairline" : ""}`}
+                className="rounded-[4px] border border-deep-brown/12 border-t-2 border-t-gold bg-cream-soft p-6 sm:p-7"
               >
-                <span className="inline-block border-b-2 border-gold pb-0.5 text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+                <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
                   0{idx + 1}
                 </span>
-                <h2 className="mt-3 font-editorial text-xl font-semibold text-deep-brown sm:text-2xl">
+                <h2 className="mt-2 font-editorial text-xl font-semibold text-deep-brown sm:text-2xl">
                   {item.title}
                 </h2>
-                <p className="mt-2.5 max-w-[46ch] text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
+                <p className="mt-2.5 text-[15px] leading-[1.65] text-warm-brown">
                   {item.description}
                 </p>
               </article>
@@ -114,7 +72,7 @@ export function DlpView() {
         </Container>
       </section>
 
-      {/* Your Role as a DLP — Clean Horizontal Step Bar */}
+      {/* Your Role as a DLP */}
       <section
         id="dlp-role"
         className="scroll-mt-8 border-t border-hairline bg-cream-soft py-14 md:py-20"
@@ -126,16 +84,19 @@ export function DlpView() {
             description={APPROVED_DLP_PROGRAM.roleIntro}
           />
 
-          <ol className="mt-10 grid grid-cols-1 divide-y divide-hairline border-y border-hairline bg-white lg:grid-cols-4 lg:divide-x lg:divide-y-0">
+          <ol className="mt-10 grid grid-cols-1 gap-6 min-[600px]:grid-cols-2 lg:grid-cols-4">
             {APPROVED_DLP_PROGRAM.roleSteps.map((step) => (
-              <li key={step.index} className="p-6 sm:p-7">
-                <span className="inline-block border-b-2 border-gold pb-0.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
+              <li
+                key={step.index}
+                className="rounded-[4px] border border-deep-brown/12 bg-white p-6"
+              >
+                <span className="text-[12.5px] font-semibold uppercase tracking-[0.08em] text-gold">
                   {step.index}
                 </span>
-                <h3 className="mt-3 font-editorial text-xl font-semibold leading-snug text-deep-brown">
+                <h3 className="mt-2 font-editorial text-xl font-semibold leading-snug text-deep-brown">
                   {step.title}
                 </h3>
-                <p className="mt-2.5 text-[15px] leading-[1.62] text-warm-brown">
+                <p className="mt-2.5 text-[15px] leading-[1.6] text-warm-brown">
                   {step.description}
                 </p>
               </li>
