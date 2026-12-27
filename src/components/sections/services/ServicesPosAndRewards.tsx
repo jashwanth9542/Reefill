@@ -1,6 +1,7 @@
 import { Cpu, Gift } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { ActionLink } from "@/components/ui/ActionLink";
+import { RestaurantPosIllustration } from "@/components/ui/ReefillIllustrations";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { APPROVED_REWARDS } from "@/lib/content";
 
@@ -28,10 +29,10 @@ export function ServicesPosAndRewards() {
       {/* 03: Restaurant POS Offering */}
       <section
         id="restaurant-pos"
-        className="scroll-mt-8 border-t border-hairline bg-cream-soft py-16 md:py-20"
+        className="scroll-mt-8 border-t border-hairline bg-cream-soft py-10 md:py-16"
       >
         <Container>
-          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
               <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
                 <Cpu className="h-5 w-5" aria-hidden="true" />
@@ -41,42 +42,48 @@ export function ServicesPosAndRewards() {
                 heading="All-in-One Restaurant Ordering & POS."
                 description="Beyond customer ordering, Reefill provides integrated Point of Sale (POS) technology so independent local kitchens can manage digital orders and grow independently."
               />
-              <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:gap-3.5">
+              <div className="mt-6 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:gap-3.5">
                 <ActionLink
-                  href="/contact?type=restaurant"
+                  href="/restaurant-partner"
                   variant="brown"
                   className="w-full min-[460px]:w-auto"
                 >
-                  Enquire about Restaurant POS
+                  Restaurant Onboarding
                 </ActionLink>
                 <ActionLink
-                  href="/partners#restaurants"
+                  href="/contact?type=restaurant"
                   variant="outline"
                   className="w-full min-[460px]:w-auto"
                 >
-                  Partner as a Restaurant
+                  Enquire by Phone
                 </ActionLink>
               </div>
             </div>
 
-            <dl className="grid grid-cols-1 gap-4 lg:col-span-7">
-              {POS_CAPABILITIES.map((cap, idx) => (
-                <div
-                  key={cap.title}
-                  className="rounded-[6px] border border-deep-brown/12 border-l-[3px] border-l-gold bg-white p-5 shadow-xs min-[375px]:p-6"
-                >
-                  <dt className="flex items-baseline gap-3 font-editorial text-xl font-semibold text-deep-brown">
-                    <span className="font-sans text-[12.5px] font-semibold uppercase tracking-[0.06em] text-gold">
-                      0{idx + 1}
-                    </span>
-                    <span>{cap.title}</span>
-                  </dt>
-                  <dd className="mt-2 text-base leading-[1.65] text-warm-brown sm:text-[15.5px]">
-                    {cap.detail}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            <div className="space-y-6 lg:col-span-7">
+              <figure>
+                <RestaurantPosIllustration />
+                <figcaption className="mt-2 text-[12.5px] leading-snug text-warm-brown">
+                  Conceptual POS workflow schematic — authentic partner POS
+                  interface captures pending client supply.
+                </figcaption>
+              </figure>
+              <dl className="divide-y divide-hairline border-y border-hairline">
+                {POS_CAPABILITIES.map((cap, idx) => (
+                  <div key={cap.title} className="py-4 sm:py-5">
+                    <dt className="flex items-baseline gap-3 border-l-2 border-gold pl-3.5 font-editorial text-xl font-semibold text-deep-brown">
+                      <span className="font-sans text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                        0{idx + 1}
+                      </span>
+                      <span>{cap.title}</span>
+                    </dt>
+                    <dd className="mt-1.5 pl-4 text-base leading-[1.62] text-warm-brown sm:text-[15.5px]">
+                      {cap.detail}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
           </div>
         </Container>
       </section>
@@ -84,12 +91,12 @@ export function ServicesPosAndRewards() {
       {/* Informational Customer Rewards band */}
       <section
         id="rewards"
-        className="scroll-mt-8 border-t border-gold/25 bg-deep-brown py-14 text-cream min-[375px]:py-16 md:py-20"
+        className="scroll-mt-8 border-t border-gold/25 bg-deep-brown py-10 text-cream md:py-16"
       >
         <Container>
           <div className="flex flex-col justify-between gap-4 border-b border-cream/15 pb-7 lg:flex-row lg:items-end">
             <div>
-              <div className="flex items-center gap-2 text-gold">
+              <div className="flex items-center gap-2 text-gold-on-dark">
                 <Gift className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span className="text-[12.5px] font-semibold uppercase tracking-[0.08em]">
                   Customer Rewards · App Benefits
@@ -106,23 +113,27 @@ export function ServicesPosAndRewards() {
             </p>
           </div>
 
-          <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3 md:gap-6">
+          <div className="mt-8 grid grid-cols-1 divide-y divide-cream/15 border-b border-cream/15 md:grid-cols-3 md:divide-x md:divide-y-0">
             {APPROVED_REWARDS.map((reward, idx) => (
               <article
                 key={reward.title}
-                className="flex flex-col justify-between rounded-[6px] border border-cream/15 border-t-[3px] border-t-gold bg-deep-brown-ink/45 p-5 min-[375px]:p-6"
+                className={`py-6 md:py-4 ${
+                  idx === 0
+                    ? "md:pr-7"
+                    : idx === APPROVED_REWARDS.length - 1
+                      ? "md:pl-7"
+                      : "md:px-7"
+                }`}
               >
-                <div>
-                  <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold">
-                    0{idx + 1} &middot; Member Benefit
-                  </span>
-                  <h3 className="mt-2 font-editorial text-xl font-semibold text-cream">
-                    {reward.title}
-                  </h3>
-                  <p className="mt-2.5 text-[15.5px] leading-[1.65] text-cream/85">
-                    {reward.description}
-                  </p>
-                </div>
+                <span className="text-[12px] font-semibold uppercase tracking-[0.08em] text-gold-on-dark">
+                  0{idx + 1} &middot; Member Benefit
+                </span>
+                <h3 className="mt-2 font-editorial text-xl font-semibold text-cream">
+                  {reward.title}
+                </h3>
+                <p className="mt-2.5 text-[15.5px] leading-[1.65] text-cream/85">
+                  {reward.description}
+                </p>
               </article>
             ))}
           </div>

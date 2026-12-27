@@ -8,7 +8,7 @@ export function ServicesFaq() {
   return (
     <section
       id="faq"
-      className="scroll-mt-8 border-t border-hairline bg-white py-16 md:py-24"
+      className="scroll-mt-8 border-t border-hairline bg-white py-10 md:py-16"
     >
       <Container>
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-14">
@@ -66,7 +66,7 @@ export function ServicesFaq() {
                       {item.question}
                     </span>
                     <ChevronDown
-                      className="h-5 w-5 shrink-0 text-warm-brown"
+                      className="h-5 w-5 shrink-0 text-warm-brown group-open:rotate-180"
                       aria-hidden="true"
                     />
                   </summary>

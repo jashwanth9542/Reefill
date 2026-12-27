@@ -18,12 +18,6 @@ const PARTNER_OVERVIEW_TRACKS = [
     title: "Delivery Partners",
     detail: "Local neighbourhood rider coordination",
   },
-  {
-    href: "#district-partner",
-    index: "03 · Districts",
-    title: "District Level Partner",
-    detail: "Lead city & town expansion with Reefill",
-  },
 ] as const;
 
 export function PartnersHero() {
@@ -34,9 +28,9 @@ export function PartnersHero() {
           <div className="lg:col-span-6">
             <SectionHeading
               as="h1"
-              eyebrow="Partner with us · M/s. Dhanush Techno Systems"
+              eyebrow="Partner With Us · Andhra Pradesh"
               heading="Good food brings people together."
-              description="Reefill partners with independent kitchens through low-to-zero commissions and integrated POS tech, coordinates local delivery riders across Visakhapatnam and Anakapalli, and empowers District Level Partners to expand fair food tech into new districts."
+              description="Operated by M/s. Dhanush Techno Systems — Reefill partners with independent kitchens through low-to-zero commissions and integrated POS tech, and coordinates local delivery riders across Visakhapatnam and Anakapalli."
             />
             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
               <ActionLink
@@ -53,8 +47,8 @@ export function PartnersHero() {
               >
                 For Delivery Partners
               </ActionLink>
-              <ActionLink href="/district-level-partner" variant="link">
-                District Level Partner
+              <ActionLink href="/restaurant-partner" variant="link">
+                Restaurant Onboarding
               </ActionLink>
             </div>
           </div>
@@ -62,16 +56,18 @@ export function PartnersHero() {
           <div className="lg:col-span-6">
             <EditorialImage
               image={PREVIEW_IMAGES.restaurantTeam}
-              aspectClass="aspect-[4/3]"
-              sizes="(min-width: 1024px) 540px, 100vw"
+              aspectClass="aspect-[16/10]"
+              objectPosition="object-[center_26%]"
+              sizes="(min-width: 1024px) 540px, calc(100vw - 32px)"
               priority
+              showIllustrativeLabel
             />
           </div>
         </div>
 
-        {/* 3-track partnership index strip */}
+        {/* 2-track partnership index strip */}
         <div className="mt-10 overflow-hidden rounded-[6px] border border-deep-brown/12 bg-white shadow-xs lg:mt-12">
-          <div className="grid grid-cols-1 divide-y divide-hairline md:grid-cols-3 md:divide-x md:divide-y-0">
+          <div className="grid grid-cols-1 divide-y divide-hairline md:grid-cols-2 md:divide-x md:divide-y-0">
             {PARTNER_OVERVIEW_TRACKS.map((track) => (
               <a
                 key={track.href}
@@ -79,7 +75,7 @@ export function PartnersHero() {
                 className="flex min-h-[64px] items-center justify-between gap-4 px-5 py-4 hover:bg-cream-soft sm:px-6"
               >
                 <div>
-                  <p className="text-[11.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                  <p className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
                     {track.index}
                   </p>
                   <p className="mt-0.5 font-editorial text-lg font-semibold text-deep-brown">

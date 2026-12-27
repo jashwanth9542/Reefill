@@ -1,0 +1,69 @@
+{
+  "domChecks": {
+    "h1Count": 1,
+    "h1Text": "Good food. Closer to you.",
+    "hasLocationStripText": false,
+    "hasHeaderLocationBar": false,
+    "hasSearchInput": false,
+    "brokenImgs": 0,
+    "totalImgs": 17,
+    "deliveryHref": "/services#delivery",
+    "collectionHref": "/services#collection"
+  },
+  "vpResults": [
+    {
+      "viewport": "320x568",
+      "overflowPx": 0,
+      "scrollH": 3877
+    },
+    {
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollH": 3318
+    },
+    {
+      "viewport": "375x812",
+      "overflowPx": 0,
+      "scrollH": 3321
+    },
+    {
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollH": 3362
+    },
+    {
+      "viewport": "430x932",
+      "overflowPx": 0,
+      "scrollH": 3429
+    },
+    {
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollH": 2974
+    },
+    {
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollH": 3598
+    },
+    {
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollH": 3341
+    },
+    {
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollH": 3341
+    },
+    {
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollH": 3341
+    }
+  ],
+  "interactions": {
+    "filteredCards": 1,
+    "defaultFeaturedCards": 3
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "homeAudit": {
+    "h1Count": 1,
+    "h1Text": "What are you craving today?",
+    "brokenImgs": 0,
+    "totalImgs": 17,
+    "deliveryHref": "/services#delivery",
+    "collectionHref": "/services#collection",
+    "onboardingHref": "/restaurant-partner"
+  },
+  "homeVpResults": [
+    {
+      "viewport": "320x568",
+      "overflowPx": 0,
+      "scrollH": 9930
+    },
+    {
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollH": 9438
+    },
+    {
+      "viewport": "375x812",
+      "overflowPx": 0,
+      "scrollH": 9356
+    },
+    {
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollH": 9359
+    },
+    {
+      "viewport": "430x932",
+      "overflowPx": 0,
+      "scrollH": 9283
+    },
+    {
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollH": 6448
+    },
+    {
+      "viewport": "820x1180",
+      "overflowPx": 0,
+      "scrollH": 6383
+    },
+    {
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollH": 5187
+    },
+    {
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollH": 4813
+    },
+    {
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollH": 4813
+    },
+    {
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollH": 4813
+    }
+  ],
+  "interactions": {
+    "afterCatFilter": 1,
+    "afterResetCat": 6,
+    "afterSearchCount": 1,
+    "afterSearchTitle": "Bayleaf Tiffin House",
+    "exploreQueryCards": 1
+  }
+}

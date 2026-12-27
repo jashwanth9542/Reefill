@@ -13,7 +13,10 @@ interface PartnerFeatureProps {
   highlights: { title: string; detail: string }[];
   ctaLabel: string;
   ctaHref: string;
+  secondaryCtaLabel?: string;
+  secondaryCtaHref?: string;
   reverse?: boolean;
+  frameImage?: boolean;
 }
 
 export function PartnerFeature({
@@ -25,7 +28,10 @@ export function PartnerFeature({
   highlights,
   ctaLabel,
   ctaHref,
+  secondaryCtaLabel,
+  secondaryCtaHref,
   reverse = false,
+  frameImage = false,
 }: PartnerFeatureProps) {
   return (
     <article
@@ -33,12 +39,21 @@ export function PartnerFeature({
       className="grid scroll-mt-8 grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-14"
     >
       <div className={`lg:col-span-7 ${reverse ? "lg:order-2" : "lg:order-1"}`}>
-        <EditorialImage
-          image={image}
-          sizes="(min-width: 1024px) 640px, 100vw"
-          aspectClass="aspect-[16/10]"
-          objectPosition="object-[center_20%]"
-        />
+        <div
+          className={
+            frameImage
+              ? "rounded-[4px] border border-deep-brown/12 bg-cream p-3 sm:p-5"
+              : ""
+          }
+        >
+          <EditorialImage
+            image={image}
+            sizes="(min-width: 1024px) 760px, calc(100vw - 32px)"
+            aspectClass="aspect-[16/10]"
+            objectPosition="object-[center_22%]"
+            showIllustrativeLabel
+          />
+        </div>
       </div>
       <div className={`lg:col-span-5 ${reverse ? "lg:order-1" : "lg:order-2"}`}>
         <SectionHeading eyebrow={eyebrow} heading={heading} as="h2" />
@@ -61,7 +76,7 @@ export function PartnerFeature({
           ))}
         </dl>
 
-        <div className="mt-8">
+        <div className="mt-7 flex flex-col gap-3 min-[460px]:flex-row min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-4">
           <ActionLink
             href={ctaHref}
             variant="brown"
@@ -69,6 +84,11 @@ export function PartnerFeature({
           >
             {ctaLabel}
           </ActionLink>
+          {secondaryCtaLabel && secondaryCtaHref && (
+            <ActionLink href={secondaryCtaHref} variant="link">
+              {secondaryCtaLabel}
+            </ActionLink>
+          )}
         </div>
       </div>
     </article>

@@ -1,0 +1,125 @@
+{
+  "auditedAt": "2026-12-26T09:15:50.921Z",
+  "consoleErrors": [],
+  "pageExceptions": [],
+  "deadLinks": [],
+  "placeholderHrefViolations": [],
+  "keyboardNavigation": {
+    "tabbedOrder": [
+      {
+        "tag": "a",
+        "text": "Skip to main content",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "Reefill — Home",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "About",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "Services",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "Explore",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "Partners",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      },
+      {
+        "tag": "a",
+        "text": "Contact",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "tabIndex": 0
+      }
+    ],
+    "checkoutFormA11y": {
+      "nameInvalid": true,
+      "errorLinkedInDom": true,
+      "notesAllowsOutline": true
+    },
+    "landmarks": {
+      "hasBanner": true,
+      "hasNavigation": true,
+      "hasMain": true,
+      "hasContentInfo": true
+    }
+  },
+  "performance": {
+    "mobile390_unthrottled": {
+      "ttfbMs": 5,
+      "fcpMs": 0,
+      "lcpMs": 56,
+      "tbtMs": 0,
+      "cls": 0,
+      "simulatedClickNextPaintMs": 19,
+      "totalRequests": 40,
+      "jsKB": 168,
+      "imgKB": 91
+    },
+    "mobile390_4xCPU_4G": {
+      "ttfbMs": 152,
+      "fcpMs": 0,
+      "lcpMs": 528,
+      "tbtMs": 2,
+      "cls": 0,
+      "simulatedClickNextPaintMs": 32,
+      "totalRequests": 40,
+      "jsKB": 168,
+      "imgKB": 91
+    },
+    "desktop1440_unthrottled": {
+      "ttfbMs": 8,
+      "fcpMs": 0,
+      "lcpMs": 76,
+      "tbtMs": 0,
+      "cls": 0.0005,
+      "simulatedClickNextPaintMs": 6,
+      "totalRequests": 52,
+      "jsKB": 171,
+      "imgKB": 108
+    }
+  },
+  "axeTotalViolations": 0,
+  "axeScans": 22,
+  "responsiveSummary": {
+    "totalChecks": 121,
+    "overflowFailures": 0,
+    "brokenImgs": 0,
+    "h1Failures": 0,
+    "navWraps": 0,
+    "animations": 0,
+    "undersizedTargets": 0,
+    "smallTextsUnder12px": 0
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "axe": [
+    {
+      "route": "/",
+      "violations": [],
+      "passesCount": 24,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/about",
+      "violations": [],
+      "passesCount": 24,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/mission",
+      "violations": [],
+      "passesCount": 24,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/services",
+      "violations": [],
+      "passesCount": 25,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/partners",
+      "violations": [],
+      "passesCount": 24,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/contact",
+      "violations": [],
+      "passesCount": 22,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/explore",
+      "violations": [],
+      "passesCount": 26,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/explore/restaurants/waltair-spice-kitchen",
+      "violations": [],
+      "passesCount": 23,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/explore/cart",
+      "violations": [],
+      "passesCount": 22,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/explore/checkout",
+      "violations": [],
+      "passesCount": 22,
+      "incompleteCount": 0
+    },
+    {
+      "route": "/restaurant-partner",
+      "violations": [],
+      "passesCount": 26,
+      "incompleteCount": 0
+    }
+  ],
+  "lighthouseMobile": {
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 66
+    },
+    "metrics": {
+      "fcp": "0.9 s",
+      "lcp": "1.8 s",
+      "tbt": "170 ms",
+      "cls": "0",
+      "si": "0.9 s"
+    },
+    "failing": [
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "score": 0.62,
+        "displayValue": "210 ms"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "score": 0.89,
+        "displayValue": "3.8 s"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 28 KiB"
+      },
+      {
+        "id": "is-crawlable",
+        "title": "Page is blocked from indexing",
+        "score": 0
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 14 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 130 ms"
+      }
+    ]
+  },
+  "lighthouseDesktop": {
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 66
+    },
+    "metrics": {
+      "fcp": "0.3 s",
+      "lcp": "0.3 s",
+      "tbt": "30 ms",
+      "cls": "0",
+      "si": "0.4 s"
+    },
+    "failing": [
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 28 KiB"
+      },
+      {
+        "id": "is-crawlable",
+        "title": "Page is blocked from indexing",
+        "score": 0
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 14 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0.5
+      }
+    ]
+  }
+}

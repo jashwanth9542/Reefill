@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reefill Audit Phase 3 — Before vs After Visual Previews</title>
+    <style>
+      :root {
+        --cream: #fdf1de;
+        --cream-soft: #faf3e8;
+        --deep-brown: #55220f;
+        --deep-brown-ink: #3d1708;
+        --warm-brown: #71320f;
+        --gold: #b08a3f;
+        --gold-on-dark: #e2c17a;
+        --white: #ffffff;
+        --hairline: rgba(85, 34, 15, 0.16);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 24px 64px;
+        background: var(--cream-soft);
+        color: var(--deep-brown);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 1220px;
+        margin: 0 auto;
+      }
+      header {
+        border-bottom: 2px solid var(--gold);
+        padding-bottom: 20px;
+        margin-bottom: 32px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--warm-brown);
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: 34px;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-family: Georgia, serif;
+        font-size: 24px;
+        margin: 0 0 8px;
+      }
+      .comparison {
+        background: var(--white);
+        border: 1px solid var(--hairline);
+        border-radius: 6px;
+        padding: 24px;
+        margin-bottom: 28px;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 24px;
+        margin-top: 18px;
+      }
+      .panel {
+        border: 1px solid var(--hairline);
+        border-radius: 4px;
+        padding: 18px;
+        background: var(--cream-soft);
+      }
+      .panel.after {
+        border-top: 3px solid var(--gold);
+        background: var(--cream);
+      }
+      .tag {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 3px 8px;
+        border-radius: 3px;
+        margin-bottom: 10px;
+      }
+      .tag.before {
+        background: var(--white);
+        border: 1px solid var(--hairline);
+        color: var(--warm-brown);
+      }
+      .tag.after {
+        background: var(--deep-brown);
+        color: var(--gold-on-dark);
+      }
+      .wire-box {
+        background: var(--white);
+        border: 1px solid var(--hairline);
+        padding: 10px 12px;
+        margin-bottom: 8px;
+        font-size: 13px;
+      }
+      .wire-box.dup {
+        border-left: 3px solid var(--warm-brown);
+        background: #f5e6cf;
+      }
+      .wire-box.dark {
+        background: var(--deep-brown-ink);
+        color: var(--cream);
+        border-color: var(--gold);
+      }
+      .footer-demo {
+        background: var(--deep-brown-ink);
+        color: var(--cream);
+        padding: 16px;
+        border-radius: 4px;
+        font-size: 13px;
+      }
+      .btn-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 8px 10px;
+        border-radius: 4px;
+        font-weight: 600;
+        text-align: center;
+      }
+      .btn-outline {
+        border: 1px solid rgba(253, 241, 222, 0.35);
+        color: var(--cream);
+      }
+      .btn-gold {
+        background: var(--gold);
+        color: var(--deep-brown-ink);
+      }
+      .phone-wrap {
+        border: 1px solid rgba(253, 241, 222, 0.2);
+        padding: 10px;
+        margin-top: 12px;
+      }
+      .nowrap {
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <p class="eyebrow">Reefill Audit Phase 3 · Proposed Visual Previews</p>
+        <h1>Before &amp; After Architecture Comparisons</h1>
+        <p>
+          Static visual mockups illustrating P1/P2 layout refinements awaiting
+          approval (source files remain completely untouched).
+        </p>
+      </header>
+
+      <section class="comparison">
+        <p class="eyebrow">Comparison 01 · Homepage Vertical Rhythm</p>
+        <h2>Removing Duplicate Ecosystem Storytelling (390px &amp; 1440px)</h2>
+        <div class="cols">
+          <div class="panel">
+            <span class="tag before">Current Before (9,046px Desktop / 15,637px Mobile)</span>
+            <div class="wire-box">1. Split Hero + 3 Pillars</div>
+            <div class="wire-box dup">
+              2. What Is Reefill? + <strong>3 Ecosystem Role Blocks</strong> (Customers, Restaurants, Riders)
+            </div>
+            <div class="wire-box">3. Local Presence + 3 Demo Restaurant Cards</div>
+            <div class="wire-box">4. Food Delivery + Self-Collect + Rewards &amp; POS</div>
+            <div class="wire-box dup">
+              5. Three Distinct Communities: <strong>Repeats Customers, Restaurants, Riders</strong> again with 3 large photos
+            </div>
+            <div class="wire-box dark">6. Mission / Brand Trust Dark Band</div>
+            <div class="wire-box">7. Discover More (4 Cards)</div>
+          </div>
+
+          <div class="panel after">
+            <span class="tag after">Proposed After (~5,800px Desktop / ~9,800px Mobile)</span>
+            <div class="wire-box">1. Split Hero + 3 Pillars (Hero image eager `priority`)</div>
+            <div class="wire-box">
+              2. What Is Reefill? Editorial Spread + Dining Room Photo (cleanly introduces network without repeating 3 role blocks)
+            </div>
+            <div class="wire-box">3. Visakhapatnam Presence + Food Discovery Demo Preview</div>
+            <div class="wire-box">4. Food Delivery vs. Self-Collect + Rewards &amp; POS</div>
+            <div class="wire-box">
+              5. Three Distinct Communities (Customers, Restaurant Partners, Delivery Partners — single authoritative showcase)
+            </div>
+            <div class="wire-box dark">6. Mission / Brand Trust + App Download Slot (when store URLs approved)</div>
+            <div class="wire-box">7. Discover More Closing Band</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="comparison">
+        <p class="eyebrow">Comparison 02 · Footer Alignment &amp; Phone Wrapping</p>
+        <h2>Fixing 390px Uneven Buttons &amp; 1440px Split Phone Numbers</h2>
+        <div class="cols">
+          <div class="panel">
+            <span class="tag before">Current Before (Captured on explore-390 &amp; services-1440)</span>
+            <div class="footer-demo">
+              <strong>390px Mobile CTA Row:</strong>
+              <div class="btn-row">
+                <div class="btn btn-outline">Explore Food<br />(Demo)</div>
+                <div class="btn btn-gold">Partner With Us &rarr;</div>
+              </div>
+              <div class="phone-wrap">
+                <strong>1440px Contact Panel (narrow 0.9fr col):</strong><br />
+                <u>+91<br />9515080666</u> (splits country code from number)
+              </div>
+            </div>
+          </div>
+
+          <div class="panel after">
+            <span class="tag after">Proposed After</span>
+            <div class="footer-demo">
+              <strong>390px Mobile CTA Row (Balanced single-line labels):</strong>
+              <div class="btn-row">
+                <div class="btn btn-outline">Explore Food</div>
+                <div class="btn btn-gold">Partner With Us &rarr;</div>
+              </div>
+              <div class="phone-wrap">
+                <strong>1440px Contact Panel (`grid-cols-[1.15fr_1fr]` + `nowrap`):</strong><br />
+                <span class="nowrap"><u>+91 9515080666</u></span> (stays unbroken on one line)
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="comparison">
+        <p class="eyebrow">Comparison 03 · Services &amp; Explore Touch Targets</p>
+        <h2>Eliminating Services Reward Duplication &amp; Raising Card Targets to 44px+</h2>
+        <div class="cols">
+          <div class="panel">
+            <span class="tag before">Current Before</span>
+            <div class="wire-box dup">
+              <strong>/services:</strong> Customer Rewards appears in dark `#rewards` band AND repeats 100px below in `ServicesComparison`.
+            </div>
+            <div class="wire-box">
+              <strong>/explore mobile cards:</strong> Dish title `&lt;a&gt;` is 32px tall (&lt;44px); sample dish `"Bamboo-Steamed Veg Momos (..."` truncates.
+            </div>
+          </div>
+
+          <div class="panel after">
+            <span class="tag after">Proposed After</span>
+            <div class="wire-box">
+              <strong>/services:</strong> `#rewards` owns Member Benefits exclusively; `ServicesComparison` bottom strip shows 3 distinct practical everyday meal occasions without duplicate copy.
+            </div>
+            <div class="wire-box">
+              <strong>/explore mobile cards:</strong> Restaurant title link wraps with `min-h-[44px]`, crisp separate badges for Area &amp; Fulfillment, full readable sample dish names (`line-clamp-2` instead of harsh mid-word cut).
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

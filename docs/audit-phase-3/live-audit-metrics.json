@@ -1,0 +1,1431 @@
+{
+  "matrixResults": [
+    {
+      "route": "/",
+      "title": "Reefill — Connecting Local Food to Your Everyday Life",
+      "h1Count": 1,
+      "h1Text": "Connecting local food to your everyday life.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Fdemo%2Fdemo-biryani.jpg&w=3840&q=75",
+          "alt": "Illustrative photograph of steamed basmati biryani served in a matte clay handi pot with raita on warm teak wood.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 357,
+          "h": 267
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fdemo%2Fdemo-tiffin.jpg&w=3840&q=75",
+          "alt": "Illustrative photograph of crisp golden masala dosa with fresh chutneys and hot sambar on sunlit wood.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 357,
+          "h": 268
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fdemo%2Fdemo-indo-asian.jpg&w=3840&q=75",
+          "alt": "Illustrative photograph of steamed momos in a bamboo steamer beside Hakka noodles and chilli paneer.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 357,
+          "h": 267
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Feditorial%2Fdelivery-doorstep-v8.jpg&w=3840&q=75",
+          "alt": "A friendly delivery partner in a charcoal jacket handing a neatly folded unbranded kraft paper food bag across a sunlit teak apartment doorway to a smiling woman.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 642,
+          "h": 401
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Feditorial%2Fcollection-counter-v8.jpg&w=3840&q=75",
+          "alt": "A restaurant host in an olive shirt and dark apron passing a twine-handle kraft paper bag across a cream stone and fluted timber pickup counter to a smiling guest in a linen kurta.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 584,
+          "h": 438
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Feditorial%2Fcustomers-table-v8.jpg&w=3840&q=75",
+          "alt": "Three young Indian friends laughing warmly at a sunlit window table while sharing steamed momos in a bamboo basket, wok-tossed noodles, curry, and blistered garlic naan.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 645,
+          "h": 484
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Feditorial%2Fkitchen-plating-v8.jpg&w=3840&q=75",
+          "alt": "An Indian chef in a charcoal cotton apron carefully plating steaming Hakka noodles and crispy paneer stir-fry into ceramic bowls at a commercial stainless pass.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 542,
+          "h": 407
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Feditorial%2Frider-street-v8.jpg&w=3840&q=75",
+          "alt": "A helmeted delivery partner carrying an unbranded matte black parcel pack riding his scooter beside a sunlit cream wall draped in blooming magenta bougainvillea.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 542,
+          "h": 407
+        }
+      ],
+      "totalImgs": 14,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 16689,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 15681,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 15637,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 15392,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 12249,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 12355,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 9264,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 9046,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 9046,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 9046,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "title": "About Us & Our Mission | Reefill",
+      "h1Count": 1,
+      "h1Text": "Vizag’s Own Food Ordering Platform — Honest Prices, Happy Kitchens.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Feditorial%2Fkitchen-counter-v8.jpg&w=3840&q=75",
+          "alt": "Three neatly twine-tied kraft paper takeaway boxes beside stoneware bowls of steamed veg momos, Hakka noodles, chilli chutney, and charred naan on sunlit oak wood.",
+          "ariaHidden": null,
+          "complete": false,
+          "naturalWidth": 0,
+          "w": 447,
+          "h": 335
+        }
+      ],
+      "totalImgs": 6,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 12117,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 11281,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 11296,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 10831,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 8283,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 8121,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 7303,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 6987,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 6987,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 6987,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/mission",
+      "title": "Our Mission | Reefill",
+      "h1Count": 1,
+      "h1Text": "Protecting Local Margins. Serving Honest Meals.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 4,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 5715,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 4934,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 4934,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 4688,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 3827,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 3726,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 3085,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 2930,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 2930,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 2930,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/services",
+      "title": "Our Services | Reefill",
+      "h1Count": 1,
+      "h1Text": "Food that fits your day.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 7,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 10572,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 9851,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 9800,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 9469,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 8186,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 8204,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 5734,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 5305,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 5305,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 5305,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/partners",
+      "title": "Partner With Us | Reefill",
+      "h1Count": 1,
+      "h1Text": "Good food brings people together.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 7,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 6514,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 6083,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 6077,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 5868,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 5784,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 5756,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 4380,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 4079,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 4079,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 4079,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "title": "Contact Us | Reefill",
+      "h1Count": 1,
+      "h1Text": "Contact Us.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 5,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 5882,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 5338,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 5316,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 5273,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 4198,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 4210,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 3137,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 3080,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 3080,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 3080,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/explore",
+      "title": "Explore Food & Demo Restaurants | Reefill",
+      "h1Count": 1,
+      "h1Text": "Explore local flavours.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 10,
+      "smallTargetsCount": 7,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Waltair Spice Kitchen",
+          "w": 235,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Bayleaf Tiffin House",
+          "w": 220,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Kailash Wok & Momos",
+          "w": 247,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Coastal Claypot Meals",
+          "w": 241,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Bhimili Charcoal Table",
+          "w": 251,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Maddilapalem Roast & Chai",
+          "w": 307,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 7341,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 6915,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 7004,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 6963,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 4276,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 4335,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 3151,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 3116,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 3116,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 3116,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/explore/restaurants/waltair-spice-kitchen",
+      "title": "Waltair Spice Kitchen — Demo Menu | Reefill",
+      "h1Count": 1,
+      "h1Text": "Waltair Spice Kitchen",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 9,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 4726,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 4205,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 4235,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 4021,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 3463,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 3502,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 2491,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 2440,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 2440,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 2440,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/explore/cart",
+      "title": "Demo Cart — Reefill Food Discovery | Reefill",
+      "h1Count": 1,
+      "h1Text": "Your Demo Cart",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 4,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 2724,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 2316,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 2364,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 2310,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 2034,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 2034,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 1668,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 1645,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 1645,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 1645,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/explore/checkout",
+      "title": "Checkout Demonstration — Reefill | Reefill",
+      "h1Count": 1,
+      "h1Text": "Checkout Demonstration",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 4,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 3050,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 2566,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 2592,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 2537,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 2126,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 2126,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 1759,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 1714,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 1714,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 1714,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    },
+    {
+      "route": "/restaurant-partner",
+      "title": "Restaurant Partner Onboarding — Reefill | Reefill",
+      "h1Count": 1,
+      "h1Text": "Built for local kitchens to protect every margin.",
+      "h1Font": "playfairDisplay, \"playfairDisplay Fallback\", Georgia, \"Times New Roman\", serif",
+      "bodyFont": "plusJakartaSans, \"plusJakartaSans Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "brokenImgs": [],
+      "totalImgs": 5,
+      "smallTargetsCount": 1,
+      "smallTargetsSample": [
+        {
+          "tag": "A",
+          "text": "Home",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "robotsMeta": "noindex, nofollow",
+      "canonical": null,
+      "failedNetwork": [],
+      "consoleErrors": [],
+      "vpChecks": [
+        {
+          "viewport": "320x568",
+          "w": 320,
+          "scrollW": 320,
+          "overflowPx": 0,
+          "scrollH": 5459,
+          "footerH": 1919,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "375x812",
+          "w": 375,
+          "scrollW": 375,
+          "overflowPx": 0,
+          "scrollH": 5017,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "390x844",
+          "w": 390,
+          "scrollW": 390,
+          "overflowPx": 0,
+          "scrollH": 4968,
+          "footerH": 1555,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "430x932",
+          "w": 430,
+          "scrollW": 430,
+          "overflowPx": 0,
+          "scrollH": 4856,
+          "footerH": 1527,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "768x1024",
+          "w": 768,
+          "scrollW": 753,
+          "overflowPx": 0,
+          "scrollH": 4206,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "820x1180",
+          "w": 820,
+          "scrollW": 805,
+          "overflowPx": 0,
+          "scrollH": 4213,
+          "footerH": 1276,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1024x768",
+          "w": 1024,
+          "scrollW": 1009,
+          "overflowPx": 0,
+          "scrollH": 2888,
+          "footerH": 852,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1280x800",
+          "w": 1280,
+          "scrollW": 1265,
+          "overflowPx": 0,
+          "scrollH": 2807,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1440x900",
+          "w": 1440,
+          "scrollW": 1425,
+          "overflowPx": 0,
+          "scrollH": 2807,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        },
+        {
+          "viewport": "1920x1080",
+          "w": 1920,
+          "scrollW": 1905,
+          "overflowPx": 0,
+          "scrollH": 2807,
+          "footerH": 827,
+          "wrappedNavLinks": 0
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "mobileMenu": {
+      "triggerSize": [
+        46,
+        46
+      ],
+      "navOpen": true,
+      "navLinks": [
+        "HomeActive",
+        "About",
+        "Services",
+        "Explore",
+        "Partners",
+        "Contact",
+        "Explore Food",
+        "Partner Kitchen"
+      ],
+      "afterEscape": false,
+      "focusRestored": true
+    },
+    "exploreSearchFilter": {
+      "titlesAfterSearch": [
+        "Kailash Wok & Momos"
+      ],
+      "titlesAfterFilter": [
+        "Bayleaf Tiffin House"
+      ]
+    },
+    "menuCartFlow": {
+      "addedAndIncremented": true,
+      "headerCart": "Open demonstration cart (2 items)"
+    },
+    "cartPage": {
+      "hasBiryani": true,
+      "has520": true
+    },
+    "checkoutDemo": {
+      "disclaimerShown": true
+    },
+    "restaurantOnboarding": {
+      "disclaimerShown": true
+    }
+  }
+}

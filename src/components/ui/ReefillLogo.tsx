@@ -3,11 +3,13 @@ import Link from "next/link";
 
 interface ReefillLogoProps {
   tone?: "dark" | "light";
+  priority?: boolean;
   className?: string;
 }
 
 export function ReefillLogo({
   tone = "dark",
+  priority = false,
   className = "",
 }: ReefillLogoProps) {
   const emblemSrc =
@@ -28,9 +30,11 @@ export function ReefillLogo({
       <Image
         src={emblemSrc}
         alt=""
+        aria-hidden="true"
         width={34}
         height={35}
-        priority
+        priority={priority}
+        loading={priority ? undefined : "lazy"}
         className="h-[34px] w-auto shrink-0 object-contain"
       />
       <Image
@@ -38,7 +42,8 @@ export function ReefillLogo({
         alt="Reefill"
         width={96}
         height={31}
-        priority
+        priority={priority}
+        loading={priority ? undefined : "lazy"}
         className="h-[26px] w-auto shrink-0 object-contain sm:h-[28px]"
       />
     </Link>

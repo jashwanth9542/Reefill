@@ -5,9 +5,9 @@ import { PartnersSections } from "@/components/sections/partners/PartnersSection
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Partner With Us & District Level Partners",
+  title: "Partner With Us",
   description:
-    "Partner with Reefill across local kitchens (low-to-zero commission & integrated POS), delivery riders, or launch your district as a Reefill District Level Partner.",
+    "Partner with Reefill across local kitchens (low-to-zero commission & integrated POS) and local delivery partners across Visakhapatnam and Anakapalli.",
   path: "/partners",
 });
 

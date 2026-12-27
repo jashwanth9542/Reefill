@@ -6,6 +6,7 @@
   --brand-warm-brown: #71320f;
   --brand-gold: #b08a3f;
   --brand-gold-hover: #c0994b;
+  --brand-gold-on-dark: #e2c17a;
   --brand-cream: #fdf1de;
   --brand-cream-soft: #faf3e8;
   --brand-white: #ffffff;
@@ -18,6 +19,7 @@
   --color-warm-brown: var(--brand-warm-brown);
   --color-gold: var(--brand-gold);
   --color-gold-hover: var(--brand-gold-hover);
+  --color-gold-on-dark: var(--brand-gold-on-dark);
   --color-cream: var(--brand-cream);
   --color-cream-soft: var(--brand-cream-soft);
   --color-white: var(--brand-white);
@@ -57,9 +59,32 @@ body {
   font-family: var(--font-serif);
 }
 
+.font-editorial em,
+.font-editorial.italic,
+em.font-editorial {
+  font-family:
+    var(--font-playfair-italic), var(--font-playfair), Georgia,
+    "Times New Roman", serif;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 :focus-visible {
-  outline: 2px solid var(--brand-gold);
+  outline: 2px solid var(--brand-deep-brown);
   outline-offset: 3px;
+}
+
+footer :focus-visible,
+.bg-deep-brown :focus-visible,
+.bg-deep-brown-ink :focus-visible {
+  outline-color: var(--brand-gold-on-dark);
 }
 
 .skip-link {

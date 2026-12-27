@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reefill Proposed Services Deduplication &amp; Typography Floor (Visual Preview)</title>
+<style>
+  :root {
+    --deep: #55220F; --ink: #3D1708; --warm: #71320F; --gold: #B08A3F;
+    --gold-dark: #E2C17A; --cream: #FDF1DE; --cream-soft: #FAF3E8; --white: #FFFFFF; --hair: rgba(85,34,15,0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #F4EDE2; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--deep); padding: 32px; }
+  .wrap { max-width: 1080px; margin: 0 auto; background: var(--white); border: 1px solid var(--hair); border-radius: 12px; overflow: hidden; }
+  .banner { background: var(--ink); color: var(--gold-dark); padding: 14px 28px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 28px; }
+  .col { border: 1px solid var(--hair); border-radius: 8px; padding: 22px; background: var(--cream-soft); }
+  .col.after { background: var(--cream); border-color: rgba(176,138,63,0.45); }
+  h2 { font-family: Georgia, serif; font-size: 22px; margin-bottom: 10px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 4px; margin-bottom: 12px; }
+  .tag.before { background: #EADBC4; color: var(--deep); }
+  .tag.after { background: var(--deep); color: var(--gold-dark); }
+  .block { background: var(--white); border: 1px solid var(--hair); border-radius: 6px; padding: 12px 14px; margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--warm); }
+  .block strong { color: var(--deep); display: block; margin-bottom: 2px; }
+  .block.dup { border-left: 3px solid #A94442; background: #FFF8F7; }
+  .block.clean { border-left: 3px solid var(--gold); }
+  .table { width: 100%; border-collapse: collapse; margin-top: 10px; background: var(--white); font-size: 13.5px; }
+  .table th, .table td { border: 1px solid var(--hair); padding: 9px 10px; text-align: left; }
+  .table th { background: var(--deep); color: var(--cream); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="banner">Before vs. Proposed After · Reducing Mobile Scroll Bloat on /about &amp; /services</div>
+    <div class="grid">
+      <div class="col">
+        <span class="tag before">Current Baseline</span>
+        <h2>Redundant Content &amp; Tall Stacks</h2>
+        <div class="block dup"><strong>/about (10,726px on 390px mobile)</strong>Repeats 3 Customer Rewards (50% OFF, 6th-Order, Refer &amp; Earn) + full Mission pillars + 4-step Delivery &amp; Self-Collect flows already dedicated to <code>/mission</code> and <code>/services</code>.</div>
+        <div class="block dup"><strong>/services (9,715px on 390px mobile)</strong>Explains Food Delivery &amp; Self-Collect once in sections 01–02, then repeats the same benefits in 2 large stacked "Delivery vs Collection" cards below.</div>
+        <div class="block dup"><strong>Generic Boilerplate Caption</strong>"Illustrative editorial scene depicting Reefill’s service ecosystem." appears verbatim beneath multiple distinct hospitality &amp; cooking images.</div>
+      </div>
+
+      <div class="col after">
+        <span class="tag after">Proposed Refinement</span>
+        <h2>Focused Single-Source Flow (~35% Shorter)</h2>
+        <div class="block clean"><strong>/about — Story, Principles &amp; Direct Links</strong>Preserves company story, Visakhapatnam &amp; Anakapalli team context, and clean teaser links to <code>/mission</code> and <code>/services</code> without duplicating Rewards or 8-step fulfillment lists.</div>
+        <div class="block clean"><strong>/services — Compact Comparison Table</strong>Keeps full sections 01 Delivery, 02 Self-Collect, 03 POS &amp; Rewards, replacing the duplicate comparison box stack with one crisp 2-column decision row:</div>
+        <table class="table">
+          <thead><tr><th>Mode</th><th>Best When</th><th>Pricing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Delivery</strong></td><td>At home or office</td><td>Exact menu price</td></tr>
+            <tr><td><strong>Self-Collect</strong></td><td>Picking up nearby</td><td>Menu rate + pickup perks</td></tr>
+          </tbody>
+        </table>
+        <div class="block clean"><strong>Contextual Photo Captions &amp; >=12px Eyebrows</strong>Each image gets a clear scene-specific caption, and all 74 sub-12px eyebrow labels bump to 12px+.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

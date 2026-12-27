@@ -1,0 +1,211 @@
+{
+  "auditedAt": "2026-12-26T10:47:06.694Z",
+  "consoleErrors": [],
+  "pageExceptions": [],
+  "deadLinks": [],
+  "placeholderHrefViolations": [],
+  "districtLevelPartnerStatus": 404,
+  "stagingSeoVerified": {
+    "robotsDisallowsAll": true,
+    "sitemapHasZeroUrls": true
+  },
+  "securityHeaders": {
+    "content-security-policy": true,
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "strict-transport-security": null,
+    "x-powered-by": null
+  },
+  "keyboardAudit": {
+    "firstTabSkipLink": true,
+    "mobileMenuKeyboard": {
+      "menuOpenedFocus": true,
+      "closed": true,
+      "focusRestoredToTrigger": true
+    },
+    "onboardingInvalidFocusId": "partner-restaurant-name",
+    "servicesFaqFirstOpen": true,
+    "checkoutInvalidFocusId": "demo-customer-name"
+  },
+  "axAuditAllRoutes": [
+    {
+      "route": "/",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/about",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/mission",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/services",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/partners",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/restaurant-partner",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/contact",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/explore",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/explore/restaurants/waltair-spice-kitchen",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/explore/cart",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    },
+    {
+      "route": "/explore/checkout",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "h1Count": 1,
+      "unlabeledControls": 0
+    }
+  ],
+  "performance": {
+    "mobile390_unthrottled_cold": {
+      "ttfbMs": 222,
+      "fcpMs": 0,
+      "lcpMs": 628,
+      "lcpTag": "H1",
+      "lcpUrl": null,
+      "tbtMs": 82,
+      "cls": 0,
+      "simulatedClickNextPaintMs": 22,
+      "totalRequests": 36,
+      "htmlEncodedKB": 16.5,
+      "jsKB": 155,
+      "imgKB": 86,
+      "fontPreloads": 2,
+      "imgPreloads": 3
+    },
+    "mobile390_4xCPU_4G_cold": {
+      "ttfbMs": 156,
+      "fcpMs": 0,
+      "lcpMs": 2556,
+      "lcpTag": "P",
+      "lcpUrl": null,
+      "tbtMs": 334,
+      "cls": 0,
+      "simulatedClickNextPaintMs": 107,
+      "totalRequests": 36,
+      "htmlEncodedKB": 16.5,
+      "jsKB": 155,
+      "imgKB": 86,
+      "fontPreloads": 2,
+      "imgPreloads": 3
+    },
+    "mobile390_4xCPU_4G_warm": {
+      "ttfbMs": 156,
+      "fcpMs": 0,
+      "lcpMs": 2164,
+      "lcpTag": "P",
+      "lcpUrl": null,
+      "tbtMs": 265,
+      "cls": 0,
+      "simulatedClickNextPaintMs": 129,
+      "totalRequests": 36,
+      "htmlEncodedKB": 16.5,
+      "jsKB": 155,
+      "imgKB": 86,
+      "fontPreloads": 2,
+      "imgPreloads": 3
+    },
+    "desktop1440_unthrottled_cold": {
+      "ttfbMs": 48,
+      "fcpMs": 0,
+      "lcpMs": 400,
+      "lcpTag": "IMG",
+      "lcpUrl": "/_next/image?url=%2Fimages%2Feditorial%2Fdelivery-doorstep-v10.jpg&w=640&q=72",
+      "tbtMs": 0,
+      "cls": 0,
+      "simulatedClickNextPaintMs": 15,
+      "totalRequests": 43,
+      "htmlEncodedKB": 16.5,
+      "jsKB": 158,
+      "imgKB": 58,
+      "fontPreloads": 2,
+      "imgPreloads": 3
+    }
+  },
+  "axeTotalViolations": 0,
+  "axeScans": 22,
+  "responsiveSummary": {
+    "totalChecks": 121,
+    "overflowFailures": 0,
+    "brokenImgs": 0,
+    "h1Failures": 0,
+    "navWraps": 0,
+    "animations": 0,
+    "undersizedTargets": 0,
+    "smallTextsUnder12px": 0
+  }
+}

@@ -1,0 +1,820 @@
+diff --git a/src/components/layout/Footer.tsx b/src/components/layout/Footer.tsx
+index 293d4ef..be4d383 100644
+--- a/src/components/layout/Footer.tsx
++++ b/src/components/layout/Footer.tsx
+@@ -13,7 +13,7 @@ export function Footer() {
+   const currentYear = new Date().getFullYear();
+ 
+   return (
+-    <footer className="mt-auto border-t-[3px] border-gold bg-deep-brown-ink text-cream">
++    <footer className="mt-auto border-t border-gold/35 bg-deep-brown-ink text-cream">
+       <Container className="py-14 min-[375px]:py-16 lg:py-20">
+         {/* Band 1: Brand signature & quick pathways */}
+         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+diff --git a/src/components/layout/Header.tsx b/src/components/layout/Header.tsx
+index 9f8f863..4cf3b96 100644
+--- a/src/components/layout/Header.tsx
++++ b/src/components/layout/Header.tsx
+@@ -5,15 +5,10 @@ import { ReefillLogo } from "@/components/ui/ReefillLogo";
+ 
+ export function Header() {
+   return (
+-    <header className="relative z-30 border-b border-deep-brown/12 bg-white">
++    <header className="relative z-30 border-b border-deep-brown/12 bg-cream">
+       <Container>
+         <div className="flex min-h-[68px] items-center justify-between gap-4 py-2.5 sm:min-h-[76px] sm:gap-6 sm:py-3">
+-          <div className="flex items-center gap-4">
+-            <ReefillLogo tone="dark" />
+-            <span className="hidden border-l border-hairline pl-4 text-[11.5px] font-semibold uppercase tracking-[0.08em] text-warm-brown xl:inline-block">
+-              Visakhapatnam &amp; Anakapalli
+-            </span>
+-          </div>
++          <ReefillLogo tone="dark" />
+           <DesktopNav />
+           <MobileNavigation />
+         </div>
+diff --git a/src/components/sections/about/AboutIntro.tsx b/src/components/sections/about/AboutIntro.tsx
+index ce705cf..028ebc6 100644
+--- a/src/components/sections/about/AboutIntro.tsx
++++ b/src/components/sections/about/AboutIntro.tsx
+@@ -12,56 +12,46 @@ export function AboutIntro() {
+   return (
+     <section className="overflow-x-hidden bg-cream pb-12 pt-0 lg:py-20">
+       <Container>
+-        <div className="grid grid-cols-1 gap-8 lg:gap-12">
+-          {/* Mobile: edge-to-edge photograph top; Laptop: wide panoramic cover below horizontal masthead */}
++        <div className="grid grid-cols-1 gap-8 lg:gap-10">
++          {/* Mobile: edge-to-edge opening photograph at top; Laptop: editorial spread below heading */}
+           <div className="-mx-4 min-[375px]:-mx-6 md:-mx-8 lg:order-2 lg:mx-0">
+             <EditorialImage
+               image={introImage}
+-              aspectClass="aspect-[16/10] lg:aspect-[21/9]"
+-              sizes="(min-width: 1200px) 1140px, 100vw"
++              aspectClass="aspect-[16/10] lg:aspect-[16/9]"
++              sizes="(min-width: 1200px) 1072px, 100vw"
+               priority
+-              className="[&>div]:rounded-none [&>div]:ring-0 lg:[&>div]:rounded-[6px] lg:[&>div]:ring-1"
++              className="[&>div]:rounded-none [&>div]:ring-0 lg:[&>div]:rounded-[4px] lg:[&>div]:ring-1"
+             />
+           </div>
+ 
+-          <div className="grid grid-cols-1 items-end gap-6 pt-1 lg:order-1 lg:grid-cols-12 lg:gap-10 lg:pt-0">
+-            <div className="lg:col-span-7">
+-              <SectionHeading
+-                as="h1"
+-                eyebrow="About Us · M/s. Dhanush Techno Systems"
+-                heading="Vizag’s Own Food Ordering Platform — Honest Prices, Happy Kitchens."
+-              />
+-            </div>
+-
+-            <div className="lg:col-span-5">
+-              <p className="text-base leading-[1.68] text-warm-brown sm:text-[17px]">
+-                Built by M/s. Dhanush Techno Systems, Reefill connects
+-                Visakhapatnam and Anakapalli directly to their favorite local
+-                restaurants at honest prices—with zero hidden markups and fair
+-                margins for restaurant partners.
+-              </p>
++          <div className="max-w-[66ch] pt-1 lg:order-1 lg:pt-0">
++            <SectionHeading
++              as="h1"
++              eyebrow="About Us · M/s. Dhanush Techno Systems"
++              heading="Vizag’s Own Food Ordering Platform — Honest Prices, Happy Kitchens."
++              description="Built by M/s. Dhanush Techno Systems, Reefill connects Visakhapatnam and Anakapalli directly to their favorite local restaurants at honest prices—with zero hidden markups and fair margins for restaurant partners."
++            />
+ 
+-              <div className="mt-6 grid grid-cols-1 gap-3.5 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-4">
+-                <a
+-                  href={VERIFIED_APP_LINKS.websiteUrl}
+-                  target="_blank"
+-                  rel="noopener noreferrer"
+-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[4px] border border-gold bg-gold px-6 py-3 text-[15.5px] font-semibold tracking-[0.01em] text-deep-brown-ink hover:border-gold-hover hover:bg-gold-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold min-[460px]:min-h-[44px] min-[460px]:w-auto min-[460px]:text-[15px]"
+-                >
+-                  <span>Order Now</span>
+-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+-                </a>
+-                <ActionLink
+-                  href="/partners"
+-                  variant="outline"
+-                  className="w-full min-[460px]:w-auto"
+-                >
+-                  Partner With Us
+-                </ActionLink>
+-                <ActionLink href="/mission" variant="link">
+-                  Our Mission
+-                </ActionLink>
+-              </div>
++            <div className="mt-7 grid grid-cols-1 gap-3.5 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-4">
++              <a
++                href={VERIFIED_APP_LINKS.websiteUrl}
++                target="_blank"
++                rel="noopener noreferrer"
++                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[4px] border border-gold bg-gold px-6 py-3 text-[15.5px] font-semibold tracking-[0.01em] text-deep-brown-ink hover:border-gold-hover hover:bg-gold-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold min-[460px]:min-h-[44px] min-[460px]:w-auto min-[460px]:text-[15px]"
++              >
++                <span>Order Now</span>
++                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
++              </a>
++              <ActionLink
++                href="/partners"
++                variant="outline"
++                className="w-full min-[460px]:w-auto"
++              >
++                Partner With Us
++              </ActionLink>
++              <ActionLink href="/mission" variant="link">
++                Our Mission
++              </ActionLink>
+             </div>
+           </div>
+         </div>
+diff --git a/src/components/sections/about/AboutPeople.tsx b/src/components/sections/about/AboutPeople.tsx
+index 67b37c6..7145ba5 100644
+--- a/src/components/sections/about/AboutPeople.tsx
++++ b/src/components/sections/about/AboutPeople.tsx
+@@ -45,34 +45,31 @@ export function AboutPeople() {
+           description="Reefill brings together three distinct groups who make every meal possible."
+         />
+ 
+-        <div className="mt-10 divide-y divide-hairline border-y border-hairline md:mt-12">
++        <div className="mt-10 grid grid-cols-1 divide-y divide-hairline border-y border-hairline min-[600px]:mt-12 min-[600px]:grid-cols-2 min-[600px]:gap-6 min-[600px]:divide-y-0 min-[600px]:border-y-0 md:grid-cols-3 lg:gap-8">
+           {COMMUNITY_GROUPS.map((group) => {
+             const Icon = group.icon;
+             return (
+               <article
+                 key={group.index}
+-                className="grid grid-cols-1 gap-6 py-8 md:py-10 lg:grid-cols-12 lg:gap-12"
++                className="flex flex-col justify-between py-8 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:border-t-2 min-[600px]:border-t-gold min-[600px]:bg-cream-soft min-[600px]:p-6 min-[600px]:last:col-span-2 sm:p-7 md:last:col-span-1"
+               >
+-                <div className="lg:col-span-5">
+-                  <div className="flex items-center gap-3">
+-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown">
+-                      <Icon className="h-4 w-4" aria-hidden="true" />
+-                    </div>
+-                    <span className="text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
++                <div>
++                  <div className="flex items-center justify-between gap-4">
++                    <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                       {group.index} &middot; {group.eyebrow}
+                     </span>
++                    <div className="flex h-10 w-10 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-cream text-warm-brown min-[600px]:bg-white">
++                      <Icon className="h-5 w-5" aria-hidden="true" />
++                    </div>
+                   </div>
+-                  <h3 className="mt-3 font-editorial text-2xl font-semibold leading-snug text-deep-brown sm:text-[28px]">
++                  <h3 className="mt-4 font-editorial text-2xl font-semibold leading-snug text-deep-brown">
+                     {group.heading}
+                   </h3>
+-                </div>
+-
+-                <div className="space-y-4 text-base leading-[1.7] text-warm-brown sm:text-[17px] lg:col-span-7">
+-                  {group.paragraphs.map((text, idx) => (
+-                    <p key={idx} className="max-w-[58ch]">
+-                      {text}
+-                    </p>
+-                  ))}
++                  <div className="mt-4 space-y-3.5 text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
++                    {group.paragraphs.map((text, idx) => (
++                      <p key={idx}>{text}</p>
++                    ))}
++                  </div>
+                 </div>
+               </article>
+             );
+diff --git a/src/components/sections/contact/ContactIntro.tsx b/src/components/sections/contact/ContactIntro.tsx
+index 99626b3..3753f3e 100644
+--- a/src/components/sections/contact/ContactIntro.tsx
++++ b/src/components/sections/contact/ContactIntro.tsx
+@@ -10,7 +10,7 @@ export function ContactIntro() {
+   const primaryPhone = VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666";
+ 
+   return (
+-    <section className="border-b border-hairline bg-white py-12 md:py-16 lg:py-20">
++    <section className="bg-cream py-12 md:py-16 lg:py-20">
+       <Container>
+         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+           <div className="lg:col-span-6">
+@@ -23,7 +23,7 @@ export function ContactIntro() {
+             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+               <a
+                 href={`tel:${primaryPhone.replace(/\s+/g, "")}`}
+-                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[4px] border border-deep-brown bg-deep-brown px-6 py-3 text-[15.5px] font-semibold tracking-[0.01em] text-cream hover:border-warm-brown hover:bg-warm-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold min-[460px]:min-h-[44px] min-[460px]:w-auto min-[460px]:text-[15px]"
++                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[4px] border border-gold bg-gold px-6 py-3 text-[15.5px] font-semibold tracking-[0.01em] text-deep-brown-ink hover:border-gold-hover hover:bg-gold-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold min-[460px]:min-h-[44px] min-[460px]:w-auto min-[460px]:text-[15px]"
+               >
+                 <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+                 <span className="tabular-nums">Call {primaryPhone}</span>
+@@ -38,7 +38,7 @@ export function ContactIntro() {
+             </div>
+           </div>
+ 
+-          <div className="rounded-[6px] border border-deep-brown/12 bg-cream p-3 sm:p-4 lg:col-span-6">
++          <div className="lg:col-span-6">
+             <EditorialImage
+               image={PREVIEW_IMAGES.cafeDoorway}
+               aspectClass="aspect-[4/3]"
+diff --git a/src/components/sections/home/HomeExperience.tsx b/src/components/sections/home/HomeExperience.tsx
+index d5388ca..ea29299 100644
+--- a/src/components/sections/home/HomeExperience.tsx
++++ b/src/components/sections/home/HomeExperience.tsx
+@@ -28,26 +28,23 @@ const ECOSYSTEM_PARTICIPANTS = [
+ 
+ export function HomeExperience() {
+   return (
+-    <section className="bg-white py-16 md:py-20 lg:py-24">
++    <section className="bg-cream-soft py-16 md:py-20 lg:py-24">
+       <Container>
+-        <div className="grid grid-cols-1 items-end gap-8 lg:grid-cols-12 lg:gap-12">
+-          <div className="lg:col-span-6">
++        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
++          {/* Editorial copy left */}
++          <div className="lg:col-span-5">
+             <SectionHeading
+               eyebrow="What is Reefill?"
+               heading="More than delivery. A local food network."
++              description="Reefill is an informational and ordering brand built by M/s. Dhanush Techno Systems in Visakhapatnam and Anakapalli. Our platform connects customers with local restaurants for doorstep food delivery and in-person counter collection—while equipping kitchens with transparent Point of Sale tools."
+             />
+-          </div>
+ 
+-          <div className="lg:col-span-6">
+-            <p className="max-w-[54ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+-              Reefill is an informational and ordering brand built by M/s.
+-              Dhanush Techno Systems in Visakhapatnam and Anakapalli. Our
+-              platform connects customers with local restaurants for doorstep
+-              food delivery and in-person counter collection—while equipping
+-              kitchens with transparent Point of Sale tools.
+-            </p>
+-            <div className="mt-6 flex flex-wrap items-center gap-5">
+-              <ActionLink href="/about" variant="outline">
++            <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-5">
++              <ActionLink
++                href="/about"
++                variant="outline"
++                className="w-full min-[460px]:w-auto"
++              >
+                 About Reefill
+               </ActionLink>
+               <ActionLink href="/mission" variant="link">
+@@ -55,53 +52,42 @@ export function HomeExperience() {
+               </ActionLink>
+             </div>
+           </div>
+-        </div>
+ 
+-        {/* Panoramic architectural showcase photograph */}
+-        <div className="mt-10 lg:mt-12">
+-          <EditorialImage
+-            image={PREVIEW_IMAGES.whatIsReefillDining}
+-            aspectClass="aspect-[16/9] lg:aspect-[21/9]"
+-            sizes="(min-width: 1280px) 1140px, 100vw"
+-            caption="This website introduces Reefill's company identity, services, and partnerships alongside our existing mobile application."
+-          />
++          {/* Wide architectural dining room photograph right */}
++          <div className="lg:col-span-7">
++            <EditorialImage
++              image={PREVIEW_IMAGES.whatIsReefillDining}
++              aspectClass="aspect-[16/10]"
++              sizes="(min-width: 1280px) 660px, (min-width: 1024px) 540px, 100vw"
++              caption="This website introduces Reefill's company identity, services, and partnerships alongside our existing mobile application."
++            />
++          </div>
+         </div>
+ 
+-        {/* Unified Warm Cream 3-column Ecosystem Role strip */}
+-        <div className="mt-10 rounded-[6px] border border-deep-brown/12 bg-cream p-5 min-[375px]:p-6 lg:mt-12 lg:p-8">
+-          <ul className="grid grid-cols-1 divide-y divide-hairline md:grid-cols-3 md:divide-x md:divide-y-0">
+-            {ECOSYSTEM_PARTICIPANTS.map((item, idx) => {
+-              const Icon = item.icon;
+-              return (
+-                <li
+-                  key={item.title}
+-                  className={`py-6 first:pt-0 last:pb-0 md:py-0 ${
+-                    idx === 0
+-                      ? "md:pr-7"
+-                      : idx === ECOSYSTEM_PARTICIPANTS.length - 1
+-                        ? "md:pl-7"
+-                        : "md:px-7"
+-                  }`}
+-                >
+-                  <div className="flex items-center justify-between gap-3">
+-                    <span className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+-                      0{idx + 1} &middot; Ecosystem Role
+-                    </span>
+-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
+-                      <Icon className="h-4 w-4" aria-hidden="true" />
+-                    </span>
+-                  </div>
+-                  <h3 className="mt-3 font-editorial text-[22px] font-semibold leading-snug text-deep-brown">
+-                    {item.title}
+-                  </h3>
+-                  <p className="mt-2 text-base leading-[1.66] text-warm-brown lg:text-[15px]">
+-                    {item.description}
+-                  </p>
+-                </li>
+-              );
+-            })}
+-          </ul>
+-        </div>
++        {/* 3-column architectural participant strip */}
++        <ul className="mt-12 grid grid-cols-1 gap-8 border-t border-hairline pt-10 md:grid-cols-3 md:gap-10 lg:mt-14 lg:pt-12">
++          {ECOSYSTEM_PARTICIPANTS.map((item, idx) => {
++            const Icon = item.icon;
++            return (
++              <li key={item.title} className="border-t-2 border-t-gold pt-5">
++                <div className="flex items-center justify-between gap-3">
++                  <span className="text-[12px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
++                    0{idx + 1} &middot; Ecosystem Role
++                  </span>
++                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/12 bg-white text-warm-brown">
++                    <Icon className="h-4 w-4" aria-hidden="true" />
++                  </span>
++                </div>
++                <h3 className="mt-3 font-editorial text-[22px] font-semibold leading-snug text-deep-brown">
++                  {item.title}
++                </h3>
++                <p className="mt-2 text-base leading-[1.68] text-warm-brown lg:text-[15.5px]">
++                  {item.description}
++                </p>
++              </li>
++            );
++          })}
++        </ul>
+       </Container>
+     </section>
+   );
+diff --git a/src/components/sections/home/HomeHero.tsx b/src/components/sections/home/HomeHero.tsx
+index 84394da..282132b 100644
+--- a/src/components/sections/home/HomeHero.tsx
++++ b/src/components/sections/home/HomeHero.tsx
+@@ -33,10 +33,10 @@ export function HomeHero() {
+   const heroImage = PREVIEW_IMAGES.heroHandoff;
+ 
+   return (
+-    <section className="bg-deep-brown text-cream">
+-      {/* Mobile & Tablet (<1024px): Unobstructed sunlit doorway handoff stacked above crisp espresso panel */}
++    <section className="bg-cream text-deep-brown">
++      {/* Mobile & Tablet (<1024px): Unobstructed sunlit doorway handoff stacked cleanly above cream copy */}
+       <div className="lg:hidden">
+-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown-ink min-[600px]:aspect-[16/9]">
++        <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown/10 min-[600px]:aspect-[16/9]">
+           <Image
+             src={heroImage.src}
+             alt={heroImage.alt}
+@@ -48,14 +48,15 @@ export function HomeHero() {
+         </div>
+         <div className="h-[3px] w-full bg-gold" aria-hidden="true" />
+         <Container className="py-8 min-[375px]:py-9 min-[600px]:py-12">
+-          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-gold">
++          <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+             Reefill &middot; Visakhapatnam &amp; Anakapalli
+           </p>
+-          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.12] tracking-[-0.015em] text-cream min-[375px]:text-[38px] min-[600px]:text-[44px] md:text-[48px]">
++          <h1 className="mt-3.5 font-editorial text-[34px] font-semibold leading-[1.12] tracking-[-0.015em] text-deep-brown min-[375px]:text-[38px] min-[600px]:text-[44px] md:text-[48px]">
+             Connecting local food to your{" "}
+-            <em className="font-normal italic text-gold">everyday</em> life.
++            <em className="font-normal italic text-warm-brown">everyday</em>{" "}
++            life.
+           </h1>
+-          <p className="mt-4 max-w-[46ch] text-base leading-[1.68] text-cream/90 min-[600px]:text-[17px]">
++          <p className="mt-4 max-w-[46ch] text-base leading-[1.68] text-warm-brown min-[600px]:text-[17px]">
+             Built by M/s. Dhanush Techno Systems — Reefill connects local
+             restaurants, delivery partners, and customers for honest food
+             delivery and Self-Collect pickup at exact printed menu prices.
+@@ -63,14 +64,14 @@ export function HomeHero() {
+           <div className="mt-7 grid grid-cols-1 gap-3.5 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center">
+             <ActionLink
+               href="/about"
+-              variant="gold"
++              variant="brown"
+               className="w-full min-[460px]:w-auto"
+             >
+               Discover Our Story
+             </ActionLink>
+             <ActionLink
+               href="/services"
+-              variant="outline-light"
++              variant="outline"
+               className="w-full min-[460px]:w-auto"
+             >
+               Explore Services
+@@ -79,52 +80,56 @@ export function HomeHero() {
+         </Container>
+       </div>
+ 
+-      {/* Laptop & Desktop (>=1024px): Architectural Full-Height Espresso & Edge-to-Edge Photography Split */}
++      {/* Laptop & Desktop (>=1024px): Signature Asymmetric Split Hero (Left Editorial Typography / Right Prominence Photo) */}
+       <div className="hidden lg:block">
+-        <div className="mx-auto grid max-w-[1920px] grid-cols-12">
+-          <div className="col-span-5 flex flex-col justify-center bg-deep-brown py-14 pl-10 pr-8 xl:py-16 xl:pl-[max(2.5rem,calc((100vw-1220px)/2+2.5rem))] xl:pr-12">
+-            <div className="max-w-[460px]">
+-              <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-gold">
+-                Reefill &middot; Local Food-Tech Network
++        <Container className="py-12 xl:py-16">
++          <div className="grid grid-cols-12 items-center gap-10 xl:gap-14">
++            <div className="col-span-5">
++              <p className="inline-block border-l-2 border-gold pl-3.5 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-warm-brown">
++                Reefill &middot; Visakhapatnam &amp; Anakapalli
+               </p>
+-              <h1 className="mt-4 font-editorial text-[50px] font-semibold leading-[1.04] tracking-[-0.02em] text-cream xl:text-[58px]">
++              <h1 className="mt-4 font-editorial text-[52px] font-semibold leading-[1.04] tracking-[-0.02em] text-deep-brown xl:text-[58px]">
+                 Connecting local food to your{" "}
+-                <em className="font-normal italic text-gold">everyday</em> life.
++                <em className="font-normal italic text-warm-brown">everyday</em>{" "}
++                life.
+               </h1>
+-              <p className="mt-5 max-w-[42ch] text-[16.5px] leading-[1.66] text-cream/90 xl:text-[17.5px]">
++              <p className="mt-5 max-w-[44ch] text-[16.5px] leading-[1.66] text-warm-brown xl:text-[17.5px]">
+                 Built by M/s. Dhanush Techno Systems — Reefill connects local
+                 restaurants, delivery partners, and customers for honest food
+                 delivery and Self-Collect pickup at exact printed menu prices.
+               </p>
+               <div className="mt-8 flex flex-wrap items-center gap-3.5">
+-                <ActionLink href="/about" variant="gold">
++                <ActionLink href="/about" variant="brown">
+                   Discover Our Story
+                 </ActionLink>
+-                <ActionLink href="/services" variant="outline-light">
++                <ActionLink href="/services" variant="outline">
+                   Explore Services
+                 </ActionLink>
+               </div>
+-              <p className="mt-8 border-t border-cream/15 pt-5 text-[13px] font-medium tracking-[0.02em] text-cream/75">
+-                Exact dine-in menu prices &middot; Zero hidden online markups
++              <p className="mt-7 border-t border-hairline pt-5 text-[13.5px] font-medium tracking-[0.01em] text-warm-brown">
++                Exact dine-in menu prices &middot; Doorstep delivery &amp;
++                Self-Collect pickup
+               </p>
+             </div>
+-          </div>
+ 
+-          <div className="relative col-span-7 min-h-[540px] bg-deep-brown-ink xl:min-h-[600px]">
+-            <Image
+-              src={heroImage.src}
+-              alt={heroImage.alt}
+-              fill
+-              priority
+-              sizes="58vw"
+-              className="object-cover object-[64%_18%]"
+-            />
++            <div className="col-span-7">
++              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[6px] bg-deep-brown/10 ring-1 ring-deep-brown/15 shadow-sm">
++                <Image
++                  src={heroImage.src}
++                  alt={heroImage.alt}
++                  fill
++                  priority
++                  sizes="(min-width: 1280px) 690px, 58vw"
++                  className="object-cover object-[64%_18%]"
++                />
++              </div>
++            </div>
+           </div>
+-        </div>
++        </Container>
+       </div>
+ 
+-      {/* Crisp warm-cream 3-pillar strip grounding the hero cleanly */}
+-      <div className="border-y border-hairline bg-cream text-deep-brown">
++      {/* Crisp white architectural 3-pillar strip grounding the hero cleanly */}
++      <div className="border-y border-hairline bg-white">
+         <Container>
+           <ul className="grid grid-cols-1 divide-y divide-hairline min-[600px]:grid-cols-2 min-[600px]:divide-y-0 lg:grid-cols-3 lg:divide-x">
+             {HERO_PILLARS.map((pillar, idx) => {
+@@ -149,7 +154,7 @@ export function HomeHero() {
+                     className={`flex min-h-[44px] items-start justify-between gap-4 py-6 hover:bg-cream-soft lg:py-5 ${linkPadding}`}
+                   >
+                     <div className="flex items-start gap-3.5">
+-                      <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
++                      <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown">
+                         <Icon className="h-4 w-4" aria-hidden="true" />
+                       </span>
+                       <div>
+diff --git a/src/components/sections/home/HomeServicesOverview.tsx b/src/components/sections/home/HomeServicesOverview.tsx
+index 772b9f4..1282fcc 100644
+--- a/src/components/sections/home/HomeServicesOverview.tsx
++++ b/src/components/sections/home/HomeServicesOverview.tsx
+@@ -30,7 +30,7 @@ const HOW_REEFILL_WORKS = [
+ 
+ export function HomeServicesOverview() {
+   return (
+-    <section className="border-t border-hairline bg-cream-soft py-16 md:py-20 lg:py-24">
++    <section className="bg-white py-16 md:py-20 lg:py-24">
+       <Container>
+         <div className="flex flex-col justify-between gap-5 border-b border-hairline pb-7 md:flex-row md:items-end md:gap-6 md:pb-8">
+           <SectionHeading
+@@ -43,79 +43,76 @@ export function HomeServicesOverview() {
+           </ActionLink>
+         </div>
+ 
+-        {/* Distinct Asymmetric Service Modules: Light White Delivery vs Deep Espresso Collection */}
+-        <div className="mt-10 grid grid-cols-1 items-stretch gap-8 lg:mt-12 lg:grid-cols-2 lg:gap-10">
+-          {/* 01 · Food Delivery: Pure White Photo-First Architectural Module */}
+-          <article className="flex flex-col justify-between overflow-hidden rounded-[6px] border border-deep-brown/12 border-t-[3px] border-t-gold bg-white shadow-xs">
+-            <div>
++        <div className="mt-12 space-y-12 lg:mt-14 lg:space-y-16">
++          {/* 01 · Food Delivery: Wide 7:5 open photo-left editorial composition */}
++          <article className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-14">
++            <div className="lg:col-span-7">
+               <EditorialImage
+                 image={HOW_REEFILL_WORKS[0].image}
+                 aspectClass="aspect-[16/10]"
+                 objectPosition="object-[center_20%]"
+-                sizes="(min-width: 1024px) 560px, 100vw"
+-                className="[&>div]:rounded-none [&>div]:ring-0"
++                sizes="(min-width: 1024px) 640px, 100vw"
+               />
+-              <div className="p-6 pb-4 sm:p-8 sm:pb-5">
+-                <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+-                  {HOW_REEFILL_WORKS[0].eyebrow}
+-                </p>
+-                <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px]">
+-                  {HOW_REEFILL_WORKS[0].title}
+-                </h3>
+-                <p className="mt-3.5 max-w-[48ch] text-base leading-[1.7] text-warm-brown sm:text-[16.5px]">
+-                  {HOW_REEFILL_WORKS[0].description}
+-                </p>
+-              </div>
+             </div>
+-            <div className="px-6 pb-6 pt-2 sm:px-8 sm:pb-8">
+-              <ActionLink
+-                href={HOW_REEFILL_WORKS[0].href}
+-                variant="brown"
+-                className="w-full min-[460px]:w-auto"
+-              >
+-                {HOW_REEFILL_WORKS[0].ctaLabel}
+-              </ActionLink>
++            <div className="lg:col-span-5">
++              <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
++                {HOW_REEFILL_WORKS[0].eyebrow}
++              </p>
++              <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px] lg:text-[36px]">
++                {HOW_REEFILL_WORKS[0].title}
++              </h3>
++              <p className="mt-4 max-w-[48ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
++                {HOW_REEFILL_WORKS[0].description}
++              </p>
++              <div className="mt-7">
++                <ActionLink
++                  href={HOW_REEFILL_WORKS[0].href}
++                  variant="brown"
++                  className="w-full min-[460px]:w-auto"
++                >
++                  {HOW_REEFILL_WORKS[0].ctaLabel}
++                </ActionLink>
++              </div>
+             </div>
+           </article>
+ 
+-          {/* 02 · Food Collection: Rich Deep Espresso Typography-First Module */}
+-          <article className="flex flex-col justify-between overflow-hidden rounded-[6px] border border-gold/25 border-t-[3px] border-t-gold bg-deep-brown p-6 text-cream shadow-xs sm:p-8">
+-            <div>
+-              <p className="inline-block border-l-2 border-gold pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-gold">
++          {/* 02 · Food Collection: Distinct 5:7 Cream architectural inset composition */}
++          <article className="grid grid-cols-1 items-center gap-8 border-t border-hairline pt-12 lg:grid-cols-12 lg:gap-14 lg:pt-14">
++            <div className="order-2 lg:order-1 lg:col-span-5">
++              <p className="inline-block border-l-2 border-deep-brown pl-3 text-[12.5px] font-semibold uppercase tracking-[0.07em] text-warm-brown">
+                 {HOW_REEFILL_WORKS[1].eyebrow}
+               </p>
+-              <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-cream sm:text-[32px]">
++              <h3 className="mt-3 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown sm:text-[32px] lg:text-[36px]">
+                 {HOW_REEFILL_WORKS[1].title}
+               </h3>
+-              <p className="mt-3.5 max-w-[48ch] text-base leading-[1.7] text-cream/85 sm:text-[16.5px]">
++              <p className="mt-4 max-w-[48ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
+                 {HOW_REEFILL_WORKS[1].description}
+               </p>
+-              <div className="mt-6">
++              <div className="mt-7">
+                 <ActionLink
+                   href={HOW_REEFILL_WORKS[1].href}
+-                  variant="gold"
++                  variant="outline"
+                   className="w-full min-[460px]:w-auto"
+                 >
+                   {HOW_REEFILL_WORKS[1].ctaLabel}
+                 </ActionLink>
+               </div>
+             </div>
+-
+-            <div className="mt-7">
++            <div className="order-1 rounded-[6px] border border-deep-brown/12 bg-cream p-4 min-[375px]:p-5 sm:p-7 lg:order-2 lg:col-span-7">
+               <EditorialImage
+                 image={HOW_REEFILL_WORKS[1].image}
+-                aspectClass="aspect-[16/10]"
++                aspectClass="aspect-[4/3]"
+                 objectPosition="object-[center_20%]"
+-                sizes="(min-width: 1024px) 520px, 100vw"
+-                className="[&>div]:ring-gold/25"
++                sizes="(min-width: 1024px) 600px, 100vw"
++                caption="Prepared fresh for direct restaurant counter pickup across Visakhapatnam and Anakapalli."
+               />
+             </div>
+           </article>
+         </div>
+ 
+-        {/* Integrated Restaurant POS & Customer Rewards white utility strip */}
+-        <div className="mt-10 grid grid-cols-1 gap-8 rounded-[6px] border border-deep-brown/12 bg-white p-6 sm:p-8 lg:grid-cols-12 lg:gap-10">
+-          <div className="lg:col-span-7">
++        {/* Integrated Restaurant POS & Customer Rewards summary */}
++        <div className="mt-14 grid grid-cols-1 gap-10 border-t border-hairline pt-12 min-[600px]:mt-12 min-[600px]:border-t-0 min-[600px]:pt-0 lg:grid-cols-12 lg:gap-8">
++          <div className="min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream min-[600px]:p-6 sm:p-7 lg:col-span-7">
+             <div className="flex flex-wrap items-center justify-between gap-2">
+               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                 <Gift className="h-4 w-4 text-gold" aria-hidden="true" />
+@@ -146,7 +143,7 @@ export function HomeServicesOverview() {
+             </ul>
+           </div>
+ 
+-          <div className="flex flex-col justify-between border-t border-hairline pt-8 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
++          <div className="flex flex-col justify-between border-t border-hairline pt-8 min-[600px]:rounded-[4px] min-[600px]:border min-[600px]:border-deep-brown/12 min-[600px]:bg-cream-soft min-[600px]:p-6 sm:p-7 lg:col-span-5">
+             <div>
+               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                 <Cpu className="h-4 w-4 text-gold" aria-hidden="true" />
+diff --git a/src/components/sections/home/HomeWhoWeConnect.tsx b/src/components/sections/home/HomeWhoWeConnect.tsx
+index e726758..581dacd 100644
+--- a/src/components/sections/home/HomeWhoWeConnect.tsx
++++ b/src/components/sections/home/HomeWhoWeConnect.tsx
+@@ -45,8 +45,12 @@ const CONNECTION_GROUPS = [
+ ] as const;
+ 
+ export function HomeWhoWeConnect() {
++  const leadCommunity = CONNECTION_GROUPS[0];
++  const secondaryCommunities = CONNECTION_GROUPS.slice(1);
++  const LeadIcon = leadCommunity.icon;
++
+   return (
+-    <section className="border-t border-hairline bg-white py-16 md:py-20 lg:py-24">
++    <section className="border-t border-hairline bg-cream py-16 md:py-20 lg:py-24">
+       <Container>
+         <div className="flex flex-col justify-between gap-4 border-b border-hairline pb-8 lg:flex-row lg:items-end">
+           <SectionHeading
+@@ -59,40 +63,71 @@ export function HomeWhoWeConnect() {
+           </ActionLink>
+         </div>
+ 
+-        {/* Asymmetric 3-column Editorial Triptych (1.35fr / 1fr / 1fr) */}
+-        <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 lg:mt-12 lg:grid-cols-[1.35fr_1fr_1fr] lg:gap-10">
+-          {CONNECTION_GROUPS.map((group, idx) => {
++        {/* Lead asymmetrical 7:5 story (Customers) */}
++        <article className="mt-10 grid grid-cols-1 items-center gap-8 lg:mt-12 lg:grid-cols-12 lg:gap-12">
++          <div className="lg:col-span-7">
++            <EditorialImage
++              image={leadCommunity.image}
++              aspectClass="aspect-[4/3]"
++              objectPosition={leadCommunity.objectPosition}
++              sizes="(min-width: 1280px) 660px, (min-width: 1024px) 540px, 100vw"
++            />
++          </div>
++          <div className="lg:col-span-5">
++            <div className="flex items-center gap-3">
++              <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
++                <LeadIcon className="h-4 w-4" aria-hidden="true" />
++              </span>
++              <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
++                {leadCommunity.index} &middot; {leadCommunity.eyebrow}
++              </p>
++            </div>
++            <h3 className="mt-4 font-editorial text-[26px] font-semibold leading-[1.18] text-deep-brown min-[375px]:text-[28px] sm:text-[32px] lg:text-[34px]">
++              {leadCommunity.heading}
++            </h3>
++            <p className="mt-4 max-w-[50ch] text-base leading-[1.7] text-warm-brown sm:text-[17px]">
++              {leadCommunity.description}
++            </p>
++            <div className="mt-6">
++              <ActionLink
++                href={leadCommunity.href}
++                variant="outline"
++                className="w-full min-[460px]:w-auto"
++              >
++                {leadCommunity.ctaLabel}
++              </ActionLink>
++            </div>
++          </div>
++        </article>
++
++        {/* Paired 2-column gallery stories (Restaurant & Delivery partners) */}
++        <div className="mt-14 grid grid-cols-1 gap-12 border-t border-hairline pt-12 md:grid-cols-2 lg:gap-14">
++          {secondaryCommunities.map((group) => {
+             const Icon = group.icon;
+-            const spanTabletLast =
+-              idx === 2 ? "md:col-span-2 lg:col-span-1" : "";
+             return (
+               <article
+                 key={group.eyebrow}
+-                className={`flex flex-col justify-between ${spanTabletLast}`}
++                className="flex flex-col justify-between"
+               >
+                 <div>
+                   <EditorialImage
+                     image={group.image}
+-                    aspectClass={idx === 0 ? "aspect-[4/3]" : "aspect-[4/3]"}
++                    aspectClass="aspect-[4/3]"
+                     objectPosition={group.objectPosition}
+-                    sizes={
+-                      idx === 0
+-                        ? "(min-width: 1024px) 440px, 100vw"
+-                        : "(min-width: 1024px) 340px, 100vw"
+-                    }
++                    sizes="(min-width: 768px) 560px, 100vw"
+                   />
+-                  <div className="mt-5 flex items-center gap-3">
+-                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-cream text-warm-brown">
++                  <div className="mt-6 flex items-center gap-3">
++                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px] border border-deep-brown/15 bg-white text-warm-brown">
+                       <Icon className="h-4 w-4" aria-hidden="true" />
+                     </span>
+                     <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
+                       {group.index} &middot; {group.eyebrow}
+                     </p>
+                   </div>
+-                  <h3 className="mt-3 font-editorial text-[24px] font-semibold leading-[1.2] text-deep-brown sm:text-[26px]">
++                  <h3 className="mt-3 font-editorial text-[24px] font-semibold leading-[1.2] text-deep-brown sm:text-[28px]">
+                     {group.heading}
+                   </h3>
+-                  <p className="mt-3 max-w-[48ch] text-base leading-[1.68] text-warm-brown sm:text-[15.5px]">
++                  <p className="mt-3 max-w-[52ch] text-base leading-[1.68] text-warm-brown sm:text-[16.5px]">
+                     {group.description}
+                   </p>
+                 </div>
+diff --git a/src/components/sections/partners/PartnersHero.tsx b/src/components/sections/partners/PartnersHero.tsx
+index 8a0159d..8e2b225 100644
+--- a/src/components/sections/partners/PartnersHero.tsx
++++ b/src/components/sections/partners/PartnersHero.tsx
+@@ -28,10 +28,10 @@ const PARTNER_OVERVIEW_TRACKS = [
+ 
+ export function PartnersHero() {
+   return (
+-    <section className="bg-cream-soft py-12 md:py-16 lg:py-20">
++    <section className="bg-cream py-12 md:py-16 lg:py-20">
+       <Container>
+         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+-          <div className="lg:order-2 lg:col-span-6">
++          <div className="lg:col-span-6">
+             <SectionHeading
+               as="h1"
+               eyebrow="Partner with us · M/s. Dhanush Techno Systems"
+@@ -41,7 +41,7 @@ export function PartnersHero() {
+             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+               <ActionLink
+                 href="#restaurants"
+-                variant="brown"
++                variant="gold"
+                 className="w-full min-[460px]:w-auto"
+               >
+                 For Restaurant Partners
+@@ -59,7 +59,7 @@ export function PartnersHero() {
+             </div>
+           </div>
+ 
+-          <div className="lg:order-1 lg:col-span-6">
++          <div className="lg:col-span-6">
+             <EditorialImage
+               image={PREVIEW_IMAGES.restaurantTeam}
+               aspectClass="aspect-[4/3]"
+diff --git a/src/components/sections/services/ServicesIntro.tsx b/src/components/sections/services/ServicesIntro.tsx
+index 77e86dd..68c929e 100644
+--- a/src/components/sections/services/ServicesIntro.tsx
++++ b/src/components/sections/services/ServicesIntro.tsx
+@@ -6,7 +6,7 @@ import { PREVIEW_IMAGES } from "@/lib/images";
+ 
+ export function ServicesIntro() {
+   return (
+-    <section className="bg-deep-brown py-12 text-cream min-[375px]:py-16 lg:py-20">
++    <section className="bg-cream py-12 min-[375px]:py-16 lg:py-20">
+       <Container>
+         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+           <div className="lg:col-span-6">
+@@ -14,7 +14,6 @@ export function ServicesIntro() {
+               as="h1"
+               eyebrow="Our services · Visakhapatnam & Anakapalli"
+               heading="Food that fits your day."
+-              tone="light"
+               description="Reefill connects customers directly with local restaurants at exact menu prices — zero inflated online markups — through Food Delivery, Self-Collect Pickup, and Integrated Restaurant POS."
+             />
+             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
+@@ -27,17 +26,14 @@ export function ServicesIntro() {
+               </ActionLink>
+               <ActionLink
+                 href="#collection"
+-                variant="outline-light"
++                variant="outline"
+                 className="w-full min-[460px]:w-auto"
+               >
+                 Self-Collect
+               </ActionLink>
+-              <a
+-                href="#restaurant-pos"
+-                className="inline-flex min-h-[44px] items-center justify-center px-2 py-2 text-[15px] font-semibold text-gold underline decoration-gold/60 underline-offset-4 hover:text-cream min-[460px]:justify-start"
+-              >
++              <ActionLink href="#restaurant-pos" variant="link">
+                 Restaurant POS
+-              </a>
++              </ActionLink>
+             </div>
+           </div>
+ 
+@@ -47,7 +43,6 @@ export function ServicesIntro() {
+               aspectClass="aspect-[4/3]"
+               sizes="(min-width: 1024px) 560px, 100vw"
+               priority
+-              className="[&>div]:ring-gold/30"
+             />
+           </div>
+         </div>

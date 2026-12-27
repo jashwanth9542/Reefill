@@ -9,25 +9,28 @@ export function ServicesDelivery() {
   return (
     <article
       id="delivery"
-      className="flex h-full scroll-mt-8 flex-col overflow-hidden rounded-[6px] border border-deep-brown/15 bg-white shadow-sm hover:border-gold"
+      className="flex h-full scroll-mt-8 flex-col border-t-[3px] border-t-gold bg-white"
     >
-      {/* Subtle gold architectural accent rule */}
-      <div className="h-[3px] w-full bg-gold" aria-hidden="true" />
-
       {/* Full-bleed top editorial photograph */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-deep-brown/10">
-        <Image
-          src={image.src}
-          alt={image.alt}
-          fill
-          priority
-          sizes="(min-width: 1024px) 540px, 100vw"
-          className="object-cover object-center"
-        />
-      </div>
+      <figure>
+        <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-cream-soft ring-1 ring-deep-brown/12">
+          <Image
+            src={image.src}
+            alt={image.alt}
+            fill
+            quality={72}
+            loading="lazy"
+            sizes="(min-width: 1024px) 540px, calc(100vw - 32px)"
+            className="object-cover object-center"
+          />
+        </div>
+        <figcaption className="mt-2 text-[12px] leading-snug text-warm-brown">
+          {image.caption}
+        </figcaption>
+      </figure>
 
-      {/* Editorial content panel below photo */}
-      <div className="flex flex-1 flex-col justify-between p-5 min-[375px]:p-6 sm:p-9">
+      {/* Open editorial content panel */}
+      <div className="flex flex-1 flex-col justify-between pt-6 sm:pt-8">
         <div>
           <div className="flex items-center justify-between gap-4">
             <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-warm-brown">
@@ -78,13 +81,20 @@ export function ServicesDelivery() {
           </ul>
         </div>
 
-        <div className="mt-7 border-t border-hairline pt-5">
+        <div className="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-hairline pt-5">
           <Link
             href="#comparison"
             className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold text-deep-brown underline decoration-gold underline-offset-4 hover:text-warm-brown"
           >
             <span>Compare delivery &amp; collection</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+          <Link
+            href="/explore"
+            className="inline-flex min-h-[44px] items-center gap-1.5 text-[14.5px] font-semibold text-warm-brown hover:text-deep-brown"
+          >
+            <span>Preview Demo</span>
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
       </div>

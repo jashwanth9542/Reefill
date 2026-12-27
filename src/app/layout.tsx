@@ -1,22 +1,45 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import type { ReactNode } from "react";
+import { CartProvider } from "@/components/explore/CartProvider";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { SITE_CONFIG } from "@/lib/seo";
 import "./globals.css";
 
-const playfairDisplay = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
+const playfairDisplay = localFont({
+  src: [
+    {
+      path: "./fonts/playfair-display-latin-normal.woff2",
+      weight: "400 700",
+      style: "normal",
+    },
+  ],
   variable: "--font-playfair",
   display: "swap",
 });
 
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const playfairDisplayItalic = localFont({
+  src: [
+    {
+      path: "./fonts/playfair-display-latin-italic.woff2",
+      weight: "400 700",
+      style: "italic",
+    },
+  ],
+  variable: "--font-playfair-italic",
+  preload: false,
+  display: "swap",
+});
+
+const plusJakartaSans = localFont({
+  src: [
+    {
+      path: "./fonts/plus-jakarta-sans-latin-normal.woff2",
+      weight: "400 700",
+      style: "normal",
+    },
+  ],
   variable: "--font-jakarta",
   display: "swap",
 });
@@ -37,17 +60,19 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfairDisplay.variable} ${plusJakartaSans.variable} h-full antialiased`}
+      className={`${playfairDisplay.variable} ${playfairDisplayItalic.variable} ${plusJakartaSans.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-cream text-deep-brown">
-        <a href="#main-content" className="skip-link">
-          Skip to main content
-        </a>
-        <Header />
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
-        <Footer />
+        <CartProvider>
+          <a href="#main-content" className="skip-link">
+            Skip to main content
+          </a>
+          <Header />
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+        </CartProvider>
       </body>
     </html>
   );

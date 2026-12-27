@@ -1,0 +1,270 @@
+{
+  "verifiedAt": "2026-12-26T07:25:59.948Z",
+  "districtLevelPartnerStatus": 404,
+  "extraHomeWidths": [
+    {
+      "viewport": "320x568",
+      "overflowPx": 0,
+      "brokenCount": 0
+    },
+    {
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "brokenCount": 0
+    },
+    {
+      "viewport": "430x932",
+      "overflowPx": 0,
+      "brokenCount": 0
+    },
+    {
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "brokenCount": 0
+    }
+  ],
+  "routeChecks": [
+    {
+      "viewport": "mobile390",
+      "route": "/",
+      "h1Count": 1,
+      "totalImgs": 17,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 3362,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/about",
+      "h1Count": 1,
+      "totalImgs": 6,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 10726,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/mission",
+      "h1Count": 1,
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 5716,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/services",
+      "h1Count": 1,
+      "totalImgs": 7,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 9715,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/partners",
+      "h1Count": 1,
+      "totalImgs": 7,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 6054,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/restaurant-partner",
+      "h1Count": 1,
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 4671,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/contact",
+      "h1Count": 1,
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 4991,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/explore",
+      "h1Count": 1,
+      "totalImgs": 10,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 6975,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/explore/restaurants/waltair-spice-kitchen",
+      "h1Count": 1,
+      "totalImgs": 9,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 4151,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/explore/cart",
+      "h1Count": 1,
+      "totalImgs": 4,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 2276,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/explore/checkout",
+      "h1Count": 1,
+      "totalImgs": 4,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 2437,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/",
+      "h1Count": 1,
+      "totalImgs": 17,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 3341,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/about",
+      "h1Count": 1,
+      "totalImgs": 6,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 6533,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/mission",
+      "h1Count": 1,
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 3281,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/services",
+      "h1Count": 1,
+      "totalImgs": 7,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 5325,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/partners",
+      "h1Count": 1,
+      "totalImgs": 7,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 3959,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/restaurant-partner",
+      "h1Count": 1,
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 2651,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/contact",
+      "h1Count": 1,
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 2888,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/explore",
+      "h1Count": 1,
+      "totalImgs": 10,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 3083,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/explore/restaurants/waltair-spice-kitchen",
+      "h1Count": 1,
+      "totalImgs": 9,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 2364,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/explore/cart",
+      "h1Count": 1,
+      "totalImgs": 4,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 1566,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop1440",
+      "route": "/explore/checkout",
+      "h1Count": 1,
+      "totalImgs": 4,
+      "brokenCount": 0,
+      "brokenSrcs": [],
+      "overflowPx": 0,
+      "scrollH": 1635,
+      "animations": 0
+    }
+  ]
+}

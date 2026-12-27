@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reefill Proposed Mobile Home &amp; App Showcase Refinement (Visual Preview)</title>
+<style>
+  :root {
+    --deep: #55220F;
+    --ink: #3D1708;
+    --warm: #71320F;
+    --gold: #B08A3F;
+    --gold-dark: #E2C17A;
+    --cream: #FDF1DE;
+    --cream-soft: #FAF3E8;
+    --white: #FFFFFF;
+    --hair: rgba(85,34,15,0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #F4EDE2;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--deep);
+    padding: 32px;
+  }
+  .board {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+  .phone-frame {
+    width: 390px;
+    background: var(--cream);
+    border: 1px solid var(--hair);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(61,23,8,0.10);
+  }
+  .badge-bar {
+    background: var(--ink);
+    color: var(--gold-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    text-align: center;
+  }
+  .header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 20px; border-bottom: 1px solid var(--hair);
+  }
+  .logo { font-family: Georgia, serif; font-weight: 700; font-size: 20px; color: var(--deep); }
+  .menu-btn {
+    border: 1px solid var(--hair); background: var(--white);
+    border-radius: 4px; padding: 8px 12px; font-size: 12px; font-weight: 600;
+  }
+  .section { padding: 24px 20px; }
+  .section.white { background: var(--white); border-top: 1px solid var(--hair); }
+  .section.brown { background: var(--deep); color: var(--cream); }
+  .eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.07em;
+    text-transform: uppercase; color: var(--warm);
+  }
+  .brown .eyebrow { color: var(--gold-dark); }
+  h1, h2, h3 { font-family: Georgia, serif; font-weight: 600; line-height: 1.15; }
+  h1 { font-size: 34px; margin-top: 6px; }
+  p { font-size: 15px; line-height: 1.55; color: var(--warm); margin-top: 10px; }
+  .brown p { color: rgba(253,241,222,0.88); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn-gold {
+    display: inline-block; background: var(--gold); color: var(--ink);
+    padding: 12px 16px; border-radius: 4px; font-weight: 700; font-size: 14px; text-decoration: none;
+  }
+  .btn-outline {
+    display: inline-block; border: 1px solid var(--deep); color: var(--deep);
+    padding: 12px 16px; border-radius: 4px; font-weight: 600; font-size: 14px; text-decoration: none;
+  }
+  .app-card {
+    margin-top: 16px; border: 1px solid rgba(176,138,63,0.45); background: var(--cream-soft);
+    border-radius: 8px; padding: 16px; display: flex; gap: 14px; align-items: center;
+  }
+  .phone-mockup {
+    width: 78px; min-width: 78px; height: 138px; border-radius: 14px;
+    border: 3px solid var(--deep); background: var(--white); padding: 8px 6px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .mockup-pill { height: 18px; border-radius: 4px; background: var(--deep); color: var(--gold-dark); font-size: 8px; font-weight: 700; display:flex; align-items:center; justify-content:center; }
+  .mockup-line { height: 8px; border-radius: 2px; background: var(--cream); }
+  .mockup-tag { font-size: 11px; color: var(--warm); font-weight: 600; margin-top: 6px; }
+  .notes {
+    background: var(--white); border: 1px solid var(--hair); border-radius: 12px; padding: 28px;
+  }
+  .notes h2 { font-size: 26px; margin-bottom: 12px; }
+  .notes ul { margin-left: 20px; margin-top: 12px; display: grid; gap: 10px; }
+  .notes li { font-size: 15px; line-height: 1.55; color: var(--warm); }
+  .notes strong { color: var(--deep); }
+</style>
+</head>
+<body>
+  <div class="board">
+    <div class="phone-frame">
+      <div class="badge-bar">Proposed Mobile Refinement · 390px Mockup</div>
+      <div class="header">
+        <div class="logo">Reefill</div>
+        <div class="menu-btn">Menu</div>
+      </div>
+      <div class="section">
+        <div class="eyebrow">Visakhapatnam &amp; Anakapalli</div>
+        <h1>Good food. Closer to you.</h1>
+        <p>Use the Reefill mobile app for local Food Delivery and Self-Collect at exact printed restaurant menu prices.</p>
+        <div class="cta-row">
+          <a class="btn-gold" href="#app">Download Reefill App</a>
+          <a class="btn-outline" href="#explore">Try Web Menu Demo</a>
+        </div>
+        <div class="app-card" id="app">
+          <div class="phone-mockup">
+            <div class="mockup-pill">REEFILL</div>
+            <div class="mockup-line"></div>
+            <div class="mockup-line" style="width:70%"></div>
+            <div class="mockup-pill" style="background:var(--gold); color:var(--ink)">Exact Prices</div>
+          </div>
+          <div>
+            <div class="eyebrow" style="font-size:11px">Conceptual App Preview</div>
+            <h3 style="font-size:18px; margin-top:4px">Order inside Reefill on Android &amp; iOS</h3>
+            <p style="font-size:13px; margin-top:4px">50% OFF first order &amp; 6th-order loyalty inside the app. Store badges activate once verified links are supplied.</p>
+          </div>
+        </div>
+      </div>
+      <div class="section white">
+        <div class="eyebrow">Local Food Connection</div>
+        <h2 style="font-size:24px; margin-top:6px">Customers, Kitchens &amp; Riders</h2>
+        <p>Restored on mobile instead of being hidden below 1024px: customers pay printed rates, and kitchens keep 0% commission advantages.</p>
+      </div>
+      <div class="section brown">
+        <div class="eyebrow">For Hotels, Kitchens &amp; Cafes</div>
+        <h2 style="font-size:24px; margin-top:6px">Own a Restaurant?</h2>
+        <p>Visible on mobile screens too — low-to-zero commission partnerships, POS billing, and direct onboarding in Visakhapatnam.</p>
+        <div class="cta-row">
+          <a class="btn-gold" href="#partner">Partner Onboarding</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="notes">
+      <div class="badge-bar" style="border-radius:4px; margin-bottom:18px">Proposal Note · P1 Mobile &amp; App Conversion Gap</div>
+      <h2>Why This Refinement Is Proposed (Approval Required)</h2>
+      <p><strong>Current Defect (Observed):</strong> On all mobile viewports (&lt;1024px), <code>src/app/page.tsx</code> hides <code>HomeBrandConnection</code> and <code>HomePartnerInvite</code> using <code>hidden lg:block</code>, leaving zero Restaurant Partnership or App Download callouts on smartphones. The homepage also lacks a dedicated mobile app showcase.</p>
+      <ul>
+        <li><strong>Hero Positioning Fix:</strong> Clarifies in under 5 seconds that Reefill is a mobile app for exact-menu-price delivery &amp; Self-Collect, clearly separating <em>App Download</em> from the browser-based <em>Web Menu Demo</em>.</li>
+        <li><strong>Honest App Placeholder:</strong> Introduces a conceptual smartphone preview for Android &amp; iOS without fabricating Google Play badges, App Store links, or unverified app screenshots until client assets are supplied.</li>
+        <li><strong>Mobile B2B Visibility:</strong> Restores a compact <em>Local Food Connection</em> summary and the <em>Own a Restaurant?</em> dark-brown invitation banner on 320px–1023px screens without adding excessive scroll height.</li>
+        <li><strong>Zero Scope Creep:</strong> Preserves <code>#55220F</code>, <code>#71320F</code>, <code>#B08A3F</code>, <code>#FDF1DE</code>, zero animations, and all 11 existing routes.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

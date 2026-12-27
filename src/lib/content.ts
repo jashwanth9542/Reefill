@@ -141,86 +141,6 @@ export const APPROVED_MISSION = {
   ],
 } as const;
 
-export const APPROVED_DLP_PROGRAM = {
-  eyebrow: "District Level Partner",
-  heading: "Why Become a Reefill District Level Partner?",
-  intro:
-    "Local restaurants across every district are looking for a fair alternative to high-commission aggregators. With Reefill, you aren’t starting from scratch—you are bringing a ready-made, tested platform built on exact menu prices, low-to-zero merchant commissions, and real customer loyalty.",
-  highlights: [
-    {
-      title: "Proven Business Model",
-      description:
-        "Launch with the exact playbook that powers Reefill across Visakhapatnam and Anakapalli.",
-    },
-    {
-      title: "Strong Merchant Demand",
-      description:
-        "Restaurant owners actively welcome a platform that protects their profit margins instead of charging steep commissions.",
-    },
-    {
-      title: "Complete Tech Ready",
-      description:
-        "Mobile app, online ordering, Self-Collect pickup, and integrated restaurant POS—all built and maintained by our core team.",
-    },
-    {
-      title: "Built-in Growth Offers",
-      description:
-        "Leverage proven customer hooks like 50% OFF first order, Self-Collect savings, referral wallet credits, and the 6th-order loyalty reward to drive rapid local adoption.",
-    },
-  ],
-  roleIntro:
-    "As a District Level Partner, you are the face of Reefill in your district:",
-  roleSteps: [
-    {
-      index: "01",
-      title: "Merchant Onboarding & Relations",
-      description:
-        "Connect with local hotels, restaurants, cafes, and cloud kitchens to bring them onto Reefill.",
-    },
-    {
-      index: "02",
-      title: "Hyperlocal Promotion",
-      description:
-        "Run grassroots marketing—WhatsApp broadcasts, local merchant leaflets, residential society/college promotions, and town-level campaigns.",
-    },
-    {
-      index: "03",
-      title: "Community & Rider Coordination",
-      description:
-        "Build a reliable local network of delivery partners and ensure smooth day-to-day customer experience.",
-    },
-    {
-      index: "04",
-      title: "Local Growth Leadership",
-      description:
-        "Grow order volume across your district while maintaining Reefill’s commitment to honest pricing and merchant support.",
-    },
-  ],
-  reefillProvides: [
-    {
-      title: "Technology & Platform Management",
-      description:
-        "End-to-end app updates, payment gateway integration, order routing, and server infrastructure.",
-    },
-    {
-      title: "Marketing Collateral & Brand Identity",
-      description:
-        "Ready-to-use promotional templates, flyers, banners, and campaign scripts tailored to your district.",
-    },
-    {
-      title: "Onboarding & Strategic Guidance",
-      description:
-        "Direct support from the M/s. Dhanush Techno Systems team to help you launch, scale, and retain partner restaurants.",
-    },
-  ],
-  whoWeLookFor: [
-    "Entrepreneurs, local business networks, or sales leaders with strong ties to the hospitality and retail community in their district.",
-    "Self-driven partners who are passionate about empowering local restaurants and building a homegrown brand in their city.",
-  ],
-  expansionDeskCta:
-    "Ready to lead Reefill in your district? Get in touch with our expansion team today:",
-} as const;
-
 export const PENDING_CLIENT_COPY: {
   originStory: PendingClientCopy<{ paragraphs: string[] }>;
   missionAndVision: PendingClientCopy<{
@@ -261,7 +181,7 @@ export const PENDING_CLIENT_COPY: {
     status: "pending-client-approval",
     approvedContent: null,
     internalDraftNote:
-      "District Level Partner role & Expansion Desk approved in APPROVED_DLP_PROGRAM; individual kitchen onboarding turnaround steps remain unconfigured.",
+      "Individual kitchen onboarding turnaround steps remain unconfigured.",
   },
 };
 
@@ -304,14 +224,6 @@ export const ENQUIRY_CATEGORIES: EnquiryCategory[] = [
     description:
       "For prospective delivery partners looking to join Reefill’s local delivery network across Visakhapatnam and Anakapalli.",
     audienceLabel: "Riders & drivers",
-    verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
-  },
-  {
-    id: "district",
-    title: "District Level Partnerships",
-    description:
-      "Connect with the Reefill Expansion Desk (M/s. Dhanush Techno Systems) to lead merchant onboarding, hyperlocal promotion, and district operations.",
-    audienceLabel: "DLP Expansion Desk",
     verifiedPhone: VERIFIED_CONTACT.contactNumbers[0] ?? "+91 9515080666",
   },
   {
@@ -358,8 +270,7 @@ export const CONFIRMED_SERVICE_FAQS: ServiceFaqItem[] = [
   },
   {
     category: "Customer assistance",
-    question:
-      "How can restaurants, riders, or District Level Partners connect with Reefill?",
+    question: "How can restaurants or delivery partners connect with Reefill?",
     answer:
       "Reach M/s. Dhanush Techno Systems directly by phone at +91 9515080666, or visit our Partner With Us and Contact Us pages.",
   },

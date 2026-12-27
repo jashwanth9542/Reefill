@@ -16,9 +16,9 @@ export function ContactIntro() {
           <div className="lg:col-span-6">
             <SectionHeading
               as="h1"
-              eyebrow="Contact Reefill · M/s. Dhanush Techno Systems"
+              eyebrow="Contact Reefill · Visakhapatnam"
               heading="Contact Us."
-              description="Serving Visakhapatnam & Anakapalli, Andhra Pradesh, India. Reach our headquarters or Expansion Desk for customer assistance, restaurant & POS onboarding, delivery riders, and District Level Partner enquiries."
+              description="Operated by M/s. Dhanush Techno Systems across Visakhapatnam & Anakapalli, Andhra Pradesh. Reach our headquarters for customer assistance, restaurant & POS onboarding, and delivery partner enquiries."
             />
             <div className="mt-7 grid grid-cols-1 gap-3 min-[460px]:flex min-[460px]:flex-wrap min-[460px]:items-center min-[460px]:gap-3.5">
               <a
@@ -42,8 +42,9 @@ export function ContactIntro() {
             <EditorialImage
               image={PREVIEW_IMAGES.cafeDoorway}
               aspectClass="aspect-[4/3]"
-              sizes="(min-width: 1024px) 540px, 100vw"
+              sizes="(min-width: 1024px) 540px, calc(100vw - 32px)"
               priority
+              showIllustrativeLabel
             />
           </div>
         </div>

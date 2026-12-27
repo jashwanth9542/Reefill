@@ -1,0 +1,343 @@
+[
+  {
+    "route": "/",
+    "ttfbMs": 53,
+    "fcpMs": 208,
+    "lcpMs": 208,
+    "cls": 0,
+    "jsTransferKB": 163,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/about",
+    "ttfbMs": 8,
+    "fcpMs": 76,
+    "lcpMs": 76,
+    "cls": 0,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/mission",
+    "ttfbMs": 10,
+    "fcpMs": 56,
+    "lcpMs": 56,
+    "cls": 0,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/services",
+    "ttfbMs": 6,
+    "fcpMs": 60,
+    "lcpMs": 60,
+    "cls": 0,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/partners",
+    "ttfbMs": 5,
+    "fcpMs": 56,
+    "lcpMs": 56,
+    "cls": 0,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/contact",
+    "ttfbMs": 6,
+    "fcpMs": 52,
+    "lcpMs": 52,
+    "cls": 1.6867,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/explore",
+    "ttfbMs": 6,
+    "fcpMs": 64,
+    "lcpMs": 64,
+    "cls": 0,
+    "jsTransferKB": 6,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/explore/restaurants/waltair-spice-kitchen",
+    "ttfbMs": 6,
+    "fcpMs": 52,
+    "lcpMs": 52,
+    "cls": 0,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/explore/cart",
+    "ttfbMs": 4,
+    "fcpMs": 40,
+    "lcpMs": 40,
+    "cls": 0.5084,
+    "jsTransferKB": 7,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/explore/checkout",
+    "ttfbMs": 4,
+    "fcpMs": 44,
+    "lcpMs": 44,
+    "cls": 0.4128,
+    "jsTransferKB": 8,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  },
+  {
+    "route": "/restaurant-partner",
+    "ttfbMs": 5,
+    "fcpMs": 52,
+    "lcpMs": 52,
+    "cls": 0,
+    "jsTransferKB": 0,
+    "imgTransferKB": 0,
+    "fontCount": 3,
+    "thirdPartyCount": 0,
+    "contrastFailsCount": 0,
+    "contrastFailsSample": [],
+    "headingSkips": [],
+    "landmarks": {
+      "hasMain": true,
+      "hasHeader": true,
+      "hasFooter": true,
+      "hasSkipLink": true
+    },
+    "missingAlts": 0,
+    "smallInteractiveCount": 1,
+    "smallInteractiveSample": [
+      {
+        "tag": "A",
+        "text": "Home",
+        "w": 44,
+        "h": 44
+      }
+    ],
+    "inputsWithoutLabels": 0
+  }
+]

@@ -8,8 +8,8 @@ export function DesktopNav() {
   const pathname = usePathname();
 
   return (
-    <nav aria-label="Main navigation" className="hidden md:block">
-      <ul className="flex items-center gap-6 lg:gap-9">
+    <nav aria-label="Main navigation" className="hidden lg:block">
+      <ul className="flex items-center gap-3.5 xl:gap-5">
         {PRIMARY_NAV_ITEMS.map((item) => {
           const isActive =
             item.href === "/"
@@ -21,7 +21,7 @@ export function DesktopNav() {
               <Link
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
-                className={`inline-flex min-h-[44px] items-center whitespace-nowrap border-b-2 px-0.5 text-[15px] lg:text-[15.5px] ${
+                className={`inline-flex min-h-[44px] min-w-[52px] items-center justify-center whitespace-nowrap border-b-2 px-2.5 text-[13.5px] xl:text-[14.5px] ${
                   isActive
                     ? "border-gold font-semibold text-deep-brown"
                     : "border-transparent font-medium text-warm-brown hover:border-gold/50 hover:text-deep-brown"
